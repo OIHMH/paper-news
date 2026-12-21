@@ -1,0 +1,79 @@
+# 추적할 저자 목록
+# group A: 새 논문을 전부 싣는다 (금속할라이드 발광 핵심 저자)
+# group B, C: keywords.yaml 기준으로 관련 있는 논문만 싣는다
+# openalex: OpenAlex 저자 ID. 한 사람이 여러 ID로 쪼개져 있으면 여러 개를 적는다.
+#   ID 찾기: https://api.openalex.org/authors?search=이름
+
+authors:
+  - name: Zhiguo Xia
+    affiliation: South China University of Technology
+    group: A
+    openalex: [A5070426045, A5026341637]
+  - name: Kai Han
+    affiliation: South China University of Technology
+    group: A
+    openalex: [A5122768719, A5111288874, A5101510938, A5135846127]
+  - name: Chun-Che Lin
+    affiliation: National Taipei University of Technology
+    group: A
+    openalex: [A5053450998]
+  - name: Lingling Mao
+    affiliation: SUSTech
+    group: A
+    openalex: [A5071764319]
+  - name: Ram Seshadri
+    affiliation: UC Santa Barbara
+    group: A
+    openalex: [A5003335751]
+  - name: Daibin Kuang
+    affiliation: Sun Yat-sen University
+    group: B   # 광촉매 논문이 많아 주제 필터를 거친다
+    openalex: [A5047324764]
+  - name: Yongsheng Sun
+    affiliation: South China University of Technology
+    group: B
+    openalex: [A5114833607]
+  - name: Ting Wang
+    affiliation: Chengdu University of Technology
+    group: B
+    openalex: [A5100427967]
+  - name: Yuhai Zhang
+    affiliation: University of Jinan
+    group: B
+    openalex: [A5058834095]
+  - name: Pieter Dorenbos
+    affiliation: Delft University of Technology
+    group: B
+    openalex: [A5005144568]
+  - name: Andries Meijerink
+    affiliation: Utrecht University
+    group: B
+    openalex: [A5051420645]
+  - name: Shiliang Mei
+    affiliation: Fudan University
+    group: B
+    openalex: [A5070433424, A5121022207]
+  - name: Rong-Jun Xie
+    affiliation: Xiamen University
+    group: B
+    openalex: [A5000510254, A5101400228, A5023303321, A5032305222, A5114200878]
+  - name: Yuhua Wang
+    affiliation: Lanzhou University
+    group: B
+    openalex: [A5115614314]
+  - name: Victor Klimov
+    affiliation: Los Alamos National Laboratory
+    group: C
+    openalex: [A5075570325]
+  - name: Moungi Bawendi
+    affiliation: MIT
+    group: C
+    openalex: [A5108389294]
+  - name: Xiaogang Peng
+    affiliation: Zhejiang University
+    group: C
+    openalex: [A5013868523]
+  - name: Kaifeng Wu
+    affiliation: Dalian Institute of Chemical Physics
+    group: C
+    openalex: [A5030581701]

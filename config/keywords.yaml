@@ -1,0 +1,62 @@
+# 제목+초록에서 찾는 키워드 (대소문자 무시, 단어 단위 일치, 복수형 s 허용)
+# 끝에 * 를 붙이면 그 글자로 시작하는 단어 모두 (예: scintillat* = scintillator, scintillation)
+# core 하나 = 3점, material/application 하나 = 1점
+# B·C 그룹 저자 논문: 2점 이상이면 싣는다
+# 공저자(1~2다리) 논문, 주제 레이더: core 키워드가 하나 이상 있어야 싣는다
+
+core:
+  - mnbr4
+  - mncl4
+  - mni4
+  - mnx4
+  - mn2+
+  - mn(ii)
+  - mn ii
+  - manganese halide
+  - manganese(ii)
+  - tetrahedral mn
+  - eu2+
+  - eu(ii)
+  - eu3+
+  - europium
+  - zero-dimensional metal halide
+  - 0d metal halide
+  - hybrid metal halide
+  - organic-inorganic metal halide
+  - organic–inorganic metal halide
+  - organic-inorganic hybrid halide
+
+material:
+  - metal halide
+  - halide
+  - perovskite
+  - lead-free
+  - cs3mnbr5
+  - glass
+  - glass-ceramic
+  - nanocrystal-in-glass
+  - single crystal
+  - phosphor
+
+application:
+  - electroluminescen*
+  - light-emitting diode
+  - led
+  - display
+  - scintillat*
+  - x-ray imaging
+  - x-ray detection
+  - color conversion
+  - colour conversion
+  - 3d printing
+  - additive manufacturing
+  - photopattern
+  - backlight
+
+# 주제 레이더: 아래 검색어로 최근 논문 전체를 검색한다 (저자 무관)
+radar_queries:
+  - MnBr4
+  - manganese halide luminescence
+  - Eu2+ halide scintillator
+  - metal halide glass scintillator
+  - metal halide color conversion layer
