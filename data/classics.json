@@ -1,0 +1,3599 @@
+{
+ "built": "2026-12-21",
+ "pool": [
+  {
+   "id": "W2121174888",
+   "title": "Energy of the first 4f7→4f65d transition of Eu2+ in inorganic compounds",
+   "date": "2003-05-19",
+   "journal": "Journal of Luminescence",
+   "authors": [
+    {
+     "name": "Pieter Dorenbos",
+     "tracked": true
+    }
+   ],
+   "abstract": "",
+   "link": "https://doi.org/10.1016/s0022-2313(03)00078-4",
+   "score": 3,
+   "core": 1,
+   "hits": [
+    "eu2+"
+   ],
+   "type": "article",
+   "cited_by": 1157,
+   "seed": "Pieter Dorenbos"
+  },
+  {
+   "id": "W2092805418",
+   "title": "Visible Quantum Cutting in LiGdF 4:Eu 3+ Through Downconversion",
+   "date": "1999-01-29",
+   "journal": "Science",
+   "authors": [
+    {
+     "name": "R. T. Wegh",
+     "tracked": false
+    },
+    {
+     "name": "Harry Donker",
+     "tracked": false
+    },
+    {
+     "name": "K.D Oskam",
+     "tracked": false
+    },
+    {
+     "name": "Andries Meijerink",
+     "tracked": true
+    }
+   ],
+   "abstract": "For mercury-free fluorescent lamps and plasma display panels, alternative luminescent materials are required for the efficient conversion of vacuum ultraviolet radiation to visible light. Quantum cutting involving the emission of two visible photons for each vacuum ultraviolet photon absorbed is demonstrated in Eu3+-doped LiGdF4 with the concept of downconversion. Upon excitation of Gd3+ with a high-energy photon, two visible photons can be emitted by Eu3+ through an efficient two-step energy transfer from Gd3+ to Eu3+, with a quantum efficiency that approaches 200 percent.",
+   "link": "https://doi.org/10.1126/science.283.5402.663",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "eu3+",
+    "display"
+   ],
+   "type": "article",
+   "cited_by": 1040,
+   "seed": "Andries Meijerink"
+  },
+  {
+   "id": "W3119522832",
+   "title": "Recent progress of zero-dimensional luminescent metal halides",
+   "date": "2021-03-01",
+   "journal": "Chemical Society Reviews",
+   "authors": [
+    {
+     "name": "Mingze Li",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Zero-dimensional (0D) all-inorganic/organic-inorganic metal halides, as emerging luminescent materials, have attracted unparalleled interest from versatile perspectives due to their unique crystallographic/electronic structures with isolated building units and fascinating optical characteristics. However, significant challenges still exist for 0D metal halides, including their chemical molecular design, photoluminescence (PL) mechanism, PL modification and applications. In this review, we summarize the 0D metal halides through the classification of all-inorganic and organic-inorganic hybrid metal halides, and further emphasize the unique role of B-site cations with different electronic configurations in the PL process. Furthermore, the PL mechanisms focusing on the self-trapped excitons (STEs) model and PL regulation engineering are examined to explore their extraordinary PL properties and further reveal new application prospects. This review aims to provide in-depth insight into the structure-luminescence-application relationship of 0D metal halides and pave the way for the realization of next-generation high-performance luminescent materials.",
+   "link": "https://doi.org/10.1039/d0cs00779j",
+   "score": 11,
+   "core": 3,
+   "hits": [
+    "0d metal halide",
+    "hybrid metal halide",
+    "organic-inorganic metal halide",
+    "metal halide",
+    "halide"
+   ],
+   "type": "review",
+   "cited_by": 919,
+   "seed": "Zhiguo Xia"
+  },
+  {
+   "id": "W2052919330",
+   "title": "Characterization and properties of green-emitting β-SiAlON:Eu2+ powder phosphors for white light-emitting diodes",
+   "date": "2005-05-17",
+   "journal": "Applied Physics Letters",
+   "authors": [
+    {
+     "name": "Naoto Hirosaki",
+     "tracked": false
+    },
+    {
+     "name": "Rong‐Jun Xie",
+     "tracked": true
+    },
+    {
+     "name": "Koji Kimoto",
+     "tracked": false
+    },
+    {
+     "name": "Takashi Sekiguchi",
+     "tracked": false
+    },
+    {
+     "name": "Yoshinobu Yamamoto",
+     "tracked": false
+    },
+    {
+     "name": "Takayuki Suehiro",
+     "tracked": false
+    },
+    {
+     "name": "Mamoru Mitomo",
+     "tracked": false
+    }
+   ],
+   "abstract": "This letter reports a β-SiAlON:Eu2+ green phosphor with the composition of Eu0.00296Si0.41395Al0.01334O0.0044N0.56528. The phosphor powder exhibits a rod-like morphology with the length of ∼4μm and the diameter of ∼0.5μm. It can be excited efficiently over a broad spectral range between 280 and 480 nm, and has an emission peak at 535 nm with a full width at half maximum of 55 nm. It has a superior color chromaticity of x=0.32 and y=0.64. The internal and external quantum efficiencies of this phosphor is 70% and 61% at λex=303nm, respectively. This newly developed green phosphor has potential applications in phosphor-converted white LEDs.",
+   "link": "https://doi.org/10.1063/1.1935027",
+   "score": 6,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "light-emitting diode",
+    "led"
+   ],
+   "type": "article",
+   "cited_by": 754,
+   "seed": "Rong-Jun Xie"
+  },
+  {
+   "id": "W2990857153",
+   "title": "Divalent europium-doped near-infrared-emitting phosphor for light-emitting diodes",
+   "date": "2019-11-20",
+   "journal": "Nature Communications",
+   "authors": [
+    {
+     "name": "Jianwei Qiao",
+     "tracked": false
+    },
+    {
+     "name": "Guojun Zhou",
+     "tracked": false
+    },
+    {
+     "name": "Yayun Zhou",
+     "tracked": false
+    },
+    {
+     "name": "Qinyuan Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Near-infrared luminescent materials exhibit unique photophysical properties that make them crucial components in photonic, optoelectronic and biological applications. As broadband near infrared phosphors activated by transition metal elements are already widely reported, there is a challenge for next-generation materials discovery by introducing rare earth activators with 4f-5d transition. Here, we report an unprecedented phosphor K3LuSi2O7:Eu2+ that gives an emission band centered at 740 nm with a full-width at half maximum of 160 nm upon 460 nm blue light excitation. Combined structural and spectral characterizations reveal a selective site occupation of divalent europium in LuO6 and K2O6 polyhedrons with small coordination numbers, leading to the unexpected near infrared emission. The fabricated phosphor-converted light-emitting diodes have great potential as a non-visible light source. Our work provides the design principle of near infrared emission in divalent europium-doped inorganic solid-state materials and could inspire future studies to further explore near-infrared light-emitting diodes.",
+   "link": "https://doi.org/10.1038/s41467-019-13293-0",
+   "score": 8,
+   "core": 2,
+   "hits": [
+    "eu2+",
+    "europium",
+    "phosphor",
+    "light-emitting diode"
+   ],
+   "type": "article",
+   "cited_by": 705,
+   "seed": "Zhiguo Xia"
+  },
+  {
+   "id": "W2160211341",
+   "title": "Color Point Tuning for (Sr,Ca,Ba)Si2O2N2:Eu2+ for White Light LEDs",
+   "date": "2008-12-29",
+   "journal": "Chemistry of Materials",
+   "authors": [
+    {
+     "name": "Volker Bachmann",
+     "tracked": false
+    },
+    {
+     "name": "Cees R. Ronda",
+     "tracked": false
+    },
+    {
+     "name": "Oliver Oeckler",
+     "tracked": false
+    },
+    {
+     "name": "Wolfgang Schnick",
+     "tracked": false
+    },
+    {
+     "name": "Andries Meijerink",
+     "tracked": true
+    }
+   ],
+   "abstract": "Color point tuning is an important challenge for improving white light LEDs. In this paper, the possibilities of color tuning with the efficient LED phosphor Sr 1− x − y − z Ca x Ba y Si 2 O 2 N 2:Eu z 2+ (0 ≤ x, y ≤ 1; 0.005 ≤ z ≤ 0.16) are investigated. The emission color can be tuned in two ways: by changing Eu 2+ concentration and by substitution of the host lattice cation Sr 2+ by either Ca 2+ or Ba 2+ . The variation in the Eu 2+ concentration shows a red shift of the emission upon increasing the Eu concentration above 2%. The red shift is explained by energy migration and energy transfer to Eu 2+ ions emitting at longer wavelengths. Along with this (desired) red shift there is an (undesired) lowering of the quantum efficiency and the thermal quenching temperature due to concentration quenching. Partial substitution of Sr 2+ by either Ca 2+ or Ba 2+ also results in a red-shifted Eu 2+ emission. For Ca 2+ this is expected and the red shift is explained by an increased crystal field splitting for Eu 2+ on the (smaller) Ca 2+ cation site. For Ba 2+, the red shift is surprising. Often, a blue shift of the fd emission is observed in case of substitution of Sr 2+ by the larger Ba 2+ cation. The Eu 2+ emission in the pure BaSi 2 O 2 N 2 host lattice is indeed blue-shifted. Temperature dependent luminescence measurements show that the quenching temperature drops upon substitution of Sr by Ca, whereas for Ba substitution, the quenching temperature remains high. Color tuning by partial substitution of Sr 2+ by Ba 2+ is therefore the most promising way to shift the color point of LEDs while retaining the high quantum yield and high luminescence quenching temperature.",
+   "link": "https://doi.org/10.1021/cm802394w",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "led"
+   ],
+   "type": "article",
+   "cited_by": 644,
+   "seed": "Andries Meijerink"
+  },
+  {
+   "id": "W2950364504",
+   "title": "A Simple, Efficient Synthetic Route to Sr2Si5N8:Eu2+-Based Red Phosphors for White Light-Emitting Diodes",
+   "date": "2006-10-19",
+   "journal": "Chemistry of Materials",
+   "authors": [
+    {
+     "name": "Rong‐Jun Xie",
+     "tracked": true
+    },
+    {
+     "name": "Naoto Hirosaki",
+     "tracked": false
+    },
+    {
+     "name": "Takayuki Suehiro",
+     "tracked": false
+    },
+    {
+     "name": "Fangfang Xu",
+     "tracked": false
+    },
+    {
+     "name": "Mamoru Mitomo",
+     "tracked": false
+    }
+   ],
+   "abstract": "This paper reports a simple, inexpensive, and high-yield synthetic route to Sr 2 Si 5 N 8:Eu 2+ -based red nitridosilicate phosphors for white light-emitting diodes (LEDs). Through the chemical reaction of SrCO 3, Eu 2 O 3, and Si 3 N 4 rather than the air-sensitive Sr, Eu, Si(NH) 2, Sr 3 N 2, and EuN powders, a complex phosphor consisting of Sr 2 Si 5 N 8:Eu 2+ (∼64 wt %) and Sr 2 SiO 4:Eu 2+ (∼36 wt %) were obtained by firing the powder mixture at 1600 °C under 0.5 MPa N 2 . The structural characterization, luminescence spectra, quantum efficiency, and thermal quenching of the synthesized phosphor were investigated and compared with those of Sr 2 Si 5 N 8:Eu 2+ prepared by the conventional method. It shows that the emission of the existing Sr 2 SiO 4:Eu 2+ is extremely low (about 0.04% of that of Sr 2 Si 5 N 8:Eu 2+ ) under the ultraviolet-light irradiation, and it is silent under the blue-light excitation (λ = 400−480 nm); therefore, the luminescence of the complex phosphor solely arises from Sr 2 Si 5 N 8:Eu 2+ . The Sr 2 Si 5 N 8:Eu 2+ -based phosphor is orange-red in color and emits strongly in the red region of 616−670 nm depending on the Eu 2+ concentration when excited at λ = 450 nm. Furthermore, the Sr 2 Si 5 N 8:Eu 2+ -based phosphor synthesized by this novel method shows equivalent optical properties, such as high emission intensity, high quantum efficiency, and very low thermal quenching, with those prepared by the conventional approaches, allowing it a promising red luminescent material for white LEDs.",
+   "link": "https://doi.org/10.1021/cm061010n",
+   "score": 6,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "light-emitting diode",
+    "led"
+   ],
+   "type": "article",
+   "cited_by": 640,
+   "seed": "Rong-Jun Xie"
+  },
+  {
+   "id": "W1968486587",
+   "title": "The Eu3+ charge transfer energy and the relation with the band gap of compounds",
+   "date": "2004-09-24",
+   "journal": "Journal of Luminescence",
+   "authors": [
+    {
+     "name": "Pieter Dorenbos",
+     "tracked": true
+    }
+   ],
+   "abstract": "",
+   "link": "https://doi.org/10.1016/j.jlumin.2004.07.003",
+   "score": 3,
+   "core": 1,
+   "hits": [
+    "eu3+"
+   ],
+   "type": "article",
+   "cited_by": 609,
+   "seed": "Pieter Dorenbos"
+  },
+  {
+   "id": "W2088896440",
+   "title": "2-phosphor-converted white light-emitting diodes using oxynitride/nitride phosphors",
+   "date": "2007-05-07",
+   "journal": "Applied Physics Letters",
+   "authors": [
+    {
+     "name": "Rong‐Jun Xie",
+     "tracked": true
+    },
+    {
+     "name": "Naoto Hirosaki",
+     "tracked": false
+    },
+    {
+     "name": "N. Kimura",
+     "tracked": false
+    },
+    {
+     "name": "Ken Sakuma",
+     "tracked": false
+    },
+    {
+     "name": "Mamoru Mitomo",
+     "tracked": false
+    }
+   ],
+   "abstract": "Green α-sialon:Yb2+ and red Sr2Si5N8:Eu2+ oxynitride/nitride phosphors have been demonstrated as potential downconversion luminescent materials for white light-emitting diodes (LEDs). In this letter, the authors attempt to fabricate white LEDs by combining α-sialon:Yb2+ and Sr2Si5N8:Eu2+ with a blue LED die and report their optical properties. These two phosphors lend themselves for use in 2-phosphor-converted white LEDs with promising properties: a wide range of tunable correlated color temperature (2700–6700K), acceptable color rendering index (82–83), and luminous efficacy (17–23lm∕W). These LEDs are acceptable for general lighting.",
+   "link": "https://doi.org/10.1063/1.2737375",
+   "score": 6,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "light-emitting diode",
+    "led"
+   ],
+   "type": "article",
+   "cited_by": 589,
+   "seed": "Rong-Jun Xie"
+  },
+  {
+   "id": "W2852071000",
+   "title": "Eu 2+ Site Preferences in the Mixed Cation K 2 BaCa(PO 4) 2 and Thermally Stable Luminescence",
+   "date": "2018-07-09",
+   "journal": "Journal of the American Chemical Society",
+   "authors": [
+    {
+     "name": "Jianwei Qiao",
+     "tracked": false
+    },
+    {
+     "name": "Lixin Ning",
+     "tracked": false
+    },
+    {
+     "name": "Maxim S. Molokeev",
+     "tracked": false
+    },
+    {
+     "name": "Yu‐Chun Chuang",
+     "tracked": false
+    },
+    {
+     "name": "Quanlin Liu",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Site preferences of dopant Eu2+ on the locations of K+, Ba2+, and Ca2+ in the mixed cation phosphate K2BaCa(PO4)2 (KBCP) are quantitatively analyzed via a combined experimental and theoretical method to develop a blue-emitting phosphor with thermally stable luminescence. Eu2+ ions are located at K2 (M2) and K3 (M3) sites of KBCP, with the latter occupation relatively more stable than the former, corresponding to emissions at 438 and 465 nm, respectively. KBCP:Eu2+ phosphor exhibits highly thermal stable luminescence even up to 200 °C, which is interpreted as due to a balance between thermal ionization and recombination of Eu2+ 5d excited-state centers with the involvement of electrons trapped at crystal defect levels. Our results can initiate more exploration of activator site engineering in phosphors and therefore allow predictive control of photoluminescence tuning and thermally stable luminescence for emerging applications in white LEDs.",
+   "link": "https://doi.org/10.1021/jacs.8b06021",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "led"
+   ],
+   "type": "article",
+   "cited_by": 584,
+   "seed": "Zhiguo Xia"
+  },
+  {
+   "id": "W1991420655",
+   "title": "Non-proportionality in the scintillation response and the energy resolution obtainable with scintillation crystals",
+   "date": "1995-12-01",
+   "journal": "IEEE Transactions on Nuclear Science",
+   "authors": [
+    {
+     "name": "Pieter Dorenbos",
+     "tracked": true
+    },
+    {
+     "name": "Johan T. M. de Haas",
+     "tracked": false
+    },
+    {
+     "name": "Carel W.E. van Eijk",
+     "tracked": false
+    }
+   ],
+   "abstract": "A review and new data are presented on the absolute photon yield emitted by \"classical\" (NaI(Tl⁺), CsI(Tl⁺), CsI(Na⁺), CaF2(Eu²⁺), Bi4Ge3O12, and CdWO4) and \"modern\" (BaF2, Gd2SiO5(Ce³⁺), YAlO3(Ce³⁺), Lu2SiO5(Ce³⁺), Lu3Al5O12(Sc³⁺), and K2LaCl5(Ce³⁺)) scintillation crystals after absorption of X-rays and γ-rays of energies ranging from 5 keV to 1 MeV. Factors influencing the energy resolution with which high energy photons can be detected with scintillator-photomultiplier combinations are reviewed. Attention is especially focused on the effects of nonproportionality in the scintillation response on the energy resolution.",
+   "link": "https://doi.org/10.1109/23.489415",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "scintillat"
+   ],
+   "type": "article",
+   "cited_by": 575,
+   "seed": "Pieter Dorenbos"
+  },
+  {
+   "id": "W2886686589",
+   "title": "Next‐Generation Narrow‐Band Green‐Emitting RbLi(Li 3 SiO 4) 2:Eu 2+ Phosphor for Backlight Display Application",
+   "date": "2018-08-08",
+   "journal": "Advanced Materials",
+   "authors": [
+    {
+     "name": "Ming Zhao",
+     "tracked": false
+    },
+    {
+     "name": "Hongxu Liao",
+     "tracked": false
+    },
+    {
+     "name": "Lixin Ning",
+     "tracked": false
+    },
+    {
+     "name": "Qinyuan Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Quanlin Liu",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "The discovery of high efficiency narrow-band green-emitting phosphors is a major challenge in backlighting light-emitting diodes (LEDs). Benefitting from highly condensed and rigid framework structure of UCr4 C4 -type compounds, a next-generation narrow green emitter, RbLi(Li3 SiO4 )2 :Eu2+ (RLSO:Eu2+ ), has emerged in the oxide-based family with superior luminescence properties. RLSO:Eu2+ phosphor can be efficiently excited by GaN-based blue LEDs, and shows green emission at 530 nm with a narrow full width at half maximum of 42 nm, and very low thermal quenching (103%@150 °C of the integrated emission intensity at 20 °C), however its chemical stability needs to be improved later. The white LED backlight using optimized RLSO:8%Eu2+ phosphor demonstrates a high luminous efficacy of 97.28 lm W-1 and a wide color gamut (107% National Television System Committee standard (NTSC) in Commission Internationale de L'Eclairage (CIE) 1931 color space), suggesting its great potential for industrial applications as liquid crystal display (LCD) backlighting.",
+   "link": "https://doi.org/10.1002/adma.201802489",
+   "score": 8,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "light-emitting diode",
+    "led",
+    "display",
+    "backlight"
+   ],
+   "type": "article",
+   "cited_by": 539,
+   "seed": "Zhiguo Xia"
+  },
+  {
+   "id": "W2937732977",
+   "title": "Emerging ultra-narrow-band cyan-emitting phosphor for white LEDs with enhanced color rendition",
+   "date": "2019-04-10",
+   "journal": "Light: Science & Applications",
+   "authors": [
+    {
+     "name": "Ming Zhao",
+     "tracked": false
+    },
+    {
+     "name": "Hongxu Liao",
+     "tracked": false
+    },
+    {
+     "name": "Maxim S. Molokeev",
+     "tracked": false
+    },
+    {
+     "name": "Yayun Zhou",
+     "tracked": false
+    },
+    {
+     "name": "Qinyuan Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Quanlin Liu",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Phosphor-converted white LEDs rely on combining a blue-emitting InGaN chip with yellow and red-emitting luminescent materials. The discovery of cyan-emitting (470-500 nm) phosphors is a challenge to compensate for the spectral gap and produce full-spectrum white light. Na0.5K0.5Li3SiO4:Eu2+ (NKLSO:Eu2+) phosphor was developed with impressive properties, providing cyan emission at 486 nm with a narrow full width at half maximum (FWHM) of only 20.7 nm, and good thermal stability with an integrated emission loss of only 7% at 150 °C. The ultra-narrow-band cyan emission results from the high-symmetry cation sites, leading to almost ideal cubic coordination for UCr4C4-type compounds. NKLSO:Eu2+ phosphor allows the valley between the blue and yellow emission peaks in the white LED device to be filled, and the color-rendering index can be enhanced from 86 to 95.2, suggesting great applications in full-spectrum white LEDs.",
+   "link": "https://doi.org/10.1038/s41377-019-0148-8",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "led"
+   ],
+   "type": "article",
+   "cited_by": 534,
+   "seed": "Zhiguo Xia"
+  },
+  {
+   "id": "W2021597276",
+   "title": "Efficient, Stable, Small, and Water-Soluble Doped ZnSe Nanocrystal Emitters as Non-Cadmium Biomedical Labels",
+   "date": "2006-12-29",
+   "journal": "Nano Letters",
+   "authors": [
+    {
+     "name": "Narayan C. Pradhan",
+     "tracked": false
+    },
+    {
+     "name": "David M. Battaglia",
+     "tracked": false
+    },
+    {
+     "name": "Yongcheng Liu",
+     "tracked": false
+    },
+    {
+     "name": "Xiaogang Peng",
+     "tracked": true
+    }
+   ],
+   "abstract": "Mn2+-doped ZnSe quantum dots (Mn:ZnSe d-dots) with a tunable photoluminescence (PL) peak position were made to be water soluble by coating them with a monolayer of mercaptopropionic acid, a very short hydrophilic thiol. If the dopant centers were located close to the surface, thiol-coating partially quenched the PL. With about 2-3 monolayers of pure ZnSe on the surface, the PL of d-dots was actually enhanced upon thiol coating. When the doping centers were placed reasonably inside a d-dot, with about four monolayers of pure ZnSe between the doping centers and the surface ligands, the thiol ligands did not quench the PL of the d-dots, even though they did completely quench the PL of intrinsic ZnSe quantum dots. The overall size of such d-dots/ligand complex is only about 7-8 nm, implying an excellent permeability in biological issues. These d-dots were found to be exceptionally stable against continuous UV radiation in air for at least 25 days. They were also stable in boiling water with air bubbling under room light for hours. Recognition of a biotin pattern by d-dots conjugated with avidine was carried to illustrate the suitability of these efficient (about 40% PL quantum yield), stable, small, and water-soluble d-dots as biomedical labeling reagents.",
+   "link": "https://doi.org/10.1021/nl062336y",
+   "score": 3,
+   "core": 1,
+   "hits": [
+    "mn2+"
+   ],
+   "type": "article",
+   "cited_by": 493,
+   "seed": "Xiaogang Peng"
+  },
+  {
+   "id": "W2324575720",
+   "title": "Long-lived Mn2+ emission in nanocrystalline ZnS:Mn2+",
+   "date": "1998-12-15",
+   "journal": "Physical review. B, Condensed matter",
+   "authors": [
+    {
+     "name": "Ageeth Anke Bol",
+     "tracked": false
+    },
+    {
+     "name": "Andries Meijerink",
+     "tracked": true
+    }
+   ],
+   "abstract": "Recently, it has been reported that doped semiconductor nanoparticles can yield both high luminescence efficiencies and a spectacular lifetime shortening, which suggests that doped semiconductor nanoparticles form a new class of luminescent materials for various applications. From lifetime measurements and time-resolved spectroscopy we conclude that the ${\\mathrm{Mn}}^{2+}$ emission does not show a spectacular shortening of the decay time upon decreasing particle size as reported earlier. The luminescence of nanocrystalline ${\\mathrm{Z}\\mathrm{n}\\mathrm{S}:\\mathrm{M}\\mathrm{n}}^{2+}$ indeed has a short decay time (\\ensuremath{\\sim}100 ns), but also shows a long ms range decay time. The short decay time is ascribed to a defect-related emission of ZnS, and is not from the decay of the ${}^{4}{\\mathrm{T}}_{1}{\\ensuremath{-}}^{6}{\\mathrm{A}}_{1}$ transition of the ${\\mathrm{Mn}}^{2+}$ impurity as suggested by other authors. The ${}^{4}{\\mathrm{T}}_{1}{\\ensuremath{-}}^{6}{\\mathrm{A}}_{1}$ transition of the ${\\mathrm{Mn}}^{2+}$ has a ``normal'' decay of about 1.9 ms. Based on our observations, we conclude that doped semiconductor nanoparticles do not form a new class of luminescent materials, combining a high efficiency with a short (ns) decay time.",
+   "link": "https://doi.org/10.1103/physrevb.58.r15997",
+   "score": 3,
+   "core": 1,
+   "hits": [
+    "mn2+"
+   ],
+   "type": "article",
+   "cited_by": 440,
+   "seed": "Andries Meijerink"
+  },
+  {
+   "id": "W3044012771",
+   "title": "Design Principles for Enhancing Photoluminescence Quantum Yield in Hybrid Manganese Bromides",
+   "date": "2020-07-21",
+   "journal": "Journal of the American Chemical Society",
+   "authors": [
+    {
+     "name": "Lingling Mao",
+     "tracked": true
+    },
+    {
+     "name": "Peijun Guo",
+     "tracked": false
+    },
+    {
+     "name": "Shuxin Wang",
+     "tracked": false
+    },
+    {
+     "name": "Anthony Kevin Cheetham",
+     "tracked": false
+    },
+    {
+     "name": "Ram Seshadri",
+     "tracked": true
+    }
+   ],
+   "abstract": "Hybrid manganese halides have attracted widespread attention because of their highly emissive optical properties. To understand the underlying structural factors that dictate the photoluminescence quantum yield (PLQY) of these materials, we report five new hybrid manganese bromides with the general formula AmMnBr4 [m = 1 or 2, A = dimethylammonium (DMA), 3-methylpiperidinium (3MP), 3-aminomethylpiperidinium (3AMP), heptamethylenimine (HEP), and trimethylphenylammonium (TMPEA)]. By studying the crystal structures and optical properties of these materials and combining our results with the findings from previously reported analogs, we have found a direct correlation between Mn···Mn distance and the PLQY, where high PLQYs are associated with long Mn···Mn distances. This effect can be viewed as a manifestation of the concentration-quenching effect, except these are in stoichiometric compounds with precise interatomic distances rather than random alloys. To gain better separation of the Mn centers and prevent energy transfer, a bulky singly protonated cation that avoids H-bonding is ideal. We have demonstrated this principle in one of our newly reported material, (TMPEA)2MnBr4, where a PLQY of 70.8% for a powder sample and 98% for a large single crystal sample is achieved. Our study reveals a generalized method for improving PLQYs in hybrid manganese bromides and is readily extended to designing all varieties of highly emissive hybrid materials.",
+   "link": "https://doi.org/10.1021/jacs.0c06039",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "manganese halide",
+    "halide",
+    "single crystal"
+   ],
+   "type": "article",
+   "cited_by": 438,
+   "seed": "Lingling Mao"
+  },
+  {
+   "id": "W2315233296",
+   "title": "Consequences of Optimal Bond Valence on Structural Rigidity and Improved Luminescence Properties in SrxBa2–xSiO4:Eu2+ Orthosilicate Phosphors",
+   "date": "2014-03-19",
+   "journal": "Chemistry of Materials",
+   "authors": [
+    {
+     "name": "Kristin A. Denault",
+     "tracked": false
+    },
+    {
+     "name": "Jakoah Brgoch",
+     "tracked": false
+    },
+    {
+     "name": "Michael W. Gaultois",
+     "tracked": false
+    },
+    {
+     "name": "Alexander A. Mikhailovsky",
+     "tracked": false
+    },
+    {
+     "name": "Ralf Petry",
+     "tracked": false
+    },
+    {
+     "name": "Holger Winkler",
+     "tracked": false
+    },
+    {
+     "name": "Steven P. DenBaars",
+     "tracked": false
+    },
+    {
+     "name": "Ram Seshadri",
+     "tracked": true
+    }
+   ],
+   "abstract": "The orthosilicate phosphors Sr x Ba 2– x SiO 4:Eu 2+ have now been known for over four decades and have found extensive recent use in solid-state white lighting. It is well-recognized in the literature and in practice that intermediate compositions in the solid-solutions between the orthosilicates Sr 2 SiO 4 and Ba 2 SiO 4 yield the best phosphor hosts when the thermal stability of luminescence is considered. We employ a combination of synchrotron X-ray diffraction, total scattering measurements, density functional theory calculations, and low-temperature heat capacity measurements, in conjunction with detailed temperature- and time-resolved studies of luminescence properties to understand the origins of the improved luminescence properties. We observe that in the intermediate compositions, the two cation sites in the crystal structure are optimally bonded as determined from bond valence sum calculations. Optimal bonding results in a more rigid lattice, as established by the intermediate compositions possessing the highest Debye temperature, which are determined experimentally from low-temperature heat capacity measurements. Greater rigidity in turn results in the highest luminescence efficiency for intermediate compositions at elevated temperatures.",
+   "link": "https://doi.org/10.1021/cm500116u",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor"
+   ],
+   "type": "article",
+   "cited_by": 389,
+   "seed": "Ram Seshadri"
+  },
+  {
+   "id": "W1997926068",
+   "title": "Synthesis and Photoluminescence of Nanocrystalline ZnS:Mn2+",
+   "date": "2001-08-01",
+   "journal": "Nano Letters",
+   "authors": [
+    {
+     "name": "J. F. Suyver",
+     "tracked": false
+    },
+    {
+     "name": "Sander F. Wuister",
+     "tracked": false
+    },
+    {
+     "name": "J. J. Kelly",
+     "tracked": false
+    },
+    {
+     "name": "Andries Meijerink",
+     "tracked": true
+    }
+   ],
+   "abstract": "The influence of the synthesis conditions on the properties of nanocrystalline ZnS:Mn 2+ is discussed. Different Mn 2+ precursors and different ratios of the precursor concentrations [S 2- ]/[Zn 2+ ] were used. The type of Mn 2+ precursor does not have an effect on the luminescence properties in the synthesis method described. On going from an excess of [Zn 2+ ] to an excess of [S 2- ] during the synthesis, the particle diameter increases from 3.7 to 5.1 nm, which is reflected by a change in the luminescence properties. Photoluminescence measurements also showed the absence of the ZnS defect luminescence around 450 nm when an excess [S 2- ] is used during the synthesis. This effect is explained by the filling of sulfur vacancies. The ZnS luminescence is quenched with an activation energy of 62 meV, which is assigned to the detrapping of a bound hole from such a vacancy.",
+   "link": "https://doi.org/10.1021/nl015551h",
+   "score": 3,
+   "core": 1,
+   "hits": [
+    "mn2+"
+   ],
+   "type": "article",
+   "cited_by": 365,
+   "seed": "Andries Meijerink"
+  },
+  {
+   "id": "W2982676999",
+   "title": "Dual-Band Luminescent Lead-Free Antimony Chloride Halides with Near-Unity Photoluminescence Quantum Efficiency",
+   "date": "2019-10-29",
+   "journal": "Chemistry of Materials",
+   "authors": [
+    {
+     "name": "Zhongyuan Li",
+     "tracked": false
+    },
+    {
+     "name": "Ye Li",
+     "tracked": false
+    },
+    {
+     "name": "Pei Liang",
+     "tracked": false
+    },
+    {
+     "name": "Tianliang Zhou",
+     "tracked": false
+    },
+    {
+     "name": "Le Wang",
+     "tracked": false
+    },
+    {
+     "name": "Rong‐Jun Xie",
+     "tracked": true
+    }
+   ],
+   "abstract": "Low-dimensional organic–inorganic metal halide hybrids (OIMHs) with an ultrabroad-band emission are promising as downconversion phosphors for solid-state lighting. However, toxicity of Pb and low photoluminescence quantum efficiency (PLQE) hamper their application. Herein, two zero-dimensional (0D) lead-free organic antimony (Sb) chloride (Cl) hybrids with dual-band emissions and PLQEs: (TTA) 2 SbCl 5 (TTA = tetraethylammonium) and (TEBA) 2 SbCl 5 (TEBA = benzyltriethylammonium) are reported. Both compounds show a single broad-band orange emission with a near-unity PLQE upon low-energy photons (e.g., 360 nm) excitation. The dual-band emission with an additional blue emission band upon high-energy photons (e.g., 300 nm) excitation enable (TTA) 2 SbCl 5 to be a single-component phosphor for white light emission with a PLQE of 68%, correlated color temperature (CCT) of 2360 K and color rendering index (CRI) of 84. Based on photoluminescence spectra measurements and density functional theory calculations, the dual-band emission is assigned to the radiative recombination from both singlet and triplet self-trapped excitons in inorganic [SbCl 5 ] 2– pyramids. In addition, both luminescent compounds exhibit excellent stability against humidity and thermal attacks. Using (TEBA) 2 SbCl 5 as a yellow downconversion material, highly stable white-light-emitting diodes with a Commission Internationale de l’Eclairage (CIE) of (0.36, 0.33), CCT of 4282 K, and CRI of 82 were demonstrated. These results validate that the title 0D lead-free OIMHs with a dual-band emission and a near-unity PLQE are promising luminescent materials for solid-state lighting.",
+   "link": "https://doi.org/10.1021/acs.chemmater.9b02935",
+   "score": 8,
+   "core": 1,
+   "hits": [
+    "organic-inorganic metal halide",
+    "metal halide",
+    "halide",
+    "lead-free",
+    "phosphor",
+    "light-emitting diode"
+   ],
+   "type": "article",
+   "cited_by": 355,
+   "seed": "Rong-Jun Xie"
+  },
+  {
+   "id": "W2164518392",
+   "title": "Preparation and Luminescence Spectra of Calcium‐ and Rare‐Earth (R = Eu, Tb, and Pr)‐Codoped α‐SiAlON Ceramics",
+   "date": "2002-05-01",
+   "journal": "Journal of the American Ceramic Society",
+   "authors": [
+    {
+     "name": "Rong‐Jun Xie",
+     "tracked": true
+    },
+    {
+     "name": "Mamoru Mitomo",
+     "tracked": false
+    },
+    {
+     "name": "Kyota Uheda",
+     "tracked": false
+    },
+    {
+     "name": "Fangfang Xu",
+     "tracked": false
+    },
+    {
+     "name": "Yoshio Akimune",
+     "tracked": false
+    }
+   ],
+   "abstract": "Rare‐earth‐doped oxynitride or nitride compounds have been reported to be luminescent and may then serve as new phosphors with good thermal and chemical stabilities. In this work, we report the photoluminescence (PL) spectra of europium‐, terbium‐, and praseodymium‐doped Ca‐α‐SiAlON ceramics. The highly dense ceramics were prepared by hot pressing at 1750°C for 1 h under 20 MPa in a nitrogen atmosphere. Europium‐doped Ca‐α‐SiAlON displayed a single broad emission band peaking at λ= 550–590 nm depending on the europium concentration. The emission bands in the spectra of europium‐doped Ca‐α‐SiAlONs were assigned to the allowed transition of Eu 2+ from the lowest crystal field component of 4 f 6 5 d to 8 S 7/2 (4 f 7) ground‐state level. The emission spectra of terbium‐ and praseodymium‐doped Ca‐α‐SiAlON ceramics both consisted of several sharp lines, which were attributed to the 5 D 4 → 7 F j (j = 3, 4, 5, 6) transitions of Tb 3+ and 3 P 0 → 3 H j (j = 3, 4, 5) transitions of Pr 3+, respectively. In particular, the terbium‐doped α‐SiAlON ceramics showed a strong green emission among these phosphors.",
+   "link": "https://doi.org/10.1111/j.1151-2916.2002.tb00250.x",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "europium",
+    "phosphor"
+   ],
+   "type": "article",
+   "cited_by": 351,
+   "seed": "Rong-Jun Xie"
+  },
+  {
+   "id": "W2282067974",
+   "title": "Chemical Unit Cosubstitution and Tuning of Photoluminescence in the Ca2(Al1–xMgx)(Al1–xSi1+x)O7:Eu2+ Phosphor",
+   "date": "2015-09-25",
+   "journal": "Journal of the American Chemical Society",
+   "authors": [
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    },
+    {
+     "name": "Chong‐Geng Ma",
+     "tracked": false
+    },
+    {
+     "name": "Maxim S. Molokeev",
+     "tracked": false
+    },
+    {
+     "name": "Quanlin Liu",
+     "tracked": false
+    },
+    {
+     "name": "Karl Rickert",
+     "tracked": false
+    },
+    {
+     "name": "Kenneth Reinhard Poeppelmeier",
+     "tracked": false
+    }
+   ],
+   "abstract": "The union of structural and spectroscopic modeling can accelerate the discovery and improvement of phosphor materials if guided by an appropriate principle. Herein, we describe the concept of \"chemical unit cosubstitution\" as one such potential design scheme. We corroborate this strategy experimentally and computationally by applying it to the Ca2(Al(1-x)Mg(x))(Al(1-x)Si(1+x))O7:Eu(2+) solid solution phosphor. The cosubstitution is shown to be restricted to tetrahedral sites, which enables the tuning of luminescent properties. The emission peaks shift from 513 to 538 nm with a decreasing Stokes shift, which has been simulated by a crystal-field model. The correlation between the 5d crystal-field splitting of Eu(2+) ions and the local geometry structure of the substituted sites is also revealed. Moreover, an energy decrease of the electron-phonon coupling effect is explained on the basis of the configurational coordinate model.",
+   "link": "https://doi.org/10.1021/jacs.5b08315",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor"
+   ],
+   "type": "article",
+   "cited_by": 338,
+   "seed": "Zhiguo Xia"
+  },
+  {
+   "id": "W4223930991",
+   "title": "Near‐Infrared Light‐Emitting Diodes utilizing a Europium‐Activated Calcium Oxide Phosphor with External Quantum Efficiency of up to 54.7%",
+   "date": "2022-05-16",
+   "journal": "Advanced Materials",
+   "authors": [
+    {
+     "name": "Jianwei Qiao",
+     "tracked": false
+    },
+    {
+     "name": "Shuai Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Xinquan Zhou",
+     "tracked": false
+    },
+    {
+     "name": "Weibin Chen",
+     "tracked": false
+    },
+    {
+     "name": "Romain Gautier",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Near-infrared (NIR) luminescence materials with broadband emissions are necessary for the development of light-emitting diodes (LEDs) based light sources. However, most known NIR-emitting materials are limited by their low external quantum efficiency. This work demonstrates how the photoluminescence quantum efficiency of europium-activated calcium oxide (CaO:Eu) NIR phosphor can be significantly improved and stabilized at operating temperatures of LEDs. A carbon paper wrapping technology is innovatively developed and used during the solid-state sintering to promote the reduction of Eu3+ into Eu2+ . In parallel, the oxygen vacancies in the CaO lattice are repaired utilizing GeO2 decomposition. Through this process, a record-high external quantum efficiency of 54.7% at 740 nm is obtained with a thermal stability greatly improved from 57% to 90% at 125 °C. The as-fabricated NIR-LEDs reach record photoelectric efficiency (100 mA@23.4%) and output power (100 mA @ 319.5 mW). This discovery of high-performance phosphors will open new research avenues for broadband NIR LED light sources in a variety of photonics applications.",
+   "link": "https://doi.org/10.1002/adma.202201887",
+   "score": 12,
+   "core": 3,
+   "hits": [
+    "eu2+",
+    "eu3+",
+    "europium",
+    "phosphor",
+    "light-emitting diode",
+    "led"
+   ],
+   "type": "article",
+   "cited_by": 333,
+   "seed": "Zhiguo Xia"
+  },
+  {
+   "id": "W1664477760",
+   "title": "Thermally stable luminescence of KSrPO4:Eu2+ phosphor for white light UV light-emitting diodes",
+   "date": "2007-04-09",
+   "journal": "Applied Physics Letters",
+   "authors": [
+    {
+     "name": "Yu-Sheng Tang",
+     "tracked": false
+    },
+    {
+     "name": "S.F. Hu",
+     "tracked": false
+    },
+    {
+     "name": "Chun Che Lin",
+     "tracked": true
+    },
+    {
+     "name": "Nitin C. Bagkar",
+     "tracked": false
+    },
+    {
+     "name": "Ru‐Shi Liu",
+     "tracked": false
+    }
+   ],
+   "abstract": "A novel blue phosphor based on phosphate host matrix, KSrPO4 doped with Eu2+, was prepared by solid state reaction. The phosphor invariably emits blue luminescence with a peak wavelength at 424nm under ultraviolet excitation at 360nm. Eu2+-doped KSrPO4 phosphors show higher thermally stable luminescence which was found to be better than commercially available Y3Al5O12:Ce3+ phosphor at temperature higher than 225°C.",
+   "link": "https://doi.org/10.1063/1.2721846",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "light-emitting diode"
+   ],
+   "type": "article",
+   "cited_by": 332,
+   "seed": "Chun-Che Lin"
+  },
+  {
+   "id": "W4214860510",
+   "title": "Seed‐Crystal‐Induced Cold Sintering Toward Metal Halide Transparent Ceramic Scintillators",
+   "date": "2022-03-25",
+   "journal": "Advanced Materials",
+   "authors": [
+    {
+     "name": "Kai Han",
+     "tracked": false
+    },
+    {
+     "name": "Kostiantyn Sakhatskyi",
+     "tracked": false
+    },
+    {
+     "name": "Jiance Jin",
+     "tracked": false
+    },
+    {
+     "name": "Qinyuan Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Maksym V. Kovalenko",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Scintillators with high spatial resolution at a low radiation dose rate are desirable for X-ray medical imaging. To challenge the state-of-art technology, it is necessary to design large-area wafers with high light yield, oriented light transport, and reduced light scattering. Here, a seed-crystal-induced cold sintering is adopted and a <001>-textured TPP2 MnBr4 (TPP: tetraphenylphosphonium) transparent ceramic is fabricated with a large-area wafer of 5 cm in diameter, exhibiting high optical transparency of above 68% over the 450-600 nm range. The compelling scintillation performance of the TPP2 MnBr4 wafer includes a light yield of ≈78 000 ± 2000 photons per MeV, a low detection limit 8.8 nanograys per second, about 625 times lower than the requirement of X-ray diagnostics (5500 nanograys per second), and an energy resolution of 17% for high-energy γ-rays (662 keV). X-ray imaging demonstrates a high spatial resolution of 15.7 lp mm-1 . Moreover, the designed material exhibits good retention of the radioluminescence intensity and light yield. This work presents a paradigm for achieving light-guiding properties with high transparency and large-area fabrication by grain orientation engineering, and the transparent, textured metal halide ceramic scintillator is expected to provide a route for advancement in the X-ray imaging of tomorrow.",
+   "link": "https://doi.org/10.1002/adma.202110420",
+   "score": 7,
+   "core": 1,
+   "hits": [
+    "mnbr4",
+    "metal halide",
+    "halide",
+    "scintillat",
+    "x-ray imaging"
+   ],
+   "type": "article",
+   "cited_by": 323,
+   "seed": "Zhiguo Xia"
+  },
+  {
+   "id": "W2093324283",
+   "title": "Synthesis, Structure, and Thermally Stable Luminescence of Eu2+-Doped Ba2Ln(BO3)2Cl (Ln = Y, Gd and Lu) Host Compounds",
+   "date": "2011-09-15",
+   "journal": "Inorganic Chemistry",
+   "authors": [
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    },
+    {
+     "name": "Xiaoming Wang",
+     "tracked": false
+    },
+    {
+     "name": "Yingxia Wang",
+     "tracked": false
+    },
+    {
+     "name": "Libing Liao",
+     "tracked": false
+    },
+    {
+     "name": "Xiping Jing",
+     "tracked": false
+    }
+   ],
+   "abstract": "A new family of chloroborate compounds, which was investigated from the viewpoint of rare earth ion activated phosphor materials, have been synthesized by a conventional high temperature solid-state reaction. The crystal structure and thermally stable luminescence of chloroborate phosphors Ba(2)Ln(BO(3))(2)Cl:Eu(2+) (Ln = Y, Gd, and Lu) have been reported in this paper. X-ray diffraction studies verify the successful isomorphic substitution for Ln(3+) sites in Ba(2)Ln(BO(3))(2)Cl by other smaller trivalent rare earth ions, such as Sm, Eu, Tb, Dy, Ho, Er, Tm, and Yb. The detailed structure information for Ba(2)Ln(BO(3))(2)Cl (Ln = Y, Gd, and Lu) by Rietveld analysis reveals that they all crystallize in a monoclinic P2(1)/m space group. These compounds display interesting and tunable photoluminescence (PL) properties after Eu(2+)-doping. Ba(2)Ln(BO(3))(2)Cl:Eu(2+) phosphors exhibit bluish-green/greenish-yellow light with peak wavelengths at 526, 548, and 511 nm under 365 UV light excitation for Ba(2)Y(BO(3))(2)Cl:Eu(2+), Ba(2)Gd(BO(3))(2)Cl:Eu(2+), and Ba(2)Lu(BO(3))(2)Cl:Eu(2+), respectively. Furthermore, they possess a high thermal quenching temperature. With the increase of temperature, the emission bands show blue shifts with broadening bandwidths and slightly decreasing emission intensities. It is expected that this series of chloroborate phosphors can be used in white-light UV-LEDs as a good wavelength-conversion phosphor.",
+   "link": "https://doi.org/10.1021/ic200988w",
+   "score": 6,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "led",
+    "display"
+   ],
+   "type": "article",
+   "cited_by": 314,
+   "seed": "Zhiguo Xia"
+  },
+  {
+   "id": "W3132061430",
+   "title": "Photoluminescence of Singlet/Triplet Self‐Trapped Excitons in Sb3+‐Based Metal Halides",
+   "date": "2021-02-18",
+   "journal": "Advanced Optical Materials",
+   "authors": [
+    {
+     "name": "Yuyu Jing",
+     "tracked": false
+    },
+    {
+     "name": "Ying Liu",
+     "tracked": false
+    },
+    {
+     "name": "Mingze Li",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Emerging lead‐free metal halides with low toxicity and unparalleled optoelectronic properties have attracted growing research interests, also demonstrating extensive application potentials. Among these, Sb3+‐based all‐inorganic/organic–inorganic hybrid metal halides become a vital group due to the special energy level distribution along with diverse optical properties. However, there remains a gap in understanding the relationship between the crystal structure and the radiation process of involved Sb3+ emission. Herein, the existing reports about Sb3+‐based luminescent metal halides are revisited and their structure–luminescence–application relationship is explored, and it is further established that the triplet self‐trapped excitons (STEs) emission of Sb3+ varies in different crystallographic environments and endows tunable luminescent performance. This work aims to provide constructive strategies in the further exploitation of Sb3+‐based metal halides, and also guides the structural design and photoluminescence tuning of doped metal halide materials.",
+   "link": "https://doi.org/10.1002/adom.202002213",
+   "score": 6,
+   "core": 1,
+   "hits": [
+    "hybrid metal halide",
+    "metal halide",
+    "halide",
+    "lead-free"
+   ],
+   "type": "article",
+   "cited_by": 310,
+   "seed": "Zhiguo Xia"
+  },
+  {
+   "id": "W3041988951",
+   "title": "Unraveling the Near-Unity Narrow-Band Green Emission in Zero-Dimensional Mn 2+ -Based Metal Halides: A Case Study of (C 10 H 16 N) 2 Zn 1– x Mn x Br 4 Solid Solutions",
+   "date": "2020-07-06",
+   "journal": "The Journal of Physical Chemistry Letters",
+   "authors": [
+    {
+     "name": "Guojun Zhou",
+     "tracked": false
+    },
+    {
+     "name": "Zhiyang Liu",
+     "tracked": false
+    },
+    {
+     "name": "Jinglong Huang",
+     "tracked": false
+    },
+    {
+     "name": "Maxim S. Molokeev",
+     "tracked": false
+    },
+    {
+     "name": "Zewen Xiao",
+     "tracked": false
+    },
+    {
+     "name": "Chong‐Geng Ma",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Zero-dimensional (0D) Mn2+-based metal halides are potential candidates as narrow-band green emitters, and thus it is critical to provide a structural understanding of the photophysical process. Herein, we propose that a sufficiently long Mn-Mn distance in 0D metal halides enables all Mn2+ centers to emit spontaneously, thereby leading to near-unity photoluminescence quantum yield. Taking lead-free (C10H16N)2Zn1-xMnxBr4 (x = 0-1) solid solution as an example, the Zn/Mn alloying inhibits the concentration quenching that is caused by the energy transfer of Mn2+. (C10H16N)2MnBr4 exhibits highly thermal stable luminescence even up to 150 °C with a narrow-band green emission at 518 nm and a full width at half maximum of 46 nm. The fabricated white light-emitting diode device shows a high luminous efficacy of 120 lm/W and a wide color gamut of 104% National Television System Committee standard, suggesting its potential for liquid crystal displays backlighting. These results provide a guidance for designing new narrow-band green emitters in Mn2+-based metal halides.",
+   "link": "https://doi.org/10.1021/acs.jpclett.0c01933",
+   "score": 11,
+   "core": 2,
+   "hits": [
+    "mn2+",
+    "0d metal halide",
+    "metal halide",
+    "halide",
+    "lead-free",
+    "light-emitting diode",
+    "display"
+   ],
+   "type": "article",
+   "cited_by": 292,
+   "seed": "Zhiguo Xia"
+  },
+  {
+   "id": "W2016472980",
+   "title": "Ca2Al3O6F:Eu2+: a green-emitting oxyfluoride phosphor for white light-emitting diodes",
+   "date": "2012-01-01",
+   "journal": "Journal of Materials Chemistry",
+   "authors": [
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    },
+    {
+     "name": "Ru‐Shi Liu",
+     "tracked": false
+    },
+    {
+     "name": "Kuan‐Wei Huang",
+     "tracked": false
+    },
+    {
+     "name": "Vadym Drozd",
+     "tracked": false
+    }
+   ],
+   "abstract": "A novel green-emitting phosphor Ca2Al3O6F:Eu2+ was synthesized and its photoluminescence (PL) properties were investigated for application in white light-emitting diodes (w-LEDs). This phosphor shows good absorption ranging from the ultraviolet to the blue region and a broad green emission band centered at 502 nm. The concentration quenching mechanism and fluorescence lifetime of Eu2+ emission in the Ca2Al3O6F:Eu2+ phosphors have been investigated. The key parameters for the fabrication of w-LED lamps, such as the temperature-dependent photoluminescence, microstructure and morphology, CIE value and quantum efficiency of Ca2Al3O6F:Eu2+ phosphors, have also been studied. The above results indicate that Ca2Al3O6F:Eu2+ is a good candidate as a green component for near UV-excited w-LEDs.",
+   "link": "https://doi.org/10.1039/c2jm32733c",
+   "score": 6,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "light-emitting diode",
+    "led"
+   ],
+   "type": "article",
+   "cited_by": 290,
+   "seed": "Zhiguo Xia"
+  },
+  {
+   "id": "W1983055887",
+   "title": "Wavelength-tunable and thermally stable Li-α-sialon:Eu2+ oxynitride phosphors for white light-emitting diodes",
+   "date": "2006-12-11",
+   "journal": "Applied Physics Letters",
+   "authors": [
+    {
+     "name": "Rong‐Jun Xie",
+     "tracked": true
+    },
+    {
+     "name": "Naoto Hirosaki",
+     "tracked": false
+    },
+    {
+     "name": "Mamoru Mitomo",
+     "tracked": false
+    },
+    {
+     "name": "Ken Sakuma",
+     "tracked": false
+    },
+    {
+     "name": "Naoki Kimura",
+     "tracked": false
+    }
+   ],
+   "abstract": "Eu 2 + -activated Li-α-sialon is a promising yellow phosphor for white light-emitting diodes (LEDs). This letter reports that the emission of Eu2+ in Li-α-sialon can be tuned widely (563–586nm) by tailoring the composition or controlling the Eu2+ concentration. The thermal stability of Li-α-sialon:Eu2+, relying a little on the composition and the Eu2+ concentration, remains high in a wide temperature range (25–200°C). Moreover, the chromaticity of Li-α-sialon:Eu2+ does not shift with changes in temperature. Using a single Li-α-sialon:Eu2+ phosphor, highly efficient white LEDs (46–55lm∕W) with different color temperatures (3000–5200K) can be fabricated.",
+   "link": "https://doi.org/10.1063/1.2402880",
+   "score": 6,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "light-emitting diode",
+    "led"
+   ],
+   "type": "article",
+   "cited_by": 283,
+   "seed": "Rong-Jun Xie"
+  },
+  {
+   "id": "W2316151271",
+   "title": "New Yellow-Emitting Whitlockite-type Structure Sr1.75Ca1.25(PO4)2:Eu2+ Phosphor for Near-UV Pumped White Light-Emitting Devices",
+   "date": "2014-04-29",
+   "journal": "Inorganic Chemistry",
+   "authors": [
+    {
+     "name": "Haipeng Ji",
+     "tracked": false
+    },
+    {
+     "name": "Zhaohui Huang",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    },
+    {
+     "name": "Maxim S. Molokeev",
+     "tracked": false
+    },
+    {
+     "name": "Victor V. Atuchin∥⊥",
+     "tracked": false
+    },
+    {
+     "name": "Minghao Fang",
+     "tracked": false
+    },
+    {
+     "name": "Saifang Huang",
+     "tracked": false
+    }
+   ],
+   "abstract": "New compound discovery is of interest in the field of inorganic solid-state chemistry. In this work, a whitlockite-type structure Sr1.75Ca1.25(PO4)2 newly found by composition design in the Sr3(PO4)2-Ca3(PO4)2 join was reported. Crystal structure and luminescence properties of Sr1.75Ca1.25(PO4)2:Eu(2+) were investigated, and the yellow-emitting phosphor was further employed in fabricating near-ultraviolet-pumped white light-emitting diodes (w-LEDs). The structure and crystallographic site occupancy of Eu(2+) in the host were identified via X-ray powder diffraction refinement using Rietveld method. The Sr1.75Ca1.25(PO4)2:Eu(2+) phosphors absorb in the UV-vis spectral region of 250-430 nm and exhibit an intense asymmetric broadband emission peaking at 518 nm under λex = 365 nm which is ascribed to the 5d-4f allowed transition of Eu(2+). The luminescence properties and mechanism are also investigated as a function of Eu(2+) concentration. A white LED device which is obtained by combining a 370 nm UV chip with commercial blue phosphor and the present yellow phosphor has been fabricated and exhibit good application properties.",
+   "link": "https://doi.org/10.1021/ic500230v",
+   "score": 6,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "light-emitting diode",
+    "led"
+   ],
+   "type": "article",
+   "cited_by": 277,
+   "seed": "Zhiguo Xia"
+  },
+  {
+   "id": "W2119249341",
+   "title": "Fundamental Limitations in the Performance of ${\\rm Ce}^{3+}$–, ${\\rm Pr}^{3+}$–, and ${\\rm Eu}^{2+}$–Activated Scintillators",
+   "date": "2010-06-01",
+   "journal": "IEEE Transactions on Nuclear Science",
+   "authors": [
+    {
+     "name": "Pieter Dorenbos",
+     "tracked": true
+    }
+   ],
+   "abstract": "The fundamental limits on the scintillation decay, scintillation yield, and X-ray or γ-ray energy resolution obtainable with Ce3+, Pr3+, and Eu2+activated inorganic scintillators are determined. Those limits are compared with what has been achieved today with scintillators like YAlO3:Ce, Lu2SiO5:Ce, LaCl3:Ce, LaBr3:Ce, Lul3:Ce, and emerging scintillators like Lu3Al5O12:Pr3+and SrI2:Eu2+. Higher scintillation yield not necessarily leads to better energy resolution; nonproportional scintillation yield with deposited amount of ionization energy is an important aspect too that will be addressed.",
+   "link": "https://doi.org/10.1109/tns.2009.2031140",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "scintillat"
+   ],
+   "type": "article",
+   "cited_by": 276,
+   "seed": "Pieter Dorenbos"
+  },
+  {
+   "id": "W2976097294",
+   "title": "Heavy Mn2+ Doped MgAl2O4 Phosphor for High‐Efficient Near‐Infrared Light‐Emitting Diode and the Night‐Vision Application",
+   "date": "2019-09-23",
+   "journal": "Advanced Optical Materials",
+   "authors": [
+    {
+     "name": "Enhai Song",
+     "tracked": false
+    },
+    {
+     "name": "Xingxing Jiang",
+     "tracked": false
+    },
+    {
+     "name": "Yayun Zhou",
+     "tracked": false
+    },
+    {
+     "name": "Zheshuai Lin",
+     "tracked": false
+    },
+    {
+     "name": "Shi Ye",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    },
+    {
+     "name": "Qinyuan Zhang",
+     "tracked": false
+    }
+   ],
+   "abstract": "Photoluminescence originated from doped activators in the solid state materials usually faces the challenge of concentration quenching, restricting the further increase of photoluminescence intensity. Herein, a new strategy is demonstrated by the heavy doping Mn2+ into MgAl2O4, leading to the broad‐band near‐infrared (NIR) emission peaking at ≈825 nm with a full width at half maximum of ≈125 nm, as well as high internal quantum efficiency of ≈53% upon 450 nm laser excitation. Density functional theory calculation and extend X‐ray absorption fine structure provide a understanding of Al3+/Mn2+ disorder and Mn2+–Mn2+ aggregation in spinel Mg1–xAl2O4:xMn2+ with high Mn2+ content, which enables the formation of superexchange coupled IVMn2+–VIMn2+ pair. The NIR light‐emitting diodes fabricated by the 450 nm blue chip and Mg0.50Al2O4:0.50Mn2+ phosphor gives a high NIR output power of ≈78.41 mW under a driven current of 120 mA, and night‐vision application as light source in the dark is demonstrated. This work opens new paths for rational design of efficient broad‐band NIR emitting phosphor, and also provides new insights into the Mn2+ luminescence and the applications.",
+   "link": "https://doi.org/10.1002/adom.201901105",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "mn2+",
+    "phosphor",
+    "light-emitting diode"
+   ],
+   "type": "article",
+   "cited_by": 275,
+   "seed": "Zhiguo Xia"
+  },
+  {
+   "id": "W2319941792",
+   "title": "Optical Properties of Eu2+ in α-SiAlON",
+   "date": "2004-07-20",
+   "journal": "The Journal of Physical Chemistry B",
+   "authors": [
+    {
+     "name": "Rong‐Jun Xie",
+     "tracked": true
+    },
+    {
+     "name": "Naoto Hirosaki",
+     "tracked": false
+    },
+    {
+     "name": "Mamoru Mitomo",
+     "tracked": false
+    },
+    {
+     "name": "Yoshinobu Yamamoto",
+     "tracked": false
+    },
+    {
+     "name": "Takayuki Suehiro",
+     "tracked": false
+    },
+    {
+     "name": "Ken Sakuma",
+     "tracked": false
+    }
+   ],
+   "abstract": "New interesting α-SiAlON:Eu-based yellow oxynitride phosphors with the formula (Ca x Eu y )Si 12 - 2 x - 3 y Al 2 x +3 y O y N 16 - y ( x = 0.2−2.2, y = 0−0.25) have been prepared, and the effects of the activator concentration and the overall composition of the host lattice on optical properties have been investigated. It has been demonstrated that the Eu 2+ -doped α-SiAlON phosphors absorb strongly in the UV−visible part of the electromagnetic spectrum and exhibit an intense emission band with peaks at 583−605 nm. We have shown that the optical properties depend greatly on the Eu 2+ concentration and the overall composition of the host lattice. The results indicate a concentration quenching effect at y ≥ 0.075 and a systematic red-shift in emission wavelength as the Ca 2+ or the Eu 2+ concentration increases.",
+   "link": "https://doi.org/10.1021/jp048295g",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor"
+   ],
+   "type": "article",
+   "cited_by": 273,
+   "seed": "Rong-Jun Xie"
+  },
+  {
+   "id": "W4239447883",
+   "title": "Luminescence of nanocrystalline ZnSe:Mn2+",
+   "date": "2000-01-01",
+   "journal": "Physical Chemistry Chemical Physics",
+   "authors": [
+    {
+     "name": "J. F. Suyver",
+     "tracked": false
+    },
+    {
+     "name": "Sander F. Wuister",
+     "tracked": false
+    },
+    {
+     "name": "J. J. Kelly",
+     "tracked": false
+    },
+    {
+     "name": "Andries Meijerink",
+     "tracked": true
+    }
+   ],
+   "abstract": "The luminescence properties of nanocrystalline ZnSe:Mn2+ prepared ia an inorganic chemical synthesis are described. Photoluminescence spectra show distinct ZnSe and Mn2+ related emissions, both of which are excited ia the ZnSe host lattice. The Mn2+ emission wavelength and the associated luminescence decay time depend on the concentration of Mn2+ incorporated in the ZnSe lattice. Temperature-dependent photoluminescence spectra and photoluminescence lifetime measurements are also presented and the results are compared with those of Mn2+ in bulk ZnSe.",
+   "link": "https://doi.org/10.1039/b006950g",
+   "score": 3,
+   "core": 1,
+   "hits": [
+    "mn2+"
+   ],
+   "type": "article",
+   "cited_by": 251,
+   "seed": "Andries Meijerink"
+  },
+  {
+   "id": "W4321327290",
+   "title": "Energy‐Trapping Management in X‐Ray Storage Phosphors for Flexible 3D Imaging",
+   "date": "2023-03-09",
+   "journal": "Advanced Materials",
+   "authors": [
+    {
+     "name": "Xinquan Zhou",
+     "tracked": false
+    },
+    {
+     "name": "Kai Han",
+     "tracked": true
+    },
+    {
+     "name": "Yexin Wang",
+     "tracked": false
+    },
+    {
+     "name": "Jiance Jin",
+     "tracked": false
+    },
+    {
+     "name": "Shang‐Da Jiang",
+     "tracked": false
+    },
+    {
+     "name": "Qinyuan Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "X-ray imaging has received sustained attention for healthcare diagnostics and nondestructive inspection. To develop photonic materials with tunable photophysical properties in principle accelerates radiation detection technologies. Here the rational design and synthesis of doped halide perovskite CsCdCl3 :Mn2+ , R4+ (R = Ti, Zr, Hf, and Sn) are reported as next generation X-ray storage phosphors, and the capability is greatly improved by trap management via Mn2+ site occupation manipulation and heterovalent substitution. Specially, CsCdCl3 :Mn2+ , Zr4+ displays zero-thermal-quenching (TQ) radioluminescence and anti-TQ X-ray-activated persistent luminescence even up to 448 K, further revealing the charge-carrier compensation and redeployment mechanisms. X-ray imaging with the resolution of 12.5 lp mm-1 is demonstrated, and convenient 3D X-ray imaging for the curved objects is realized in a time-lapse manner. This work demonstrates efficient modulation of energy traps to achieve high storage capacities and promote future research into flexible X-ray detectors.",
+   "link": "https://doi.org/10.1002/adma.202212022",
+   "score": 8,
+   "core": 1,
+   "hits": [
+    "mn2+",
+    "halide",
+    "perovskite",
+    "phosphor",
+    "display",
+    "x-ray imaging"
+   ],
+   "type": "article",
+   "cited_by": 249,
+   "seed": "Kai Han"
+  },
+  {
+   "id": "W2905307091",
+   "title": "Quantum-Cutting Luminescent Solar Concentrators Using Ytterbium-Doped Perovskite Nanocrystals",
+   "date": "2018-12-10",
+   "journal": "Nano Letters",
+   "authors": [
+    {
+     "name": "Xiao Dong Luo",
+     "tracked": false
+    },
+    {
+     "name": "Tao Ding",
+     "tracked": false
+    },
+    {
+     "name": "Xue Liu",
+     "tracked": false
+    },
+    {
+     "name": "Yuan Liu",
+     "tracked": false
+    },
+    {
+     "name": "Kaifeng Wu",
+     "tracked": true
+    }
+   ],
+   "abstract": "We introduce and demonstrate the concept of quantum-cutting luminescent solar concentrators (QC-LSCs) using Yb3+-doped perovskite nanocrystals. These NCs feature a photoluminescence quantum yield approaching 200% and virtually zero self-absorption loss of PL photons, defining a new upper limit of 150% for the internal optical efficiency (ηint) of LSCs that is almost independent of LSC sizes. An un-optimized 25 cm2 QC-LSC fabricated from Yb3+-doped CsPbCl3 NCs already displayed an ηint of 118.1 ± 6.7% that is 2-fold higher than previous records using Mn2+-doped quantum dots (QDs). If using CsPbCl xBr3- x NCs capable of absorbing ∼7.6% of solar photons, the projected external optical efficiency (ηext) of QC-LSCs can exceed 10% for >100 cm2 devices, which still remains a challenge in the field. The advantage of QC-LSCs over conventional QD-LSCs becomes especially obvious with increasing LSC sizes, which is predicted to exhibit a more than 4-fold efficiency enhancement in the case of window-size (1 m2) devices.",
+   "link": "https://doi.org/10.1021/acs.nanolett.8b03966",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "mn2+",
+    "perovskite"
+   ],
+   "type": "article",
+   "cited_by": 232,
+   "seed": "Kaifeng Wu"
+  },
+  {
+   "id": "W2048412085",
+   "title": "Highly efficient white-light-emitting diodes fabricated with short-wavelength yellow oxynitride phosphors",
+   "date": "2006-03-06",
+   "journal": "Applied Physics Letters",
+   "authors": [
+    {
+     "name": "Rong‐Jun Xie",
+     "tracked": true
+    },
+    {
+     "name": "Naoto Hirosaki",
+     "tracked": false
+    },
+    {
+     "name": "Mamoru Mitomo",
+     "tracked": false
+    },
+    {
+     "name": "Kosei Takahashi",
+     "tracked": false
+    },
+    {
+     "name": "Ken Sakuma",
+     "tracked": false
+    }
+   ],
+   "abstract": "We have already reported orangish yellow Ca–α-SiAlON:Eu2+ phosphors, and applied them to fabricate warm white light-emitting diodes (LEDs). In this letter, we report on greenish yellow Li–α-SiAlON:Eu2+ phosphors, and use them to create daylight when coupled to an InGaN blue LED chip (460nm). The newly discovered Li–α-SiAlON:Eu2+ phosphors emit at shorter wavelengths of 573–577nm under the 460nm excitation, and exhibit a smaller Stokes shift than Ca–α-SiAlON:Eu2+ does. By using this short-wavelength yellow oxynitride phosphor, bright daylight emissions from white LEDs can be generated. Thus, highly efficient white LEDs with tunable white light can be fabricated with α-SiAlON:Eu2+ phosphors, enabling them for a wider range of applications.",
+   "link": "https://doi.org/10.1063/1.2182067",
+   "score": 6,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "light-emitting diode",
+    "led"
+   ],
+   "type": "article",
+   "cited_by": 227,
+   "seed": "Rong-Jun Xie"
+  },
+  {
+   "id": "W4311124289",
+   "title": "A Melt‐Quenched Luminescent Glass of an Organic–Inorganic Manganese Halide as a Large‐Area Scintillator for Radiation Detection",
+   "date": "2023-01-11",
+   "journal": "Angewandte Chemie International Edition",
+   "authors": [
+    {
+     "name": "Jianbin Luo",
+     "tracked": false
+    },
+    {
+     "name": "Jun‐Hua Wei",
+     "tracked": false
+    },
+    {
+     "name": "Zhizhong Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Zi‐Lin He",
+     "tracked": false
+    },
+    {
+     "name": "Dai‐Bin Kuang",
+     "tracked": true
+    }
+   ],
+   "abstract": "Glass is a group of materials with appealing qualities, including simplicity in fabrication, durability, and high transparency, and they play a crucial role in the optics field. In this paper, a new organic-inorganic metal halide luminescent glass exhibiting >78 % transmittance at 506-800 nm range together with a high photoluminescence quantum yield (PLQY) of 28.5 % is reported through a low-temperature melt-quenching approach of pre-synthesized (HTPP)2 MnBr4 (HTPP=hexyltriphenylphosphonium) single crystal. Temperature-dependent X-ray diffraction, polarizing microscopy, and molecular dynamics simulations were combined to investigate the glass-crystal interconversion process, revealing the disordered nature of the glassy state. Benefiting from the transparent nature, (HTPP)2 MnBr4 glass yields an outstanding spatial resolution of 10 lp mm-1 for X-ray imaging. The superb optical properties and facility of large-scale fabrication distinguish the organic-inorganic metal halide glass as a highly promising class of materials for optical devices.",
+   "link": "https://doi.org/10.1002/anie.202216504",
+   "score": 15,
+   "core": 3,
+   "hits": [
+    "mnbr4",
+    "manganese halide",
+    "organic-inorganic metal halide",
+    "metal halide",
+    "halide",
+    "glass",
+    "single crystal",
+    "scintillat",
+    "x-ray imaging"
+   ],
+   "type": "article",
+   "cited_by": 225,
+   "seed": "Daibin Kuang"
+  },
+  {
+   "id": "W2115263015",
+   "title": "Robust thermal performance of Sr2Si5N8:Eu2+: An efficient red emitting phosphor for light emitting diode based white lighting",
+   "date": "2011-12-12",
+   "journal": "Applied Physics Letters",
+   "authors": [
+    {
+     "name": "Stuart E. Brinkley",
+     "tracked": false
+    },
+    {
+     "name": "Nathan A. Pfaff",
+     "tracked": false
+    },
+    {
+     "name": "Kristin A. Denault",
+     "tracked": false
+    },
+    {
+     "name": "Zhijun Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Hubertus T. Hintzen",
+     "tracked": false
+    },
+    {
+     "name": "Ram Seshadri",
+     "tracked": true
+    },
+    {
+     "name": "Shuji Nakamura",
+     "tracked": false
+    },
+    {
+     "name": "Steven P. DenBaars",
+     "tracked": false
+    }
+   ],
+   "abstract": "An important component to the advent of solid state lighting technology is the development of inorganic crystalline phosphors for efficient conversion of photons from blue light emitting diodes (LEDs) to other visible wavelengths for greater color rendering and “warmer” white lighting. We present the results of a recently developed rare earth doped nitride-based red emitting phosphor, Sr2Si5N8:Eu2+, combined with GaN-based blue emitting LEDs and YAG:Ce phosphor for improved white lighting applications. A unique remote phosphor packaging approach was used in all testing to isolate LED performance from phosphor performance. Luminous efficacies were achieved at 94 lm/W with an improved color rendering index (CRI) of 72, mixing red phosphor with YAG:Ce. The Sr2Si5N8:Eu2+ red emitting phosphor was found to have a low temperature sensitivity (only 28% power reduction at 150 °C) and greater luminous performance at low concentrations in the encapsulant by weight relative to other typical red emitting phosphors.",
+   "link": "https://doi.org/10.1063/1.3666785",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "led"
+   ],
+   "type": "article",
+   "cited_by": 221,
+   "seed": "Ram Seshadri"
+  },
+  {
+   "id": "W2532661174",
+   "title": "Ca1−xLixAl1−xSi1+xN3:Eu2+ solid solutions as broadband, color-tunable and thermally robust red phosphors for superior color rendition white light-emitting diodes",
+   "date": "2016-04-15",
+   "journal": "Light: Science & Applications",
+   "authors": [
+    {
+     "name": "Le Wang",
+     "tracked": false
+    },
+    {
+     "name": "Rong‐Jun Xie",
+     "tracked": true
+    },
+    {
+     "name": "Yuanqiang Li",
+     "tracked": false
+    },
+    {
+     "name": "Xiaojun Wang",
+     "tracked": false
+    },
+    {
+     "name": "Chong‐Geng Ma",
+     "tracked": false
+    },
+    {
+     "name": "Dong Luo",
+     "tracked": false
+    },
+    {
+     "name": "Takashi Takeda",
+     "tracked": false
+    },
+    {
+     "name": "Yi‐Ting Tsai",
+     "tracked": false
+    },
+    {
+     "name": "Ru‐Shi Liu",
+     "tracked": false
+    },
+    {
+     "name": "Naoto Hirosaki",
+     "tracked": false
+    }
+   ],
+   "abstract": "Color rendition, luminous efficacy and reliability are three key technical parameters for white light-emitting diodes (wLEDs) that are dominantly determined by down-conversion phosphors. However, there is usually an inevitable trade-off between color rendition and luminescence efficacy because the spectrum of red phosphor (that is, spectral broadness and position) cannot satisfy them simultaneously. In this work, we report a very promising red phosphor that can minimize the aforementioned trade-off via structure and band-gap engineering, achieved by introducing isostructural LiSi2N3 into CaAlSiN3:Eu2+. The solid solution phosphors show both substantial spectra broadening (88→117 nm) and blueshift (652→642 nm), along with a significant improvement in thermal quenching (only a 6% reduction at 150 °C), which are strongly associated with electronic and crystal structure evolutions. The broadband and robust red phosphor thus enables fabrication of super-high color rendering wLEDs (Ra=95 and R9=96) concurrently with the maintenance of a high-luminous efficacy (101 lm W-1), validating its superiority in high-performance solid state lightings over currently used red phosphors.",
+   "link": "https://doi.org/10.1038/lsa.2016.155",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "light-emitting diode"
+   ],
+   "type": "article",
+   "cited_by": 218,
+   "seed": "Rong-Jun Xie"
+  },
+  {
+   "id": "W2577067464",
+   "title": "Tuning of Photoluminescence and Local Structures of Substituted Cations in xSr2Ca(PO4)2–(1 – x)Ca10Li(PO4)7:Eu2+ Phosphors",
+   "date": "2017-01-30",
+   "journal": "Chemistry of Materials",
+   "authors": [
+    {
+     "name": "Mingyue Chen",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    },
+    {
+     "name": "Maxim S. Molokeev",
+     "tracked": false
+    },
+    {
+     "name": "Ting Wang",
+     "tracked": true
+    },
+    {
+     "name": "Quanlin Liu",
+     "tracked": false
+    }
+   ],
+   "abstract": "Local structure modification in solid solution is an essential part of photoluminescence tuning of rare earth doped solid state phosphors. Herein we report a new solid solution phosphor of Eu 2+ -doped x Sr 2 Ca(PO 4 ) 2 –(1 – x )Ca 10 Li(PO 4 ) 7 (0 ≤ x ≤ 1), which share the same β-Ca 3 (PO 4 ) 2 type structure in the full composition range. Depending on the x parameter variation in x Sr 2 Ca(PO 4 ) 2 –(1 – x )Ca 10 Li(PO 4 ) 7:Eu 2+, the vacancies generated in the M(4) site enable the nonlinear variation of cell parameters and volume, and this increases the magnitude of M(4)O 6 polyhedra distortion. The local structure modulation around the Eu 2+ ions causes different luminescent behaviors of the two-peak emission and induces the photoluminescence tuning. The shift of the emission peaks in the solid solution phosphors with different compositions has been discussed. It remains invariable at x ≤ 0.5, but the red-shift is observed at x > 0.5 which is attributed to combined effect of the crystal field splitting, Stokes shift, and energy transfer between Eu 2+ ions. The temperature-dependent luminescence measurements are also performed, and it is shown that the photoionization process is responsible for the quenching effect.",
+   "link": "https://doi.org/10.1021/acs.chemmater.7b00006",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor"
+   ],
+   "type": "article",
+   "cited_by": 215,
+   "seed": "Ting Wang"
+  },
+  {
+   "id": "W2339361039",
+   "title": "Narrow-Band Green-Emitting Phosphor Ba2LiSi7AlN12:Eu2+ with High Thermal Stability Discovered by a Single Particle Diagnosis Approach",
+   "date": "2015-08-21",
+   "journal": "Chemistry of Materials",
+   "authors": [
+    {
+     "name": "Takashi Takeda",
+     "tracked": false
+    },
+    {
+     "name": "Naoto Hirosaki",
+     "tracked": false
+    },
+    {
+     "name": "Shiro Funahshi",
+     "tracked": false
+    },
+    {
+     "name": "Rong‐Jun Xie",
+     "tracked": true
+    }
+   ],
+   "abstract": "The narrow-band green-emitting phosphor Ba 2 LiSi 7 AlN 12:Eu 2+ was discovered by analyzing a single particle in a powder mixture, which we call the single particle diagnosis approach. Single crystal X-ray diffraction analysis of the particle revealed that Ba 2 LiSi 7 AlN 12:Eu 2+ crystallizes in the Pnnm space group (No. 58) with a = 14.0941 Å, b = 4.8924 Å, c = 8.0645 Å, and Z = 2. The crystal structure is composed of a corner-sharing (Si,Al)N 4 corrugated layer and edge-sharing (Si,Al)N 4 and LiN 4 tetrahedra. Ba(Eu) occupies the one-dimensional channel in a zigzag manner. The luminescence properties were also measured using a single crystalline particle. Ba 2 LiSi 7 AlN 12:Eu 2+ shows a green luminescence peak at approximately 515 nm with a narrow full-width at half-maximum of 61 nm. It shows high quantum efficiency of 79% with 405 nm excitation and a small decrease of luminescence intensity even at 300 °C.",
+   "link": "https://doi.org/10.1021/acs.chemmater.5b01464",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "single crystal",
+    "phosphor"
+   ],
+   "type": "article",
+   "cited_by": 211,
+   "seed": "Rong-Jun Xie"
+  },
+  {
+   "id": "W4282931987",
+   "title": "Zero‐Dimensional Zn‐Based Halides with Ultra‐Long Room‐Temperature Phosphorescence for Time‐Resolved Anti‐Counterfeiting",
+   "date": "2022-07-08",
+   "journal": "Angewandte Chemie International Edition",
+   "authors": [
+    {
+     "name": "Jun‐Hua Wei",
+     "tracked": false
+    },
+    {
+     "name": "Wei‐Tao Ou",
+     "tracked": false
+    },
+    {
+     "name": "Jianbin Luo",
+     "tracked": false
+    },
+    {
+     "name": "Dai‐Bin Kuang",
+     "tracked": true
+    }
+   ],
+   "abstract": "Though fluorescence-tag-based anti-counterfeiting technology has distinguished itself with cost-effective features and huge information loading capacity, the clonable decryption process of spatial-resolved anti-counterfeiting cannot meet the requirements for high-security-level anti-counterfeiting. Herein, we demonstrate a spatial-time-dual-resolved anti-counterfeiting system based on new organic-inorganic hybrid halides BAPPZn2 (Cly Br1-y )8 (BAPP=1,4-bis(3-ammoniopropyl)piperazinium, y=0-1) with ultra-long room-temperature phosphorescence (RTP). Remarkably, the afterglow lifetime can be facilely tuned by regulating the halide-induced heavy-atom effect and can be identified by the naked eyes or with the help of a simple machine vision system. Therefore, the short-lived unicolor fluorescence and lasting-time-tunable RTP provide the prerequisites for unicolor-time-resolved anti-counterfeiting, which lowers the decryption-device requirements and further provides the design strategy of advanced portable anti-counterfeiting technology.",
+   "link": "https://doi.org/10.1002/anie.202207985",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "organic-inorganic hybrid halide",
+    "halide"
+   ],
+   "type": "article",
+   "cited_by": 205,
+   "seed": "Daibin Kuang"
+  },
+  {
+   "id": "W2052937963",
+   "title": "Synthesis, crystal structure and luminescence characteristics of a novel red phosphor Ca19Mg2(PO4)14:Eu3+ for light emitting diodes and field emission displays",
+   "date": "2013-01-01",
+   "journal": "Journal of Materials Chemistry C",
+   "authors": [
+    {
+     "name": "Ge Zhu",
+     "tracked": false
+    },
+    {
+     "name": "Zhipeng Ci",
+     "tracked": false
+    },
+    {
+     "name": "Yurong Shi",
+     "tracked": false
+    },
+    {
+     "name": "Meidan Que",
+     "tracked": false
+    },
+    {
+     "name": "Qian Wang",
+     "tracked": false
+    },
+    {
+     "name": "Yuhua Wang",
+     "tracked": true
+    }
+   ],
+   "abstract": "In order to explore a new family of phosphate phosphors, the synthesis and crystal structure of a novel phosphate family, Ca19M2(PO4)14 (M = Mg, Zn, Mn), were investigated. Eu3+ doped Ca19Mg2(PO4)14 red phosphor was also successfully synthesized with the objective of application in ultraviolet-based light-emitting diodes (LEDs) and field emission displays (FEDs). The characteristic photoluminescence properties were studied in detail by photoluminescence excitation (PLE), emission (PL) spectra and decay times. The Ca19Mg2(PO4)14:0.06Eu3+ phosphor offers higher brightness and thermal stability than the commercial Y2O3:Eu3+. The unexpected temperature-dependent luminescence from higher 5D1 states was observed and was explained via the configuration coordinate diagram. The cathodoluminescence (CL) spectra as a function of accelerating voltage and probe current were also measured. Excellent degradation properties with good color stability were obtained by continuous low-voltage electron-beam excitation of the phosphor. The results indicate that the phosphor Ca19Mg2(PO4)14:0.06Eu3+ can be a suitable red-emitting phosphor candidate for LEDs and FEDs.",
+   "link": "https://doi.org/10.1039/c3tc31263a",
+   "score": 7,
+   "core": 1,
+   "hits": [
+    "eu3+",
+    "phosphor",
+    "light-emitting diode",
+    "led",
+    "display"
+   ],
+   "type": "article",
+   "cited_by": 204,
+   "seed": "Yuhua Wang"
+  },
+  {
+   "id": "W2605716169",
+   "title": "Efficient and Stable Luminescence from Mn2+ in Core and Core–Isocrystalline Shell CsPbCl3 Perovskite Nanocrystals",
+   "date": "2017-04-23",
+   "journal": "Chemistry of Materials",
+   "authors": [
+    {
+     "name": "Kunyuan Xu",
+     "tracked": false
+    },
+    {
+     "name": "Chun Che Lin",
+     "tracked": true
+    },
+    {
+     "name": "Xiaobin Xie",
+     "tracked": false
+    },
+    {
+     "name": "Andries Meijerink",
+     "tracked": true
+    }
+   ],
+   "abstract": "There has been a growing interest in applying CsPbX3 (X = Cl, Br, I) nanocrystals (NCs) for optoelectronic application. However, research on doping of this new class of promising NCs with optically active and/or magnetic transition metal ions is still limited. Here we report a facile room temperature method for Mn2+ doping into CsPbCl3 NCs. By addition of a small amount of concentrated HCl acid to a clear solution containing Mn2+, Cs+, and Pb2+ precursors, Mn2+-doped CsPbCl3 NCs with strong orange luminescence of Mn2+ at ∼600 nm are obtained. Mn2+-doped CsPbCl3 NCs show the characteristic cubic phase structure very similar to the undoped counterpart, indicating that the nucleation and growth mechanism are not significantly modified for the doping concentrations realized (0.1 at. % - 2.1 at. %). To enhance the Mn2+ emission intensity and to improve the stability of the doped NCs, isocrystalline shell growth was applied. Growth of an undoped CsPbCl3 shell greatly enhanced the emission intensity of Mn2+ and resulted in lengthening the radiative lifetime of the Mn2+ emission to 1.4 ms. The core-shell NCs also show superior thermal stability and no thermal degradation up to at least 110 °C, which is important in applications.",
+   "link": "https://doi.org/10.1021/acs.chemmater.7b00345",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "mn2+",
+    "perovskite"
+   ],
+   "type": "article",
+   "cited_by": 192,
+   "seed": "Chun-Che Lin"
+  },
+  {
+   "id": "W2086678207",
+   "title": "Design, synthesis and characterization of a novel yellow long-persistent phosphor: Ca2BO3Cl:Eu2+,Dy3+",
+   "date": "2013-01-01",
+   "journal": "Journal of Materials Chemistry C",
+   "authors": [
+    {
+     "name": "Wei Zeng",
+     "tracked": false
+    },
+    {
+     "name": "Yuhua Wang",
+     "tracked": true
+    },
+    {
+     "name": "Shaochun Han",
+     "tracked": false
+    },
+    {
+     "name": "Wenbo Chen",
+     "tracked": false
+    },
+    {
+     "name": "Gen Li",
+     "tracked": false
+    },
+    {
+     "name": "Yanzhao Wang",
+     "tracked": false
+    },
+    {
+     "name": "Yan Wen",
+     "tracked": false
+    }
+   ],
+   "abstract": "A novel yellow emitting long-persistent phosphor Ca2BO3Cl:Eu2+,Dy3+ is developed. The incorporation of Dy3+ ions, which act as trap centers, largely extends the thermoluminescence characteristics and evidently enhances the persistent luminescence behavior of the phosphor. Both fluorescence and phosphorescence spectra of Ca2BO3Cl:Eu2+,Dy3+ reveal only one asymmetric broad emission band located at 580 nm, ascribed to the 5d–4f transitions of Eu2+ ions in two different sites. With the optimum doping concentration and sufficient excitation with UV light, the afterglow of samples can persist over 48 h above the recognizable intensity level (≥0.32 mcd m−2), a phenomenon that is infrequent and excellent. Furthermore, Ca2BO3Cl possesses an indirect bandgap of about 5.1 eV. Detailed processes and possible mechanism are studied and discussed.",
+   "link": "https://doi.org/10.1039/c3tc30182f",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor"
+   ],
+   "type": "article",
+   "cited_by": 187,
+   "seed": "Yuhua Wang"
+  },
+  {
+   "id": "W2015608232",
+   "title": "Persistent and Photostimulated Red Emission in CaS:Eu2+,Dy3+ Nanophosphors",
+   "date": "2015-01-21",
+   "journal": "Advanced Optical Materials",
+   "authors": [
+    {
+     "name": "Diana C. Rodríguez Burbano",
+     "tracked": false
+    },
+    {
+     "name": "Suchinder K. Sharma",
+     "tracked": false
+    },
+    {
+     "name": "Pieter Dorenbos",
+     "tracked": true
+    },
+    {
+     "name": "Bruno Viana",
+     "tracked": false
+    },
+    {
+     "name": "John A. Capobianco",
+     "tracked": false
+    }
+   ],
+   "abstract": "The persistent and near‐infrared photostimulated optical properties of CaS nanoparticles and CaS:Eu2+ and CaS:Eu2+,Dy3+ nanophosphors are presented. Proposed mechanisms are elucidated for both phenomena by carrying out wavelength‐resolved, thermally stimulated luminescence (TSL) and photostimulated luminescence (PSL) measurements. After UV (254 nm) irradiation, blue persistent and near‐infrared photostimulated luminescence is obtained due to the presence of intrinsic defects in CaS nanoparticles. By introducing Eu2+ as a dopant, the formation of shallow traps below the conduction band is observed and red persistent and near‐infrared PSL is obtained. Dy3+ is added as a codopant to create shallow and near‐infrared photostimulated deeper traps, lengthening the strong red persistent luminescence to 5 h and PSL time to 18 min.",
+   "link": "https://doi.org/10.1002/adom.201400562",
+   "score": 3,
+   "core": 1,
+   "hits": [
+    "eu2+"
+   ],
+   "type": "article",
+   "cited_by": 185,
+   "seed": "Pieter Dorenbos"
+  },
+  {
+   "id": "W2124546824",
+   "title": "Combinatorial Approach to the Development of a Single Mass YVO4:Bi3+,Eu3+ Phosphor with Red and Green Dual Colors for High Color Rendering White Light-Emitting Diodes",
+   "date": "2010-06-18",
+   "journal": "Journal of Combinatorial Chemistry",
+   "authors": [
+    {
+     "name": "Lei Chen",
+     "tracked": false
+    },
+    {
+     "name": "Kuo-Ju Chen",
+     "tracked": false
+    },
+    {
+     "name": "Chun Che Lin",
+     "tracked": true
+    },
+    {
+     "name": "Cheng‐I Chu",
+     "tracked": false
+    },
+    {
+     "name": "S.F. Hu",
+     "tracked": false
+    },
+    {
+     "name": "M. H. Lee",
+     "tracked": false
+    },
+    {
+     "name": "Ru‐Shi Liu",
+     "tracked": false
+    }
+   ],
+   "abstract": "Instead of developing a novel red phosphor individually, this work proposes the production of white light by combining a near-ultraviolet/ultraviolet diode chip with blue and special yellow phosphors: the yellow phosphor includes the red and green components with high color saturation. The availability of this scheme is demonstrated by preparing a white light-emitting diode (WLED) with color rendering index (Ra) up to 90.3. The desired single-mass yellow phosphor is successfully screened out from the YVO(4):Bi(3+),Eu(3+) system by using a combinatorial chemistry approach. When the emission color and luminous efficiency are both considered, the best composition for producing white light is (Y(1-s-t)Bi(s)Eu(t))VO(4) with 0.040 < or = s < or = 0.050 and 0 < t < or = 0.015. The red component that is required for a high-Ra WLED is obtained through sensitizing luminescence of Eu(3+) by Bi(3+) in a YVO(4) host; meanwhile, both Bi(3+) and Eu(3+) emission are improved by keeping the Bi(3+) and Eu(3+) contents close to the critical concentration.",
+   "link": "https://doi.org/10.1021/cc100063x",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "eu3+",
+    "phosphor",
+    "light-emitting diode"
+   ],
+   "type": "article",
+   "cited_by": 154,
+   "seed": "Chun-Che Lin"
+  },
+  {
+   "id": "W3143406560",
+   "title": "Direct Detection of Circularly Polarized Light Using Chiral Copper Chloride–Carbon Nanotube Heterostructures",
+   "date": "2021-04-06",
+   "journal": "ACS Nano",
+   "authors": [
+    {
+     "name": "Ji Hao",
+     "tracked": false
+    },
+    {
+     "name": "Haipeng Lu",
+     "tracked": false
+    },
+    {
+     "name": "Lingling Mao",
+     "tracked": true
+    },
+    {
+     "name": "Xihan Chen",
+     "tracked": false
+    },
+    {
+     "name": "Matthew C. Beard",
+     "tracked": false
+    },
+    {
+     "name": "Jeffrey L. Blackburn",
+     "tracked": false
+    }
+   ],
+   "abstract": "The emergent properties of chiral organic-inorganic hybrid materials offer opportunities in spin-dependent optoelectronic devices. One of the most promising applications where spin, charge, and light are strongly coupled is circularly polarized light (CPL) detection. However, the performance of state-of-the-art CPL detectors using chiral hybrid metal halide semiconductors is still limited by the low anisotropy factor, poor conductivity, and limited photoresponsivity. Here, we synthesize 0D chiral copper chloride hybrids, templated by chiral methylbenzylammonium (R/S-MBA), i.e., (R-/S-MBA)2CuCl4, that display circular dichroism for the ligand-to-metal charge transfer transition with an absorption anisotropy factor (gCD) among the largest reported for chiral metal halide semiconductor hybrids. To circumvent the poor conductivity of the unpercolated inorganic framework of this chiral absorber, we develop a direct CPL detector that utilizes a heterojunction between the chiral (MBA)2CuCl4 absorber layer and a semiconducting single-walled carbon nanotube (s-SWCNT) transport channel. Our chiral heterostructure shows high photoresponsivity of 452 A/W, a competitive anisotropy factor (gres) of up to 0.21, a current response in microamperes, and low working voltage down to 0.01 V. Our results clearly demonstrate a useful strategy toward high-performance chiral optoelectronic devices, where a nanoscale heterostructure enables direct CPL detection even for highly insulating chiral materials.",
+   "link": "https://doi.org/10.1021/acsnano.1c01134",
+   "score": 6,
+   "core": 1,
+   "hits": [
+    "hybrid metal halide",
+    "metal halide",
+    "halide",
+    "display"
+   ],
+   "type": "article",
+   "cited_by": 152,
+   "seed": "Lingling Mao"
+  },
+  {
+   "id": "W2743942944",
+   "title": "Probing Eu2+ Luminescence from Different Crystallographic Sites in Ca10M(PO4)7:Eu2+ (M = Li, Na, and K) with β-Ca3(PO4)2-Type Structure",
+   "date": "2017-08-18",
+   "journal": "Chemistry of Materials",
+   "authors": [
+    {
+     "name": "Mingyue Chen",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    },
+    {
+     "name": "Maxim S. Molokeev",
+     "tracked": false
+    },
+    {
+     "name": "Chun Che Lin",
+     "tracked": true
+    },
+    {
+     "name": "Chaochin Su",
+     "tracked": false
+    },
+    {
+     "name": "Yu‐Chun Chuang",
+     "tracked": false
+    },
+    {
+     "name": "Quanlin Liu",
+     "tracked": false
+    }
+   ],
+   "abstract": "Eu 2+ local environments in various crystallographic sites enable the different distributions of the emission and excitation energies and then realize the photoluminescence tuning of the Eu 2+ doped solid state phosphors. Herein we report the Eu 2+ -doped Ca 10 M(PO 4 ) 7 (M = Li, Na, and K) phosphors with β-Ca 3 (PO 4 ) 2 -type structure, in which there are five cation crystallographic sites, and the phosphors show a color tuning from bluish-violet to blue and yellow with the variation of M ions. The difference in decay rate monitored at selected wavelengths is related to multiple luminescent centers in Ca 10 M(PO 4 ) 7:Eu 2+, and the occupied rates of Eu 2+ in Ca(1), Ca(2), Ca(3), Na(4), and Ca(5) sites from Rietveld refinements using synchrotron power diffraction data confirm that Eu 2+ enters into four cation sites except for Ca(5). Since the average bond lengths d (Ca–O) remain invariable in the Ca 10 M(PO 4 ) 7:Eu 2+, the drastic changes of bond lengths d (M–O) and Eu 2+ emission depending on the variation from Li to Na and K can provide insight into the distribution of Eu 2+ ions. It is found that the emission band at 410 nm is ascribed to the occupation of Eu 2+ in the Ca(1), Ca(2), and Ca(3) sites with similar local environments, while the long-wavelength band (466 or 511 nm) is attributed to Eu 2+ at the M(4) site (M = Na and K). We show that the crystal-site engineering approach discussed herein can be applied to probe the luminescence of the dopants and provide a new method for photoluminescence tuning.",
+   "link": "https://doi.org/10.1021/acs.chemmater.7b02724",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor"
+   ],
+   "type": "article",
+   "cited_by": 149,
+   "seed": "Chun-Che Lin"
+  },
+  {
+   "id": "W2531186984",
+   "title": "A Garnet-Based Ca2YZr2Al3O12:Eu3+ Red-Emitting Phosphor for n-UV Light Emitting Diodes and Field Emission Displays: Electronic Structure and Luminescence Properties",
+   "date": "2016-10-12",
+   "journal": "Inorganic Chemistry",
+   "authors": [
+    {
+     "name": "Xicheng Wang",
+     "tracked": false
+    },
+    {
+     "name": "Zhengyan Zhao",
+     "tracked": false
+    },
+    {
+     "name": "Quansheng Wu",
+     "tracked": false
+    },
+    {
+     "name": "Yanyan Li",
+     "tracked": false
+    },
+    {
+     "name": "Yuhua Wang",
+     "tracked": true
+    }
+   ],
+   "abstract": "A series of Ca2YZr2Al3O12:Eu3+ (CYZA) phosphors were successfully synthesized through conventional solid-state method. The electronic structure and their photoluminescence or cathodoluminescence properties were investigated in detail. Under n-UV excitation, the CYZA:Eu3+ exhibits more intense red emission than the commercial Y2O3:Eu3+ phosphor. A WLED lamp with good color render index was obtained by fabricating the phosphor with BAM:Eu2+ and LuAG:Ce3+ phosphors. The phosphor also exhibits red emission with high current saturation and high resistance under low voltage electron bombardment. The degradation resistance can be compared to the commercial Y2O3:Eu3+ phosphor. All the results indicate that the CYZA:Eu3+ has potential applications in both white LEDs and FEDs.",
+   "link": "https://doi.org/10.1021/acs.inorgchem.6b01711",
+   "score": 9,
+   "core": 2,
+   "hits": [
+    "eu2+",
+    "eu3+",
+    "phosphor",
+    "led",
+    "display"
+   ],
+   "type": "article",
+   "cited_by": 138,
+   "seed": "Yuhua Wang"
+  },
+  {
+   "id": "W4293764513",
+   "title": "Hybrid Germanium Bromide Perovskites with Tunable Second Harmonic Generation",
+   "date": "2022-09-21",
+   "journal": "Angewandte Chemie International Edition",
+   "authors": [
+    {
+     "name": "Yang Liu",
+     "tracked": false
+    },
+    {
+     "name": "Ya-Ping Gong",
+     "tracked": false
+    },
+    {
+     "name": "Shining Geng",
+     "tracked": false
+    },
+    {
+     "name": "Mei‐Ling Feng",
+     "tracked": false
+    },
+    {
+     "name": "Despoina Manidaki",
+     "tracked": false
+    },
+    {
+     "name": "Zeyu Deng",
+     "tracked": false
+    },
+    {
+     "name": "Constantinos C. Stoumpos",
+     "tracked": false
+    },
+    {
+     "name": "Pieremanuele Canepa",
+     "tracked": false
+    },
+    {
+     "name": "Zewen Xiao",
+     "tracked": false
+    },
+    {
+     "name": "Wei‐Xiong Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Lingling Mao",
+     "tracked": true
+    }
+   ],
+   "abstract": "Ge-based hybrid perovskite materials have demonstrated great potential for second harmonic generation (SHG) due to the geometry and lone-pair induced non-centrosymmetric structures. Here, we report a new family of hybrid 3D Ge-based bromide perovskites AGeBr3 , A=CH3 NH3 (MA), CH(NH2 )2 (FA), Cs and FAGe0.5 Sn0.5 Br3 , crystallizing in polar space groups. These compounds exhibit tunable SHG responses, where MAGeBr3 shows the strongest SHG intensity (5×potassium dihydrogen phosphate, KDP). Structural and theoretical analysis indicate the high SHG efficiency is attributed to the displacement of Ge2+ along [111] direction and the relatively strong interactions between lone pair electrons of Ge2+ and polar MA cations along the c-axis. This work provides new structural insights for designing and fine-tuning the SHG properties in hybrid metal halide materials.",
+   "link": "https://doi.org/10.1002/anie.202208875",
+   "score": 6,
+   "core": 1,
+   "hits": [
+    "hybrid metal halide",
+    "metal halide",
+    "halide",
+    "perovskite"
+   ],
+   "type": "article",
+   "cited_by": 134,
+   "seed": "Lingling Mao"
+  },
+  {
+   "id": "W3002992258",
+   "title": "Eu2+-doped ultra-broadband VIS-NIR emitting phosphor",
+   "date": "2020-01-27",
+   "journal": "Chemical Engineering Journal",
+   "authors": [
+    {
+     "name": "Zuobin Tang",
+     "tracked": false
+    },
+    {
+     "name": "Qiang Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Yaxin Cao",
+     "tracked": false
+    },
+    {
+     "name": "Yixin Li",
+     "tracked": false
+    },
+    {
+     "name": "Yuhua Wang",
+     "tracked": true
+    }
+   ],
+   "abstract": "",
+   "link": "https://doi.org/10.1016/j.cej.2020.124231",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor"
+   ],
+   "type": "article",
+   "cited_by": 129,
+   "seed": "Yuhua Wang"
+  },
+  {
+   "id": "W4303649479",
+   "title": "Deep-red to NIR mechanoluminescence in centrosymmetric perovskite MgGeO3: Mn2+ for potential dynamic signature anti-counterfeiting",
+   "date": "2022-10-08",
+   "journal": "Chemical Engineering Journal",
+   "authors": [
+    {
+     "name": "Yao Xiao",
+     "tracked": false
+    },
+    {
+     "name": "Puxian Xiong",
+     "tracked": false
+    },
+    {
+     "name": "Shuai Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Kang Chen",
+     "tracked": false
+    },
+    {
+     "name": "Shuhang Tian",
+     "tracked": false
+    },
+    {
+     "name": "Yongsheng Sun",
+     "tracked": true
+    },
+    {
+     "name": "Peishan Shao",
+     "tracked": false
+    },
+    {
+     "name": "Kexin Qin",
+     "tracked": false
+    },
+    {
+     "name": "Mikhail G. Brik",
+     "tracked": false
+    },
+    {
+     "name": "Shi Ye",
+     "tracked": false
+    },
+    {
+     "name": "Dongdan Chen",
+     "tracked": false
+    },
+    {
+     "name": "Zhongmin Yang",
+     "tracked": false
+    }
+   ],
+   "abstract": "",
+   "link": "https://doi.org/10.1016/j.cej.2022.139671",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "mn2+",
+    "perovskite"
+   ],
+   "type": "article",
+   "cited_by": 127,
+   "seed": "Yongsheng Sun"
+  },
+  {
+   "id": "W4229445628",
+   "title": "Structural Origin of Enhanced Circularly Polarized Luminescence in Hybrid Manganese Bromides",
+   "date": "2022-05-25",
+   "journal": "Angewandte Chemie International Edition",
+   "authors": [
+    {
+     "name": "Jian Chen",
+     "tracked": false
+    },
+    {
+     "name": "Shuai Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Xin Pan",
+     "tracked": false
+    },
+    {
+     "name": "Ruiqian Li",
+     "tracked": false
+    },
+    {
+     "name": "Shi Ye",
+     "tracked": false
+    },
+    {
+     "name": "Anthony Kevin Cheetham",
+     "tracked": false
+    },
+    {
+     "name": "Lingling Mao",
+     "tracked": true
+    }
+   ],
+   "abstract": "Chiral hybrid metal halides with a high dissymmetry factor (glum ) and a superior photoluminescence quantum yield (PLQY) are promising candidates for circularly polarized luminescence (CPL) light sources. Here, we report eight new chiral hybrid manganese halides, crystallizing in the non-centrosymmetric space group P21 21 21 and showing intense CPL emissions. Oppositely-signed circular dichroism (CD) and CPL signals are detected according to the R- and S-configurations of the chiral alkanolammonium cations. Time-resolved PL spectra show long averaged decay lifetimes up to 1 ms for (R-3-quinuclidinol)MnBr3 (R-1). The glum of polycrystalline samples for coordinated structures (23×10-3 ) is more than doubled compared with the non-coordinated ones (8.5×10-3 ), due to the structural variations. R-1 exhibit both a high glum and a high PLQY (50.2 %). The effective chirality transfer mechanism through coordination bonds, with strongly emissive MnII centers, enables a new class of high-performance CPL materials.",
+   "link": "https://doi.org/10.1002/anie.202205906",
+   "score": 8,
+   "core": 2,
+   "hits": [
+    "manganese halide",
+    "hybrid metal halide",
+    "metal halide",
+    "halide"
+   ],
+   "type": "article",
+   "cited_by": 123,
+   "seed": "Lingling Mao"
+  },
+  {
+   "id": "W2605805213",
+   "title": "Luminescent manganese-doped CsPbCl3 perovskite quantum dots",
+   "date": "2017-04-12",
+   "journal": "Scientific Reports",
+   "authors": [
+    {
+     "name": "Chun Che Lin",
+     "tracked": true
+    },
+    {
+     "name": "Kun Yuan Xu",
+     "tracked": false
+    },
+    {
+     "name": "Da Wang",
+     "tracked": false
+    },
+    {
+     "name": "Andries Meijerink",
+     "tracked": true
+    }
+   ],
+   "abstract": "Nanocrystalline cesium lead halide perovskites (CsPbX3, X = Cl, Br, and I) form an exciting new class of semiconductor materials showing quantum confinement. The emission color can be tuned over the full visible spectral region making them promising for light‒emitting applications. Further control over the optical and magnetic properties of quantum dots (QDs) can be achieved through doping of transition metal (TM) ions such as Mn2+ or Co2+. Here we demonstrate how, following QD synthesis in the presence of a Mn‒precursor, dropwise addition of silicon tetrachloride (SiCl4) to the QDs in toluene results in the formation of Mn‒doped CsPbCl3 QDs showing bright orange Mn2+ emission around 600 nm. Evidence for successful doping is provided by excitation spectra of the Mn2+ emission, with all features of the CsPbCl3 QD absorption spectrum and a decrease of the 410 nm excitonic emission life time with increasing Mn‒concentration, giving evidence for enhanced exciton to Mn2+ energy transfer. As a doping mechanism we propose a combination of surface etching and reconstruction and diffusion doping. The presently reported approach provides a promising avenue for doping TM ions into perovskites QDs enabling a wider control over optical and magnetic properties for this new class of QDs.",
+   "link": "https://doi.org/10.1038/srep45906",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "mn2+",
+    "halide",
+    "perovskite"
+   ],
+   "type": "article",
+   "cited_by": 119,
+   "seed": "Chun-Che Lin"
+  },
+  {
+   "id": "W2777858566",
+   "title": "Enabling Photon Upconversion and Precise Control of Donor–Acceptor Interaction through Interfacial Energy Transfer",
+   "date": "2017-12-18",
+   "journal": "Advanced Science",
+   "authors": [
+    {
+     "name": "Bo Zhou",
+     "tracked": false
+    },
+    {
+     "name": "Long Yan",
+     "tracked": false
+    },
+    {
+     "name": "Lili Tao",
+     "tracked": false
+    },
+    {
+     "name": "Nan Song",
+     "tracked": false
+    },
+    {
+     "name": "Ming Wu",
+     "tracked": false
+    },
+    {
+     "name": "Ting Wang",
+     "tracked": true
+    },
+    {
+     "name": "Qinyuan Zhang",
+     "tracked": false
+    }
+   ],
+   "abstract": "Upconverting materials have achieved great progress in recent years, however, it remains challenging for the mechanistic research on new upconversion strategy of lanthanides. Here, a novel and efficient strategy to realize photon upconversion from more lanthanides and fine control of lanthanide donor-acceptor interactions through using the interfacial energy transfer (IET) is reported. Unlike conventional energy-transfer upconversion and recently reported energy-migration upconversion, the IET approach is capable of enabling upconversions from Er3+, Tm3+, Ho3+, Tb3+, Eu3+, Dy3+ to Sm3+ in NaYF4- and NaYbF4-based core-shell nanostructures simultaneously. Applying the IET in a Nd-Yb coupled sensitizing system can also enable the 808/980 nm dual-wavelength excited upconversion from a single particle. More importantly, the construction of IET concept allows for a fine control and manipulation of lanthanide donor-acceptor interactions and dynamics at the nanometer-length scale by establishing a physical model upon an interlayer-mediated nanostructure. These findings open a door for the fundamental understanding of the luminescence dynamics involving lanthanides at nanoscale, which would further help conceive new scientific concepts and control photon upconversion at a single lanthanide ion level.",
+   "link": "https://doi.org/10.1002/advs.201700667",
+   "score": 3,
+   "core": 1,
+   "hits": [
+    "eu3+"
+   ],
+   "type": "article",
+   "cited_by": 119,
+   "seed": "Ting Wang"
+  },
+  {
+   "id": "W3193764505",
+   "title": "Solution‐Grown Chloride Perovskite Crystal of Red Afterglow",
+   "date": "2021-10-11",
+   "journal": "Angewandte Chemie International Edition",
+   "authors": [
+    {
+     "name": "Wei Zheng",
+     "tracked": false
+    },
+    {
+     "name": "Xiuling Li",
+     "tracked": false
+    },
+    {
+     "name": "Nianqiao Liu",
+     "tracked": false
+    },
+    {
+     "name": "Shao Yan",
+     "tracked": false
+    },
+    {
+     "name": "Xiaojia Wang",
+     "tracked": false
+    },
+    {
+     "name": "Xiangzhou Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Yeqi Liu",
+     "tracked": false
+    },
+    {
+     "name": "Yanjie Liang",
+     "tracked": false
+    },
+    {
+     "name": "Yuhai Zhang",
+     "tracked": true
+    },
+    {
+     "name": "Hong Liu",
+     "tracked": false
+    }
+   ],
+   "abstract": "We report the growth of a halide-based double perovskite, Cs2 Nax Ag1-x InCl6 :y%Mn, via a facile hydrothermal reaction at 180 °C. Through a co-doping strategy of both Na+ and Mn2+ , the as-prepared crystals exhibited a red afterglow featuring a high color purity (ca. 100 %) and a long duration time (>5400 s), three orders of magnitude longer than those solution-processed organic afterglow crystals. The energy transfer (ET) process between self-trapped excitons (STE) and activators was investigated through time-resolved spectroscopy, which suggested an ET efficiency up to 41 %. Importantly, the nominal concentration of dopants, especially in the case of Na+ , was found a useful tool to control both energy level and number distribution of traps. Cryogenic afterglow measurements suggested that the afterglow phenomenon was likely governed by thermal-activated exciton diffusion and electron tunneling process.",
+   "link": "https://doi.org/10.1002/anie.202110308",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "mn2+",
+    "halide",
+    "perovskite"
+   ],
+   "type": "article",
+   "cited_by": 119,
+   "seed": "Yuhai Zhang"
+  },
+  {
+   "id": "W4402003855",
+   "title": "Hybrid Eu(II)-bromide scintillators with efficient 5d-4f bandgap transition for X-ray imaging",
+   "date": "2024-08-29",
+   "journal": "Light: Science & Applications",
+   "authors": [
+    {
+     "name": "Kai Han",
+     "tracked": false
+    },
+    {
+     "name": "Jiance Jin",
+     "tracked": false
+    },
+    {
+     "name": "Yuzhen Wang",
+     "tracked": false
+    },
+    {
+     "name": "Xinquan Zhou",
+     "tracked": false
+    },
+    {
+     "name": "Yongsheng Sun",
+     "tracked": true
+    },
+    {
+     "name": "Lihan Chen",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Luminescent metal halides are attracting growing attention as scintillators for X-ray imaging in safety inspection, medical diagnosis, etc. Here we present brand-new hybrid Eu(II)-bromide scintillators, 1D type [Et4N]EuBr3·MeOH and 0D type [Me4N]6Eu5Br16·MeOH, with spin-allowed 5d-4f bandgap transition emission toward simplified carrier transport during scintillation process. The 1D/0D structures with edge/face -sharing [EuBr6]4- octahedra further contribute to lowing bandgaps and enhancing quantum confinement effect, enabling efficient scintillation performance (light yield ~73100 ± 800 Ph MeV-1, detect limit ~18.6 nGy s-1, X-ray afterglow ~ 1% @ 9.6 μs). We demonstrate the X-ray imaging with 27.3 lp mm-1 resolution by embedding Eu(II)-based scintillators into AAO film. Our results create the new family of low-dimensional rare-earth-based halides for scintillation and related optoelectronic applications.",
+   "link": "https://doi.org/10.1038/s41377-024-01589-w",
+   "score": 7,
+   "core": 1,
+   "hits": [
+    "eu(ii)",
+    "metal halide",
+    "halide",
+    "scintillat",
+    "x-ray imaging"
+   ],
+   "type": "article",
+   "cited_by": 118,
+   "seed": "Yongsheng Sun"
+  },
+  {
+   "id": "W4205436862",
+   "title": "Eu2+‐Doped Layered Double Borate Phosphor with Ultrawide Near‐Infrared Spectral Distribution in Response to Ultraviolet–Blue Light Excitation",
+   "date": "2022-01-02",
+   "journal": "Advanced Optical Materials",
+   "authors": [
+    {
+     "name": "Zuobin Tang",
+     "tracked": false
+    },
+    {
+     "name": "Feng Du",
+     "tracked": false
+    },
+    {
+     "name": "Hu Liu",
+     "tracked": false
+    },
+    {
+     "name": "Zhihua Leng",
+     "tracked": false
+    },
+    {
+     "name": "Xiaoqin Sun",
+     "tracked": false
+    },
+    {
+     "name": "Huidong Xie",
+     "tracked": false
+    },
+    {
+     "name": "Meidan Que",
+     "tracked": false
+    },
+    {
+     "name": "Yuhua Wang",
+     "tracked": true
+    }
+   ],
+   "abstract": "Ultrabroadband near‐infrared (NIR) luminescent materials are important components for compact light sources used in food testing, medical and biosensing applications. A major long‐term challenge facing NIR luminescent materials is to design ultrabroadband phosphors activated by the rare‐earth ions characterized by the f–d transition. Here, an Eu2+‐doped Ba3Lu(BO3)3 phosphor, showing peculiar luminescence characteristics such as a long emission wavelength ≈720 nm, a broader full width at half maximum of ≈197 nm, a large Stokes shift of ≈8300 cm–1, and a longer decay time ≈5.58 µs, is reported. The smaller Eu2+ occupy the irregular and larger Ba2+ sites further reducing the symmetry, resulting in the increased splitting of the degenerate 5d level, thereby lowering the energy of Eu2+ emission. The longer decay time is also associated with the irregular Ba sites. This work improves the NIR mechanism of Eu2+ and opens up a new idea for exploring promising broadband NIR luminescent materials.",
+   "link": "https://doi.org/10.1002/adom.202102204",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor"
+   ],
+   "type": "article",
+   "cited_by": 114,
+   "seed": "Yuhua Wang"
+  },
+  {
+   "id": "W2079493868",
+   "title": "Synthesis and photoluminescence of Eu3+-doped (Y,Gd)BO3 phosphors by a mild hydrothermal process",
+   "date": "2004-06-17",
+   "journal": "Journal of Crystal Growth",
+   "authors": [
+    {
+     "name": "Yuhua Wang",
+     "tracked": true
+    },
+    {
+     "name": "Tadashi Endo",
+     "tracked": false
+    },
+    {
+     "name": "Ling He",
+     "tracked": false
+    },
+    {
+     "name": "Chunfang Wu",
+     "tracked": false
+    }
+   ],
+   "abstract": "",
+   "link": "https://doi.org/10.1016/j.jcrysgro.2004.04.093",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "eu3+",
+    "phosphor"
+   ],
+   "type": "article",
+   "cited_by": 110,
+   "seed": "Yuhua Wang"
+  },
+  {
+   "id": "W2147743781",
+   "title": "(Ba,Sr)Y2Si2Al2O2N5 : Eu2+: a novel near-ultraviolet converting green phosphor for white light-emitting diodes",
+   "date": "2011-01-01",
+   "journal": "Journal of Materials Chemistry",
+   "authors": [
+    {
+     "name": "Wei‐Ren Liu",
+     "tracked": false
+    },
+    {
+     "name": "Chiao-Wen Yeh",
+     "tracked": false
+    },
+    {
+     "name": "Chien‐Hao Huang",
+     "tracked": false
+    },
+    {
+     "name": "Chun Che Lin",
+     "tracked": true
+    },
+    {
+     "name": "Yi‐Chen Chiu",
+     "tracked": false
+    },
+    {
+     "name": "Yao Tsung Yeh",
+     "tracked": false
+    },
+    {
+     "name": "Ru‐Shi Liu",
+     "tracked": false
+    }
+   ],
+   "abstract": "A highly intense green-emitting phosphor BaY2Si2Al2O2N5 : Eu2+ (BYN : Eu2+) peaking at 511 nm was synthesized by a solid state reaction. The structure refinement, luminescence properties of BYN : Eu2+ phosphors as well as their thermal quenching and the fabrication of white-light-emitting diodes (W-LEDs) were firstly investigated. By partially substituting Ba by Sr, namely (Ba,Sr)Y2Si2Al2O2N5 : Eu2+ (BSYN : Eu2+), the emission peak was shifted to 565 nm, giving a yellow-orange color, due to the splitting of the 5d energy level. By utilizing a mixture of blue-emitting BaMgAl10O17 : Eu2+, green-emitting BYN : Eu2+ and red-emitting CaAlSiN3 : Eu2+ phosphors as light converters, an intense white GaN-based n-UV-LED (380 nm) was fabricated to a exhibit good color-rendering index Ra of 84.5 at a correlated color temperature of 5089 K and CIE coordinates of (0.3425, 0.3478). Based on these results, we are currently evaluating the potential application of BYN : Eu2+ as a green-emitting near-UV convertible phosphor.",
+   "link": "https://doi.org/10.1039/c0jm03573d",
+   "score": 6,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "light-emitting diode",
+    "led"
+   ],
+   "type": "article",
+   "cited_by": 104,
+   "seed": "Chun-Che Lin"
+  },
+  {
+   "id": "W1678871132",
+   "title": "Near-ultraviolet excitable orange-yellow Sr3(Al2O5)Cl2:Eu2+ phosphor for potential application in light-emitting diodes",
+   "date": "2008-09-29",
+   "journal": "Applied Physics Letters",
+   "authors": [
+    {
+     "name": "Yu-Sheng Tang",
+     "tracked": false
+    },
+    {
+     "name": "S.F. Hu",
+     "tracked": false
+    },
+    {
+     "name": "Wei Ke",
+     "tracked": false
+    },
+    {
+     "name": "Chun Che Lin",
+     "tracked": true
+    },
+    {
+     "name": "Nitin C. Bagkar",
+     "tracked": false
+    },
+    {
+     "name": "Ru‐Shi Liu",
+     "tracked": false
+    }
+   ],
+   "abstract": "Sr 3 ( Al 2 O 5 ) Cl 2 phosphor doped with Eu2+ was prepared by a soli-state reaction. This phosphor emits a broad orange-yellow luminescence with a peak wavelength of 620nm and a full width at half maximum of about 175nm under near-ultraviolet (NUV) excitation at ∼400nm. Yellow light-emitting diodes (LEDs) for general lighting were fabricated by combining Sr3(Al2O5)Cl2:Eu2+ phosphor with an NUV chip. The phosphor-converted LEDs had a color temperature of about 2300K and their color rendering index was 74.",
+   "link": "https://doi.org/10.1063/1.2996278",
+   "score": 6,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "light-emitting diode",
+    "led"
+   ],
+   "type": "article",
+   "cited_by": 103,
+   "seed": "Chun-Che Lin"
+  },
+  {
+   "id": "W4221086498",
+   "title": "The Renaissance of Functional Hybrid Transition-Metal Halides",
+   "date": "2022-03-09",
+   "journal": "Accounts of Materials Research",
+   "authors": [
+    {
+     "name": "Lingling Mao",
+     "tracked": true
+    },
+    {
+     "name": "Jian Chen",
+     "tracked": false
+    },
+    {
+     "name": "Pratap Vishnoi",
+     "tracked": false
+    },
+    {
+     "name": "Anthony Kevin Cheetham",
+     "tracked": false
+    }
+   ],
+   "abstract": "Conspectus There is an extensive history of research on both inorganic and hybrid metal halides, with the latter being first reported in the 1960s. Although work on hybrid systems has progressed steadily over the last 60 years, it has enjoyed a major renaissance during the last 5 years. This has arisen as a consequence of the 2009 discovery of the outstanding optoelectronic properties of hybrid lead halides, such as (MA)PbI 3 (MA = methylammonium), and the recognition that there are many opportunities for equally exciting discoveries with compounds of the transition metals. Some of the early work on hybrid transition-metal halides put more emphasis on crystal structures but less on properties. In the modern era, we aim to grasp both the structure and properties, with a new twist. In this Account, we shall explore the recent developments in hybrid transition-metal halides with a focus on work in four main areas: magnetism, photoluminescence, semiconductivity, and spintronics. Our work on magnetism centers on the Ru-based hybrid halides, where the structural types are diversely composed of vacancy-ordered double perovskite, as well as chain-like one-dimensional structures and layered double perovskite (LDP) when paired with a (1+) metal. We explore their magnetic properties and find that their spin–orbit coupling (SOC) behavior can be tuned through changing the A cation and the halide. In the luminescence section, we focus on our recent works on hybrid tetrahedral Mn(II) bromides and Cu(I) and Ag(I) iodides. We correlated our newly discovered 0D A m MnBr 4 ( A = organic cation, m = 1 or 2) compounds with previous reports, and generated a trend where the photoluminescence quantum yield (PLQY) increases with larger Mn–Mn distances. The flexible organic cation becomes the most important tool here to tune the structure–PLQY relations. Cu(I) and Ag(I) iodides coordinated with iodides and organic ligands produce new crystal structures with intense PL. For the semiconducting properties, we explore the Pt-based vacancy-ordered double perovskite and hybrid bismuth and indium-based LDPs to show the structural evolution with different choices for the organic cation, the metal and the halide; these have a strong influence on the optical properties. The LDPs specifically exhibit high structure tunability, with a wide range of (1+) and (3+) metal choices, and are exempt from some of the limitations of 3D double perovskite. In the last section, we introduce the recent progress on hybrid transition-metal-based ferroelectrics and spintronic materials. We successfully demonstrate the utilization of chiral Cu(II) chlorides for circularly polarized light (CPL) detection, showing the high anisotropy of the photoresponsivity. We also highlight the work that the authors have contributed in these areas and suggest several exciting opportunities for future developments.",
+   "link": "https://doi.org/10.1021/accountsmr.1c00270",
+   "score": 12,
+   "core": 3,
+   "hits": [
+    "mn(ii)",
+    "tetrahedral mn",
+    "hybrid metal halide",
+    "metal halide",
+    "halide",
+    "perovskite"
+   ],
+   "type": "article",
+   "cited_by": 101,
+   "seed": "Lingling Mao"
+  },
+  {
+   "id": "W3186528586",
+   "title": "Superior thermally-stable narrow-band green emitter from Mn2+-doped zero thermal expansion (ZTE) material",
+   "date": "2021-02-21",
+   "journal": "Chemical Engineering Journal",
+   "authors": [
+    {
+     "name": "Wei Wang",
+     "tracked": false
+    },
+    {
+     "name": "Hang Yang",
+     "tracked": false
+    },
+    {
+     "name": "Meiqian Fu",
+     "tracked": false
+    },
+    {
+     "name": "Xinyang Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Mengyu Guan",
+     "tracked": false
+    },
+    {
+     "name": "Yi Wei",
+     "tracked": false
+    },
+    {
+     "name": "Chun Che Lin",
+     "tracked": true
+    },
+    {
+     "name": "Guogang Li",
+     "tracked": false
+    }
+   ],
+   "abstract": "",
+   "link": "https://doi.org/10.1016/j.cej.2021.128979",
+   "score": 3,
+   "core": 1,
+   "hits": [
+    "mn2+"
+   ],
+   "type": "article",
+   "cited_by": 81,
+   "seed": "Chun-Che Lin"
+  },
+  {
+   "id": "W4409219516",
+   "title": "Mn(II)‐Based Hybrid Halide Ionogel Scintillator Film for Large‐Area and High‐Resolution X‐ray Imaging",
+   "date": "2025-04-14",
+   "journal": "Angewandte Chemie International Edition",
+   "authors": [
+    {
+     "name": "Bohan Li",
+     "tracked": false
+    },
+    {
+     "name": "Kai Han",
+     "tracked": false
+    },
+    {
+     "name": "Yuzhen Wang",
+     "tracked": false
+    },
+    {
+     "name": "Yongsheng Sun",
+     "tracked": true
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    },
+    {
+     "name": "Yan Shen Xu",
+     "tracked": false
+    }
+   ],
+   "abstract": "Functionalized ionogels have attracted significant attention in chemical design of new materials and versatile applications, which are formed by polymer network as a matrix with introducing ionic liquids containing characteristic units as a dispersion medium. Here, we present an universal scheme to rapidly synthesize luminescent ionogels through the in situ formation of zero-dimensional (0D) hybrid metal halides during the polymerization of monomer. In particular, Mn(II)-based hybrid halide ionogels (Mn─IG) were formed by incorporating [C20H20P]+ cations and [MnBr4]2- anions into the polymer network structure. Thanks to the amorphous nature of Mn-IG and the homogeneous distribution of self-trapped [MnBr4]2- light-emitting units with [C20H20P]+ cations, Mn─IG exhibits high transparency (nearly 90% transmittance at 550 nm-1100 nm) and homogeneous highly-efficient emission. Taking advantage of its processability, we fabricate an 18 cm × 12 cm scintillation film and successfully realize large-area and high-resolution X-ray imaging. The straightforward and rapid synthesis method on such ionogels paves the way for the low-process-demand preparation of large-area scintillators, and also opens up new routes for the in situ construction of uniform 0D metal halide polymer composites.",
+   "link": "https://doi.org/10.1002/anie.202502440",
+   "score": 16,
+   "core": 4,
+   "hits": [
+    "mnbr4",
+    "mn(ii)",
+    "0d metal halide",
+    "hybrid metal halide",
+    "metal halide",
+    "halide",
+    "scintillat",
+    "x-ray imaging"
+   ],
+   "type": "article",
+   "cited_by": 69,
+   "seed": "Yongsheng Sun"
+  },
+  {
+   "id": "W1597601355",
+   "title": "Effects of additional Ce3+ doping on the luminescence of Li2SrSiO4:Eu2+ yellow phosphor",
+   "date": "2010-02-08",
+   "journal": "Applied Physics Letters",
+   "authors": [
+    {
+     "name": "Tae‐Gon Kim",
+     "tracked": false
+    },
+    {
+     "name": "Hyo-Sug Lee",
+     "tracked": false
+    },
+    {
+     "name": "Chun Che Lin",
+     "tracked": true
+    },
+    {
+     "name": "Taehyung Kim",
+     "tracked": false
+    },
+    {
+     "name": "Ru‐Shi Liu",
+     "tracked": false
+    },
+    {
+     "name": "Ting‐Shan Chan",
+     "tracked": false
+    },
+    {
+     "name": "Seoung‐Jae Im",
+     "tracked": false
+    }
+   ],
+   "abstract": "Additional Ce3+ doping improves the luminescence of Li2SrSiO4:Eu2+, a yellow phosphor for ultraviolet or blue light-emitting diodes. By examining the photoluminescence of Li2SrSiO4:Eu2+, Li2SrSiO4:Ce3+, and Li2SrSiO4:Ce3+,Eu2+, it was confirmed that the energy transfer from Ce3+ to Eu2+ ions contributes little to the enhanced luminescence of Li2SrSiO4:Ce3+,Eu2+. Alternatively, we suggested that Ce3+ ions could stabilize the Li vacancies, inhibit the oxidization of Eu2+ to Eu3+, and consequently increase emission intensity, based on the characterizations with decay time and synchrotron light source x-ray absorption measurements. The proposed argument was validated with first principle calculations of the defect formation energies.",
+   "link": "https://doi.org/10.1063/1.3308486",
+   "score": 8,
+   "core": 2,
+   "hits": [
+    "eu2+",
+    "eu3+",
+    "phosphor",
+    "light-emitting diode"
+   ],
+   "type": "article",
+   "cited_by": 68,
+   "seed": "Chun-Che Lin"
+  },
+  {
+   "id": "W4376855256",
+   "title": "Cation-defect-induced self-reduction towards efficient mechanoluminescence in Mn 2+ -activated perovskites",
+   "date": "2023-08-29",
+   "journal": "Materials Horizons",
+   "authors": [
+    {
+     "name": "Yao Xiao",
+     "tracked": false
+    },
+    {
+     "name": "Puxian Xiong",
+     "tracked": false
+    },
+    {
+     "name": "Shuai Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Yongsheng Sun",
+     "tracked": true
+    },
+    {
+     "name": "Na Jun Yan",
+     "tracked": false
+    },
+    {
+     "name": "Zhiduo Wang",
+     "tracked": false
+    },
+    {
+     "name": "Qianyi Chen",
+     "tracked": false
+    },
+    {
+     "name": "Peishan Shao",
+     "tracked": false
+    },
+    {
+     "name": "Mikhail G. Brik",
+     "tracked": false
+    },
+    {
+     "name": "Shi Ye",
+     "tracked": false
+    },
+    {
+     "name": "Dongdan Chen",
+     "tracked": false
+    },
+    {
+     "name": "Zhongmin Yang",
+     "tracked": false
+    }
+   ],
+   "abstract": "Mechanoluminescent (ML) materials have shown promising prospects for various applications, e.g. in stress sensing, information anti-counterfeiting and bio stress imaging fields. However, the development of trap-controlled ML materials is still limited, because the trap formation mechanism is not always clear. Here, inspired by a defect-induced Mn4+ → Mn2+ self-reduction process in suitable host crystal structures, a cation vacancy model is creatively proposed to determine the potential trap-controlled ML mechanism. Combined with the theoretical prediction and experimental results, both the self-reduction process and ML mechanism are clarified in detail, where the contribution of and defects dominates the ML luminescent process. Electrons/holes are mainly captured by the anionic/cationic defects, followed by the combination of electrons and holes to transfer energy to the Mn2+ 3d states under mechanical stimuli. Based on the multi-mode luminescent features excited by X-ray, 980 nm laser and 254 nm UV lamp, together with the excellent persistent luminescence and ML, a potential application in advanced anti-counterfeiting is demonstrated. These results will deepen the understanding of the defect-controlled ML mechanism, and inspire more defect-engineering strategies to develop more high-performance ML phosphors for practical application.",
+   "link": "https://doi.org/10.1039/d3mh00409k",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "mn2+",
+    "perovskite",
+    "phosphor"
+   ],
+   "type": "article",
+   "cited_by": 66,
+   "seed": "Yongsheng Sun"
+  },
+  {
+   "id": "W4396671354",
+   "title": "A Luminescent Hybrid Bimetallic Halide Family with Solvent‐Coordinated Rare Earth and Alkaline Earth Metals",
+   "date": "2024-06-14",
+   "journal": "Angewandte Chemie International Edition",
+   "authors": [
+    {
+     "name": "Jiawei Lin",
+     "tracked": false
+    },
+    {
+     "name": "Pan Wang",
+     "tracked": false
+    },
+    {
+     "name": "Jiaqian Zhou",
+     "tracked": false
+    },
+    {
+     "name": "Lingling Mao",
+     "tracked": true
+    }
+   ],
+   "abstract": "Hybrid metal halides are an extraordinary class of optoelectronic materials with extensive applications. To further diversify and study the in-depth structure-property relations, we report here a new family of 21 zero-dimensional hybrid bimetallic chlorides with the general formula A(L)n[BClm] (A=rare earth (RE), alkaline earth metals and Mn; L=solvent ligand; and B=Sb, Bi and Te). The RE(DMSO)8[BCl6] (RE=La, Ce, Sm, Eu, Tb, and Dy; DMSO=dimethyl sulfoxide) series shows broadband emission attributed to triplet radiative recombination from Sb and Bi, incorporating the characteristic emission of RE metals, where Eu(DMSO)8[BiCl6] shows a staggering PL quantum yield of 94 %. The pseudo-octahedral [SbCl5] with Cl vacancy in AII(DMSO)6[SbCl5] (AII=Mg, Ca and Mn) and the square pyramidal [SbCl5] in AII(TMSO)6[SbCl5] (TMSO=tetramethylene sulfoxide) enhance the stereoactive expression of the 5 s2 lone pairs of Sb3+, giving rise to the observation of dual-band emission of singlet and triplet emission, respectively. A series of Te(IV) analogues have been characterized, showing blue-light-excitable single-band emission. This work expands the materials space for hybrid bimetallic halides with an emphasis on harnessing the RE elements, and provides important insights into designing new emitters and regulating their properties.",
+   "link": "https://doi.org/10.1002/anie.202400554",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "hybrid metal halide",
+    "metal halide",
+    "halide"
+   ],
+   "type": "article",
+   "cited_by": 63,
+   "seed": "Lingling Mao"
+  },
+  {
+   "id": "W2292454777",
+   "title": "Evolution of Structure and Photoluminescence by Cation Cosubstitution in Eu2+-Doped (Ca1–xLix)(Al1–xSi1+x)N3 Solid Solutions",
+   "date": "2016-03-01",
+   "journal": "Inorganic Chemistry",
+   "authors": [
+    {
+     "name": "Ting Wang",
+     "tracked": true
+    },
+    {
+     "name": "Qianchuan Xiang",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    },
+    {
+     "name": "Jun Chen",
+     "tracked": false
+    },
+    {
+     "name": "Quanlin Liu",
+     "tracked": false
+    }
+   ],
+   "abstract": "Red-emitting nitride phosphors excited with blue light have great potential for the fabrication of warm white light-emitting diodes (WLEDs). Chemical composition and structural modification are generally adopted to optimize the photoluminescence behaviors of the targeted phosphors. Herein, on the basis of the famous CaAlSiN3 phosphors, Eu(2+)-doped (Ca(1-x)Li(x))(Al(1-x)Si(1+x))N3 solid solutions via the cations' cosubstitution of (CaAl)(5+) pair by (LiSi)(5+) pair are successfully synthesized by a solid state reaction, and the lattice parameters show a linear decrease with chemical compositions suggesting the formation of the isostructural phase relationship. Four types of coordinated structure models, corresponding to different coordination environments of Eu(2+), are proposed over the course of structural evolution, which induces different structural rigidity and stability, and then they are responsible for three-stage changes of emission spectra of Eu(2+) in (Ca(1-x)Li(x))(Al(1-x)Si(1+x))N3 solid solution.",
+   "link": "https://doi.org/10.1021/acs.inorgchem.5b02845",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "light-emitting diode"
+   ],
+   "type": "article",
+   "cited_by": 63,
+   "seed": "Ting Wang"
+  },
+  {
+   "id": "W4391995309",
+   "title": "Blue‐Light‐Excitable Red‐to‐Near Infrared Photoluminescence in 0D Antimony(III) Bromide Hybrids for Supplemental Lighting",
+   "date": "2024-02-21",
+   "journal": "Advanced Optical Materials",
+   "authors": [
+    {
+     "name": "Jiance Jin",
+     "tracked": false
+    },
+    {
+     "name": "Shining Geng",
+     "tracked": false
+    },
+    {
+     "name": "Kai Han",
+     "tracked": true
+    },
+    {
+     "name": "Zewen Xiao",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Antimony (III)‐containing halide hybrids possess a distinctive stereoactivity with a 5s2 lone pair, which further induces significant structural distortions upon light excitation. Herein disordered dis‐[TPPen]2SbBr5 (TPPen = triphenylpentylphosphonium) and ordered ord‐[TPPen]2SbBr5, have been synthesized and exhibit self‐trapped excitons (STEs) emissions in the red‐to‐near infrared (NIR) range. Benefiting from a high distortion degree of STEs confined within the [SbBr5]2− unit and the pronounced alterations in the Sb─Br bond lengths upon blue‐light excitation, dis‐[TPPen]2SbBr5 achieves a greater level of excited state distortion and a larger Stokes shift than those of ord‐[TPPen]2SbBr5. The fabrication of blue light excited NIR light‐emitting device based on dis‐[TPPen]2SbBr5 demonstrates the prospective application in night vision supplemental lighting and non‐destructive examination. This work provides valuable molecular design strategies for the NIR luminescent materials in hybrid metal halides.",
+   "link": "https://doi.org/10.1002/adom.202303178",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "hybrid metal halide",
+    "metal halide",
+    "halide"
+   ],
+   "type": "article",
+   "cited_by": 58,
+   "seed": "Kai Han"
+  },
+  {
+   "id": "W4327811521",
+   "title": "One‐Dimensional Chiral Copper Iodide Chain‐Like Structure Cu 4 I 4 (R / S ‐3‐quinuclidinol) 3 with Near‐Unity Photoluminescence Quantum Yield and Efficient Circularly Polarized Luminescence",
+   "date": "2023-03-18",
+   "journal": "Small",
+   "authors": [
+    {
+     "name": "Jian Chen",
+     "tracked": false
+    },
+    {
+     "name": "Xin Pan",
+     "tracked": false
+    },
+    {
+     "name": "Xuanyu Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Chen Sun",
+     "tracked": false
+    },
+    {
+     "name": "Congcong Chen",
+     "tracked": false
+    },
+    {
+     "name": "Xiaoqin Ji",
+     "tracked": false
+    },
+    {
+     "name": "Rui Chen",
+     "tracked": false
+    },
+    {
+     "name": "Lingling Mao",
+     "tracked": true
+    }
+   ],
+   "abstract": "Chiral organic-inorganic hybrid metal halide materials have shown great potential for circularly polarized luminescence (CPL) related applications for their tunable structures and efficient emissions. Here, this work combines the highly emissive Cu4 I4 cubane cluster with chiral organic ligand R/S-3-quinuclidinol, to construct a new type of 1D Cu-I chains, namely Cu4 I4 (R/S-3-quinuclidinol)3 , crystallizing in noncentrosymmetric monoclinic P21 space group. These enantiomorphic hybrids exhibit long-term stability and show bright yellow emission with a photoluminescence quantum yield (PLQY) close to 100%. Due to the successful chirality transfer from the chiral ligands to the inorganic backbone, the enantiomers show intriguing chiroptical properties, such as circular dichroism (CD) and CPL. The CPL dissymmetry factor (glum ) is measured to be ≈4 × 10-3 . Time-resolved photoluminescence (PL) measurements show long averaged decay lifetime up to 10 µs. The structural details within the Cu4 I4 reveal the chiral nature of these basic building units, which are significantly different than in the achiral case. This discovery provides new structural insights for the design of high performance CPL materials and their applications in light emitting devices.",
+   "link": "https://doi.org/10.1002/smll.202300938",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "hybrid metal halide",
+    "metal halide",
+    "halide"
+   ],
+   "type": "article",
+   "cited_by": 53,
+   "seed": "Lingling Mao"
+  },
+  {
+   "id": "W4392247002",
+   "title": "Si/Al order and texture orientation optimization of red-emitting Mg2Al4Si5O18:Eu2+ ceramics for laser phosphor display",
+   "date": "2024-02-28",
+   "journal": "Journal of Materiomics",
+   "authors": [
+    {
+     "name": "Weibin Chen",
+     "tracked": false
+    },
+    {
+     "name": "Yuzhen Wang",
+     "tracked": false
+    },
+    {
+     "name": "Gaochao Liu",
+     "tracked": false
+    },
+    {
+     "name": "Yongsheng Sun",
+     "tracked": true
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Laser phosphor display technology plays an important role in advanced display projection; however, it is a challenge in maintaining excellent color accuracy under high brightness due to the lack of red spectrum. Here, red-emitting Mg2Al4Si5O18:Eu2+ ceramics as the phosphor wheel have been optimized in chemical compositions and texture orientation. The textured Mg2Al4Si5O18:Eu2+ ceramics have high transparency and spot limiting ability, accordingly, the ceramic wheel outputs 1184 l m of ultra-bright red light under 50W·mm−2 laser power density. Moreover, the red spectral utilization (＞600 nm) of textured Mg2Al4Si5O18:Eu2+ ceramics is 2.17 times that of traditional Y3Al5O12:Ce3+ phosphor wheel. The red-emitting textured Mg2Al4Si5O18:Eu2+ cordierite ceramic herein enables an improved light-color saturation experience, and it is potential in the next-generation laser phosphor display applications.",
+   "link": "https://doi.org/10.1016/j.jmat.2024.02.001",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "eu2+",
+    "phosphor",
+    "display"
+   ],
+   "type": "article",
+   "cited_by": 50,
+   "seed": "Yongsheng Sun"
+  },
+  {
+   "id": "W3173368922",
+   "title": "Fabrication and photoluminescence characteristics of novel red-emitting Ba2LuNbO6:Eu3+ double-perovskite phosphors on near UV WLEDs",
+   "date": "2021-06-30",
+   "journal": "Journal of Rare Earths",
+   "authors": [
+    {
+     "name": "Haihong Guo",
+     "tracked": false
+    },
+    {
+     "name": "Ting Wang",
+     "tracked": true
+    },
+    {
+     "name": "Bitao Liu",
+     "tracked": false
+    },
+    {
+     "name": "Wei Gao",
+     "tracked": false
+    },
+    {
+     "name": "Liang Xiu",
+     "tracked": false
+    },
+    {
+     "name": "Zhenen Cui",
+     "tracked": false
+    },
+    {
+     "name": "Hao Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Qianrui Ma",
+     "tracked": false
+    },
+    {
+     "name": "Shaoqing Wang",
+     "tracked": false
+    },
+    {
+     "name": "Ziyang Li",
+     "tracked": false
+    },
+    {
+     "name": "Longchao Guo",
+     "tracked": false
+    },
+    {
+     "name": "Guilong Yan",
+     "tracked": false
+    },
+    {
+     "name": "S. F. Yu",
+     "tracked": false
+    },
+    {
+     "name": "Xue Yu",
+     "tracked": false
+    },
+    {
+     "name": "Xuhui Xu",
+     "tracked": false
+    },
+    {
+     "name": "Jianbei Qiu",
+     "tracked": false
+    }
+   ],
+   "abstract": "",
+   "link": "https://doi.org/10.1016/j.jre.2021.06.006",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "eu3+",
+    "perovskite",
+    "phosphor"
+   ],
+   "type": "article",
+   "cited_by": 46,
+   "seed": "Ting Wang"
+  },
+  {
+   "id": "W2045103123",
+   "title": "An investigation of Eu2+-doped CaAlSiN3 fabricated by an alloy-nitridation method",
+   "date": "2012-08-30",
+   "journal": "Materials Science and Engineering: B",
+   "authors": [
+    {
+     "name": "Jianjun Yang",
+     "tracked": false
+    },
+    {
+     "name": "Ting Wang",
+     "tracked": true
+    },
+    {
+     "name": "Dongchuan Chen",
+     "tracked": false
+    },
+    {
+     "name": "Guodong Chen",
+     "tracked": false
+    },
+    {
+     "name": "Quanlin Liu",
+     "tracked": false
+    }
+   ],
+   "abstract": "",
+   "link": "https://doi.org/10.1016/j.mseb.2012.08.005",
+   "score": 3,
+   "core": 1,
+   "hits": [
+    "eu2+"
+   ],
+   "type": "article",
+   "cited_by": 46,
+   "seed": "Ting Wang"
+  },
+  {
+   "id": "W4386418718",
+   "title": "Visual Representation of the Stress Distribution with a Color‐Manipulated Mechanoluminescence of Fluoride for Structural Mechanics",
+   "date": "2023-09-03",
+   "journal": "Advanced Functional Materials",
+   "authors": [
+    {
+     "name": "Longchao Guo",
+     "tracked": false
+    },
+    {
+     "name": "Ping Xia",
+     "tracked": false
+    },
+    {
+     "name": "Ting Wang",
+     "tracked": true
+    },
+    {
+     "name": "Alexey N. Yakovlev",
+     "tracked": false
+    },
+    {
+     "name": "Tingting Hu",
+     "tracked": false
+    },
+    {
+     "name": "Feng Zhao",
+     "tracked": false
+    },
+    {
+     "name": "Qingyuan Wang",
+     "tracked": false
+    },
+    {
+     "name": "Xue Yu",
+     "tracked": false
+    }
+   ],
+   "abstract": "Mechanoluminescence (ML) materials are capable of converting applied stress into luminescent signals, and offer fascinating potential applications in biomedicine, safety testing, structural diagnosis, and mechanical sensing. Color‐responsive ML sensing, combined with quantitative evaluation of loaded stress, is preferred for visual description and sensing reliability. In this work, Yb2+ and Mn2+ ions co‐doped MgF2 with a fascinating ratiometric ML performance are successfully explored. ML color can be manipulated based on the distinct stress‐dependent ML intensity of the activators. Furthermore, a self‐activated orange persistent ML is observed even after the removal of the mechanics stimuli, allowing a delayed stress sensing with the memorized optical signals. Accordingly, a visualized stress sensing with the as‐explored ML composites using the ultraviolet curing 3D printing technique is demonstrated for structural mechanics. Herein, a feasible optical description of the loaded stress distribution in space for objects free from concerns with dimensions and geometrical shapes can be realized, benefiting the study of 3D structural mechanics, especially for complex structures.",
+   "link": "https://doi.org/10.1002/adfm.202306875",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "mn2+",
+    "3d printing"
+   ],
+   "type": "article",
+   "cited_by": 45,
+   "seed": "Ting Wang"
+  },
+  {
+   "id": "W4411121230",
+   "title": "Lattice Distortion Promoting Wavelength‐Tunable Emissions in Cu(I)‐Based Halides for Thermography and Anti‐Counterfeiting",
+   "date": "2025-06-17",
+   "journal": "Angewandte Chemie International Edition",
+   "authors": [
+    {
+     "name": "Kai Han",
+     "tracked": true
+    },
+    {
+     "name": "Shuai Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Jiance Jin",
+     "tracked": false
+    },
+    {
+     "name": "Yongsheng Sun",
+     "tracked": true
+    },
+    {
+     "name": "Yuzhen Wang",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Low dimensional hybrid metal halides as a chemically tunable platform achieve multi-functional optical applications with versatile luminescence mechanisms. Herein, we design and prepare Cu(I)-based hybrid halide (DMAP)Cu3I4 (DMAP = 4-Dimethylaminopyridine), with ambient temperature-induced photoluminescence evolution from red to near-infrared emissions. The in situ variable-temperature crystallographic study reveals lattice distortion with more disordered [Cu3nI4n]n- units appear at high temperature, further indicating that the observed wavelength-tunable emission is attributed to transitions from Cu cluster center to halogen-to-metal charge transfer. Thus, (DMAP)Cu3I4 shows a compelling thermometric precision (high sensitivities of 0.0001-0.6 K-1) at a wide temperature range of 80-300 K. In particular, the remote thermography is established with a high spatial resolution of -20 lp mm-1 by processable thin films. These findings enhance the potential for molecular-level illumination in Cu(I)-based halides and contribute to the exploration of their optoelectronic properties.",
+   "link": "https://doi.org/10.1002/anie.202504406",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "hybrid metal halide",
+    "metal halide",
+    "halide"
+   ],
+   "type": "article",
+   "cited_by": 42,
+   "seed": "Kai Han"
+  },
+  {
+   "id": "W4414842915",
+   "title": "Suppressed Concentration Quenching Via Divalent Eu/Sr Alloying in Hybrid Iodides Scintillators Toward Bright Luminescence for X‐ray Imaging",
+   "date": "2025-10-05",
+   "journal": "Angewandte Chemie International Edition",
+   "authors": [
+    {
+     "name": "Lihan Chen",
+     "tracked": false
+    },
+    {
+     "name": "Shuai Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Yuzhen Wang",
+     "tracked": false
+    },
+    {
+     "name": "Liang Li",
+     "tracked": false
+    },
+    {
+     "name": "Dongdan Chen",
+     "tracked": false
+    },
+    {
+     "name": "Kai Han",
+     "tracked": true
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Overcoming concentration quenching in rare-earth-activated luminescent materials always remains a challenge for enhancing photoluminescence quantum yield (PLQY). Herein, we report two divalent Sr-based hybrid iodides, (Ph3MeP)SrI3 and (Ph3EtP)SrI3 (Ph3MeP = methyltriphenylphosphonium, Ph3EtP = ethyltriphenylphosphonium), and equivalent Eu/Sr alloying have been identified experimentally in the full range of 0 ≤ x ≤ 1 for (Ph3MeP)Sr(1- x )EuxI3 and (Ph3EtP)Sr(1- x )EuxI3. These Eu/Sr-based hybrid iodides exhibit 1D [Sr(1- x )EuxI6]4- octahedra chains, suppressing nonradiative energy loss effectively by maintaining optimal spacing and dispersion between adjacent Eu(II) emission centers. Upon even heavily Eu(II) alloying, (Ph3MeP)Sr0.5Eu0.5I3 exhibits efficient green emission (λem = 525 nm) with a high PLQY of ∼92.2%. Accordingly, it achieves a high scintillation light yield of 54 000 ± 300 ph MeV-1 and a low detection limit of 49.9 nGy s-1. Furthermore, ceramic wafers counterparts of Eu/Sr alloy prepared via cold sintering process demonstrate high-resolution X-ray imaging with a spatial resolution up to 15.7 lp mm-1. These findings not only present a new family of hybrid bimetallic iodides via Eu/Sr alloying, but also provides structurally guided strategy to suppress concentration quenching toward bright luminescence for scintillation applications.",
+   "link": "https://doi.org/10.1002/anie.202514331",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "eu(ii)",
+    "scintillat",
+    "x-ray imaging"
+   ],
+   "type": "article",
+   "cited_by": 20,
+   "seed": "Kai Han"
+  },
+  {
+   "id": "W4409220048",
+   "title": "Mn(II)‐Based Hybrid Halide Ionogel Scintillator Film for Large‐Area and High‐Resolution X‐ray Imaging",
+   "date": "2025-04-14",
+   "journal": "Angewandte Chemie",
+   "authors": [
+    {
+     "name": "Bohan Li",
+     "tracked": false
+    },
+    {
+     "name": "Kai Han",
+     "tracked": true
+    },
+    {
+     "name": "Yuzhen Wang",
+     "tracked": false
+    },
+    {
+     "name": "Yongsheng Sun",
+     "tracked": true
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    },
+    {
+     "name": "Yan Shen Xu",
+     "tracked": false
+    }
+   ],
+   "abstract": "Functionalized ionogels have attracted significant attention in chemical design of new materials and versatile applications, which are formed by polymer network as a matrix with introducing ionic liquids containing characteristic units as a dispersion medium. Here, we present an universal scheme to rapidly synthesize luminescent ionogels through the in situ formation of zero‐dimensional (0D) hybrid metal halides during the polymerization of monomer. In particular, Mn(II)‐based hybrid halide ionogels (Mn─IG) were formed by incorporating [C 20 H 20 P] + cations and [MnBr 4] 2− anions into the polymer network structure. Thanks to the amorphous nature of Mn‐IG and the homogeneous distribution of self‐trapped [MnBr 4] 2− light‐emitting units with [C 20 H 20 P] + cations, Mn─IG exhibits high transparency (nearly 90% transmittance at 550 nm‐1100 nm) and homogeneous highly‐efficient emission. Taking advantage of its processability, we fabricate an 18 cm × 12 cm scintillation film and successfully realize large‐area and high‐resolution X‐ray imaging. The straightforward and rapid synthesis method on such ionogels paves the way for the low‐process‐demand preparation of large‐area scintillators, and also opens up new routes for the in situ construction of uniform 0D metal halide polymer composites.",
+   "link": "https://doi.org/10.1002/ange.202502440",
+   "score": 13,
+   "core": 3,
+   "hits": [
+    "mn(ii)",
+    "0d metal halide",
+    "hybrid metal halide",
+    "metal halide",
+    "halide",
+    "scintillat",
+    "x-ray imaging"
+   ],
+   "type": "article",
+   "cited_by": 14,
+   "seed": "Kai Han"
+  },
+  {
+   "id": "W4414984686",
+   "title": "Isopropanol Addition-Assisted Large-Area Synthesis of Mn-Based Hybrid Scintillation Film for X-ray Imaging",
+   "date": "2025-10-09",
+   "journal": "Chemistry of Materials",
+   "authors": [
+    {
+     "name": "Ranran Gu",
+     "tracked": false
+    },
+    {
+     "name": "Baoling Tang",
+     "tracked": false
+    },
+    {
+     "name": "Kai Han",
+     "tracked": true
+    },
+    {
+     "name": "Jiance Jin",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Hybrid metal halide scintillation films have emerged as promising candidates for X-ray imaging. However, current film fabrication methods generally rely on the blending of halide microcrystal scintillators with polymers, which results in serious light scattering. Therefore, designing and synthesizing large-area uniform films to enhance optical performance remain a challenge. Herein, we employ isopropanol (IPA) to reduce surface tension to facilitate uniform film formation and simultaneously lower solvent polarity to decrease solute solubility, thereby accelerating supersaturation and providing the driving force for crystallization during evaporation, which provides a strategy for fabricating large-area uniform films on a glass substrate. As a representative, (TPA) 2 MnBr 4 (TPA = [(C 3 H 7 ) 3 NH] + (tri- n -propyl-ammonium)) film modified by IPA addition demonstrates a remarkable near-unity photoluminescence quantum yield, achieving a high light yield of 51,000 Ph MeV –1 and a low detection limit of 37.7 nGy s –1 . The uniform scintillation film exhibits impressive transparency (>80%), contributing to high-resolution X-ray imaging with a spatial resolution of 21 lp mm –1 . These findings provide a design concept for high-quality scintillation films with excellent performance for X-ray imaging.",
+   "link": "https://doi.org/10.1021/acs.chemmater.5c02053",
+   "score": 8,
+   "core": 1,
+   "hits": [
+    "hybrid metal halide",
+    "metal halide",
+    "halide",
+    "glass",
+    "scintillat",
+    "x-ray imaging"
+   ],
+   "type": "article",
+   "cited_by": 9,
+   "seed": "Kai Han"
+  },
+  {
+   "id": "W4402268200",
+   "title": "Sb 3+ dopant triggered highly efficient emission in zero-dimensional organic–inorganic hybrid metal halides",
+   "date": "2024-09-23",
+   "journal": "Optics Letters",
+   "authors": [
+    {
+     "name": "Yuzhen Wang",
+     "tracked": false
+    },
+    {
+     "name": "Yongsheng Sun",
+     "tracked": true
+    },
+    {
+     "name": "Jiance Jin",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Hybrid luminescent metal halides have attracted considerable attention for their structural diversity and versatility in photonic applications. Herein, we fabricate Sb3+ doped organic-inorganic hybrid metal halides (DMA)2CsInCl6 (DMA = [CH3NH2CH3]+) single crystal. Under ultraviolet light excitation, the crystals yield bright green emission at 550 nm with near-unity photoluminescence quantum efficiency (PLQY), which is attributed to the strong electronegativity and ns2 lone pairs of Sb3+ dopants. Given the slender rod-shaped semblance, bright green emission, near-unity PLQY, and large Stokes shift, Sb3+-doped (DMA)2CsInCl6 allows the potential optical waveguide applications.",
+   "link": "https://doi.org/10.1364/ol.536672",
+   "score": 6,
+   "core": 1,
+   "hits": [
+    "hybrid metal halide",
+    "metal halide",
+    "halide",
+    "single crystal"
+   ],
+   "type": "article",
+   "cited_by": 7,
+   "seed": "Yongsheng Sun"
+  },
+  {
+   "id": "W7160856188",
+   "title": "In Situ Eu Redox in Cs 3 YCl 6 Enabling Colorful Scintillators for Multicolor Radiography and Real‐Time Dosimetry",
+   "date": "2026-05-11",
+   "journal": "Angewandte Chemie International Edition",
+   "authors": [
+    {
+     "name": "Yongqi Zhao",
+     "tracked": false
+    },
+    {
+     "name": "Chenliang Li",
+     "tracked": false
+    },
+    {
+     "name": "Lihan Chen",
+     "tracked": false
+    },
+    {
+     "name": "Baoling Tang",
+     "tracked": false
+    },
+    {
+     "name": "Yutong Hu",
+     "tracked": false
+    },
+    {
+     "name": "Kai Han",
+     "tracked": true
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Colorful scintillators with multilayer structures have attracted considerable attention for advanced radiography, but their layered architectures suffer from intrinsic interlayer excitation and photon crosstalk problems. Here, we design and report a single-phased Cs3YCl6:Eu3+ scintillator with tunable blue/red emissions via in situ x-ray-induced Eu3+ reduction. Partial transient reduction of Eu3+ with 4f→4f transition to Eu2+ with 5d→4f transition in Cs3YCl6 is attributed to low-lying defect states, confirmed by thermoluminescence and density functional theory calculations. Thanks to multicolor characteristics, the colorful Cs3YCl6:Eu3+ scintillator achieves x-ray dose real-time dosimetry within the range from 0.068 to 3.387 mGy, with a maximum relative sensitivity of 233.9% mGy- 1. Furthermore, it exhibits multicolor x-ray imaging with a resolution of 10 lp mm-1, allowing simultaneous material discrimination and x-ray dose dosimetry. This work provides a new design principle for the innovation of colorful scintillators and high-precision multicolor x-ray detection technologies.",
+   "link": "https://doi.org/10.1002/anie.3791639",
+   "score": 9,
+   "core": 2,
+   "hits": [
+    "eu2+",
+    "eu3+",
+    "scintillat",
+    "x-ray imaging",
+    "x-ray detection"
+   ],
+   "type": "article",
+   "cited_by": 5,
+   "seed": "Kai Han"
+  }
+ ],
+ "featured": [
+  {
+   "id": "W2121174888",
+   "date": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "built": "2026-12-21",
+ "by_seed": {
+  "Zhiguo Xia": [
+   {
+    "id": "A5040995932",
+    "name": "Jiance Jin",
+    "shared": 36
+   },
+   {
+    "id": "A5164735158",
+    "name": "Shuai Zhang",
+    "shared": 33
+   },
+   {
+    "id": "A5028664761",
+    "name": "建策 金",
+    "shared": 25
+   },
+   {
+    "id": "A5053705126",
+    "name": "玉珍 王",
+    "shared": 24
+   }
+  ],
+  "Kai Han": [
+   {
+    "id": "A5150730727",
+    "name": "Lihan Chen",
+    "shared": 26
+   },
+   {
+    "id": "A5053705126",
+    "name": "玉珍 王",
+    "shared": 24
+   },
+   {
+    "id": "A5164735158",
+    "name": "Shuai Zhang",
+    "shared": 19
+   },
+   {
+    "id": "A5164780852",
+    "name": "Liang Li",
+    "shared": 16
+   }
+  ],
+  "Chun-Che Lin": [
+   {
+    "id": "A5040682388",
+    "name": "Ramadhass Keerthika Devi",
+    "shared": 13
+   },
+   {
+    "id": "A5042367863",
+    "name": "Andi Magattang Gafur Muchlis",
+    "shared": 11
+   },
+   {
+    "id": "A5023189144",
+    "name": "Muthusankar Ganesan",
+    "shared": 9
+   },
+   {
+    "id": "A5035315375",
+    "name": "Huan‐Tsung Chang",
+    "shared": 4
+   }
+  ],
+  "Lingling Mao": [
+   {
+    "id": "A5060971567",
+    "name": "Congcong Chen",
+    "shared": 11
+   },
+   {
+    "id": "A5100429763",
+    "name": "Pan Wang",
+    "shared": 8
+   },
+   {
+    "id": "A5057833298",
+    "name": "Songhao Guo",
+    "shared": 7
+   },
+   {
+    "id": "A5137097445",
+    "name": "Yutong Lin",
+    "shared": 7
+   }
+  ],
+  "Ram Seshadri": [
+   {
+    "id": "A5035758112",
+    "name": "Mercouri G. Kanatzidis",
+    "shared": 33
+   },
+   {
+    "id": "A5000753063",
+    "name": "Adam Balvanz",
+    "shared": 31
+   },
+   {
+    "id": "A5085640753",
+    "name": "Anthony Kevin Cheetham",
+    "shared": 24
+   },
+   {
+    "id": "A5038077986",
+    "name": "Christos D. Malliakas",
+    "shared": 21
+   }
+  ],
+  "Daibin Kuang": [
+   {
+    "id": "A5069887287",
+    "name": "Jun‐Hua Wei",
+    "shared": 34
+   },
+   {
+    "id": "A5148906626",
+    "name": "Jing‐Hua Chen",
+    "shared": 32
+   },
+   {
+    "id": "A5148894291",
+    "name": "Zi‐Lin He",
+    "shared": 32
+   },
+   {
+    "id": "A5057341175",
+    "name": "Zi‐Lin He",
+    "shared": 31
+   }
+  ],
+  "Yongsheng Sun": [
+   {
+    "id": "A5084918423",
+    "name": "Puxian Xiong",
+    "shared": 6
+   },
+   {
+    "id": "A5087484051",
+    "name": "Dongdan Chen",
+    "shared": 6
+   },
+   {
+    "id": "A5040995932",
+    "name": "Jiance Jin",
+    "shared": 6
+   },
+   {
+    "id": "A5066178006",
+    "name": "Zhenjie Lun",
+    "shared": 5
+   }
+  ],
+  "Ting Wang": [
+   {
+    "id": "A5058913766",
+    "name": "Xue Yu",
+    "shared": 15
+   },
+   {
+    "id": "A5086070879",
+    "name": "Xuanyu Zhu",
+    "shared": 10
+   },
+   {
+    "id": "A5006064743",
+    "name": "Haozhe Liu",
+    "shared": 6
+   },
+   {
+    "id": "A5152969136",
+    "name": "Lihui Hou",
+    "shared": 5
+   }
+  ],
+  "Yuhai Zhang": [
+   {
+    "id": "A5100726224",
+    "name": "Xiaojia Wang",
+    "shared": 11
+   },
+   {
+    "id": "A5108886871",
+    "name": "Yeqi Liu",
+    "shared": 7
+   },
+   {
+    "id": "A5051254107",
+    "name": "Xiangzhou Zhang",
+    "shared": 7
+   },
+   {
+    "id": "A5124072085",
+    "name": "Xingtao Song",
+    "shared": 6
+   }
+  ],
+  "Pieter Dorenbos": [
+   {
+    "id": "A5052369582",
+    "name": "J. Jasper van Blaaderen",
+    "shared": 4
+   },
+   {
+    "id": "A5041908352",
+    "name": "Casper van Aarle",
+    "shared": 4
+   },
+   {
+    "id": "A5063816558",
+    "name": "Daniel A. Biner",
+    "shared": 4
+   },
+   {
+    "id": "A5035566985",
+    "name": "Karl W. Krämer",
+    "shared": 4
+   }
+  ],
+  "Andries Meijerink": [
+   {
+    "id": "A5031138209",
+    "name": "Zhijie Dong",
+    "shared": 3
+   },
+   {
+    "id": "A5035045616",
+    "name": "Sander J. W. Vonk",
+    "shared": 3
+   },
+   {
+    "id": "A5076760149",
+    "name": "Freddy T. Rabouw",
+    "shared": 3
+   },
+   {
+    "id": "A5034523172",
+    "name": "Jur W. de Wit",
+    "shared": 3
+   }
+  ],
+  "Shiliang Mei": [
+   {
+    "id": "A5090583339",
+    "name": "Ruiqian Guo",
+    "shared": 33
+   },
+   {
+    "id": "A5053357301",
+    "name": "Haiyang He",
+    "shared": 13
+   },
+   {
+    "id": "A5089370296",
+    "name": "Wanlu Zhang",
+    "shared": 11
+   },
+   {
+    "id": "A5021210977",
+    "name": "Jinchan Zhao",
+    "shared": 10
+   }
+  ],
+  "Rong-Jun Xie": [
+   {
+    "id": "A5087877141",
+    "name": "Yixi Zhuang",
+    "shared": 23
+   },
+   {
+    "id": "A5102504658",
+    "name": "Rujun Yang",
+    "shared": 16
+   },
+   {
+    "id": "A5046485217",
+    "name": "Tongtong Xuan",
+    "shared": 15
+   },
+   {
+    "id": "A5010262902",
+    "name": "Cunjian Lin",
+    "shared": 14
+   }
+  ],
+  "Yuhua Wang": [
+   {
+    "id": "A5057845894",
+    "name": "Takatoshi Seto",
+    "shared": 24
+   },
+   {
+    "id": "A5005336736",
+    "name": "Runtian Kang",
+    "shared": 10
+   },
+   {
+    "id": "A5031658455",
+    "name": "Deyin Wang",
+    "shared": 9
+   },
+   {
+    "id": "A5109706688",
+    "name": "Zhezhe Su",
+    "shared": 9
+   }
+  ],
+  "Victor Klimov": [
+   {
+    "id": "A5069876609",
+    "name": "Valerio Pinchetti",
+    "shared": 8
+   },
+   {
+    "id": "A5077976937",
+    "name": "Clément Livache",
+    "shared": 6
+   },
+   {
+    "id": "A5069076976",
+    "name": "Donghyo Hahm",
+    "shared": 5
+   },
+   {
+    "id": "A5066179717",
+    "name": "Ho Jin",
+    "shared": 4
+   }
+  ],
+  "Moungi Bawendi": [
+   {
+    "id": "A5033789355",
+    "name": "Shaun Tan",
+    "shared": 19
+   },
+   {
+    "id": "A5068974466",
+    "name": "Vladimir Bulović",
+    "shared": 12
+   },
+   {
+    "id": "A5014226774",
+    "name": "Yongli Lu",
+    "shared": 10
+   },
+   {
+    "id": "A5114730364",
+    "name": "Oliver J. Tye",
+    "shared": 9
+   }
+  ],
+  "Xiaogang Peng": [
+   {
+    "id": "A5035212537",
+    "name": "Haiyan Qin",
+    "shared": 9
+   },
+   {
+    "id": "A5029395792",
+    "name": "Jiongzhao Li",
+    "shared": 6
+   },
+   {
+    "id": "A5056237918",
+    "name": "Xing Lin",
+    "shared": 4
+   },
+   {
+    "id": "A5101610155",
+    "name": "Haixin Lei",
+    "shared": 3
+   }
+  ],
+  "Kaifeng Wu": [
+   {
+    "id": "A5100654847",
+    "name": "Jingyi Zhu",
+    "shared": 26
+   },
+   {
+    "id": "A5100668355",
+    "name": "Junhui Wang",
+    "shared": 18
+   },
+   {
+    "id": "A5038887243",
+    "name": "Pengfei Cheng",
+    "shared": 11
+   },
+   {
+    "id": "A5100376576",
+    "name": "Zhaolong Wang",
+    "shared": 9
+   }
+  ]
+ }
+}
