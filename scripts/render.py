@@ -53,6 +53,35 @@ def article(item: dict, lead: bool = False) -> str:
 </article>"""
 
 
+SECTION_LABEL = {"headline": "헤드라인", "tracked": "관심 저자", "hop": "한두 다리", "radar": "주제 레이더"}
+
+
+def recent_card(item: dict) -> str:
+    meta = " · ".join(x for x in [e(item.get("journal")), e(item.get("date"))] if x)
+    label = SECTION_LABEL.get(item.get("section"), "")
+    tag = f'<span class="tag">{e(label)}</span>' if label else ""
+    text = item.get("abstract") or ""
+    if text:
+        teaser = text if len(text) <= 360 else text[:360].rsplit(" ", 1)[0] + "…"
+        abstract = f'<p class="teaser">{e(teaser)}</p>'
+        if len(text) > 360:
+            abstract += f'<details><summary>초록 전체</summary><p class="abstract">{e(text)}</p></details>'
+    else:
+        chips = "".join(f'<span class="chip">{e(h)}</span>' for h in item.get("hits", [])[:6])
+        abstract = (f'<p class="teaser none">OpenAlex에 초록이 없는 논문입니다. 제목을 눌러 원문에서 확인하세요.</p>'
+                    f'<div class="chips">{chips}</div>')
+    via = f'<div class="via">{e(item["via"])}</div>' if item.get("via") else ""
+    return f"""
+<article class="rcard">
+  <div class="rtop"><span class="d">{e(item["first_seen"][5:].replace("-", "/"))} 게재</span>{tag}</div>
+  <h3><a href="{safe_url(item.get('link'))}" target="_blank" rel="noopener">{e(item['title'])}</a></h3>
+  <div class="meta">{meta}</div>
+  <div class="authors">{authors_html(item.get('authors', []), limit=5)}</div>
+  {via}
+  {abstract}
+</article>"""
+
+
 def archive_links(limit: int = 14) -> str:
     folder = DOCS / "archive"
     if not folder.exists():
@@ -112,14 +141,10 @@ def render_page(today: dt.date, sections, todays: list[dict], recent: list[dict]
 
     if recent:
         recent.sort(key=lambda x: (x["first_seen"], x.get("score", 0)), reverse=True)
-        rows = []
-        for it in recent:
-            rows.append(
-                f'<li><span class="d">{e(it["first_seen"][5:])}</span> '
-                f'<a href="{safe_url(it.get("link"))}" target="_blank" rel="noopener">{e(it["title"])}</a>'
-                f' <span class="j">{e(it.get("journal"))}</span></li>')
+        cards = "".join(recent_card(it) for it in recent)
         body.append(f'<section class="recent"><h2>최근 30일 <small>{len(recent)}</small></h2>'
-                    f'<ul>{"".join(rows)}</ul></section>')
+                    f'<p class="desc">지난 30일 동안 실린 논문. 초록 앞부분을 보여주고, 눌러서 전체를 펼칠 수 있습니다.</p>'
+                    f'<div class="rgrid">{cards}</div></section>')
 
     tracked = ", ".join(e(a["name"]) for a in authors)
     total = len(todays)
@@ -162,10 +187,14 @@ details summary {{ cursor:pointer; font-size:12px; color:var(--muted); font-fami
 .columns {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:0 28px; }}
 .flow {{ columns:3 320px; column-gap:28px; }}
 .classic {{ background:#f1ece0; padding:4px 18px 10px; margin-top:28px; border:1px solid #d8d3c7; }}
-.recent ul {{ list-style:none; padding:0; margin:0; columns:2 420px; column-gap:28px; font-size:14px; }}
-.recent li {{ padding:3px 0; border-bottom:1px dotted #ccc; break-inside:avoid; }}
-.recent .d {{ font-family:system-ui,sans-serif; font-size:12px; color:var(--accent); }}
-.recent .j {{ color:var(--muted); font-size:12px; font-style:italic; }}
+.rgrid {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:18px 28px; margin-top:10px; }}
+.rcard {{ border-top:1px solid #cfc8b8; padding-top:10px; }}
+.rcard h3 {{ font-size:16px; margin:2px 0 4px; line-height:1.3; }}
+.rtop {{ display:flex; gap:8px; align-items:center; font-family:system-ui,sans-serif; font-size:12px; }}
+.rtop .d {{ color:var(--accent); font-weight:600; }}
+.tag {{ border:1px solid #bbb; border-radius:3px; padding:0 5px; color:#555; font-size:11px; }}
+.teaser {{ font-size:14px; color:#2b2b2b; margin:6px 0 2px; }}
+.teaser.none {{ color:var(--muted); font-style:italic; font-size:13px; }}
 footer {{ margin-top:36px; border-top:4px double var(--rule); padding-top:10px; font-size:12px;
   color:var(--muted); font-family:system-ui,sans-serif; }}
 </style>
