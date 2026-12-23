@@ -894,7 +894,53 @@
    "section": "radar",
    "via": "검색어: metal halide color conversion layer",
    "first_seen": "2026-12-21"
+  },
+  "W7253860169": {
+   "id": "W7253860169",
+   "title": "Highly efficient and thermally stable zero-dimensional (TB) 2 MnBr 4 hybrid manganese bromide for green LED applications",
+   "date": "2027-01-01",
+   "journal": "RSC Advances",
+   "authors": [
+    {
+     "name": "Xiongli Wu",
+     "tracked": false
+    },
+    {
+     "name": "Yuejun Ouyang",
+     "tracked": false
+    },
+    {
+     "name": "Xinhua Huang",
+     "tracked": false
+    },
+    {
+     "name": "Qiongyu Zou",
+     "tracked": false
+    },
+    {
+     "name": "Yuanlin Li",
+     "tracked": false
+    }
+   ],
+   "abstract": "Zero-dimensional (0D) hybrid manganese halides with spatially isolated [MnBr4]2- tetrahedra are promising green phosphors for light-emitting diode applications owing to their efficient d-d radiative emission. Herein, we report a new phosphonium-based 0D manganese bromide, (TB)2MnBr4, which exhibits bright green photoluminescence centred at 514 nm, originating from the spin-forbidden 4T1 → 6A1 transition of tetrahedral Mn2+. The as-synthesised microcrystalline powder delivers a photoluminescence quantum yield (PLQY) of 97.37%, with a luminescence lifetime of 0.31 ms and a full width at half maximum (FWHM) of 62 nm. Power-dependent photoluminescence measurements confirm that the dominant emission arises from intrinsic Mn2+ centres rather than defect or self-trapped exciton states. The thermal quenching activation energy E a is determined to be 417.8 meV by fitting temperature-dependent photoluminescence data using the Arrhenius model, demonstrating favourable thermal stability among 0D Mn(ii) bromide analogues. Systematic photophysical measurements confirm that, within our spectroscopic detection limits, the stable green emission centred at 514 nm is dominated by the intrinsic 4T1 → 6A1 d-d transition of tetrahedral Mn2+ ions; obvious defect-, self-trapped-exciton- or Mn-dimer-related emission features are not observed, though trace-level contributions cannot be fully excluded. First-principles calculations further reveal that the optical transition involves a localized ligand-to-metal charge-transfer (LMCT) process. A prototype green LED fabricated with this phosphor and a commercial 450 nm GaN blue chip achieves a luminous efficacy of 79.10 lm W-1 under 20 mA driving current. This work demonstrates that bulky phosphonium cation engineering is an effective strategy to prepare high-performance Mn(ii)-based green phosphors.",
+   "link": "https://doi.org/10.1039/d6ra09986f",
+   "score": 16,
+   "core": 4,
+   "hits": [
+    "mnbr4",
+    "mn2+",
+    "mn(ii)",
+    "manganese halide",
+    "halide",
+    "phosphor",
+    "light-emitting diode",
+    "led"
+   ],
+   "type": "article",
+   "section": "radar",
+   "via": "검색어: MnBr4",
+   "first_seen": "2026-12-24"
   }
  },
- "last_run": "2026-12-23"
+ "last_run": "2026-12-24"
 }
