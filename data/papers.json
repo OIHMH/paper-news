@@ -940,7 +940,217 @@
    "section": "radar",
    "via": "검색어: MnBr4",
    "first_seen": "2026-12-24"
+  },
+  "W7254196058": {
+   "id": "W7254196058",
+   "title": "Soft-Lattice Nephelauxetic Effects Enable Sustained Broadband Cr3+ Emission in Sulfide Phosphors through Vibronic 2E/4T2 Near-Degeneracy",
+   "date": "2026-12-23",
+   "journal": "Journal of the American Chemical Society",
+   "authors": [
+    {
+     "name": "Wan-Yun Chu",
+     "tracked": false
+    },
+    {
+     "name": "Dai‐Ming Tang",
+     "tracked": false
+    },
+    {
+     "name": "Takayuki Nakanishi",
+     "tracked": false
+    },
+    {
+     "name": "Ji‐Guang Li",
+     "tracked": false
+    },
+    {
+     "name": "Ting‐Shan Chan",
+     "tracked": false
+    },
+    {
+     "name": "Bi‐Hsuan Lin",
+     "tracked": false
+    },
+    {
+     "name": "Pei‐Hsuan Lo",
+     "tracked": false
+    },
+    {
+     "name": "Yu‐Chiang Chao",
+     "tracked": false
+    },
+    {
+     "name": "Nitesh Kumar Manoharan",
+     "tracked": false
+    },
+    {
+     "name": "Samuel Paul David",
+     "tracked": false
+    },
+    {
+     "name": "Chun Che Lin",
+     "tracked": true
+    }
+   ],
+   "abstract": "The photophysics of Cr3+ in sulfide hosts remains poorly understood. In MgSc1.995–aGaaS4:0.005Cr3+ (a = 0–1), Dq/B ≈ 3.9 at 6.7 K lies on the strong-field side of the textbook 2E/4T2 crossover (Dq/B ≈ 2.3), where the spin-forbidden 2E state should lie lowest and give R-line emission, yet the near-infrared (NIR) emission is broadband. Nephelauxetic reduction of B raises the host-specific crossover to at least Dq/B ≈ 3.6, close to the observed values. A configurational-coordinate model of the 6.7 K spectra indicates that the large vibrational reorganization energy of the soft sulfide lattice lowers the relaxed 4T2 minimum close to the zero-phonon origin, near the expected 2E energy, where the two near-degenerate states are expected to mix through spin–orbit coupling, giving 4T2-dominated, microsecond-lived broadband emission. Ga3+ substitution converts the cubic lattice to an orthorhombic one and tunes the emission across 865–920 nm, mainly through increasing vibrational reorganization energy rather than crystal-field strength. In the intermediate compositions (a = 0.25–0.75), the integrated emission intensity decreases. At a = 0.5, where the two phases coexist, the zero-phonon line is no longer resolved and the internal quantum efficiency is lowest. We associate this reduced intensity and efficiency with static structural disorder. Prototype NIR phosphor-converted LEDs demonstrate the application potential of these phosphors. These results show that, in a soft covalent host, a Dq/B above the textbook crossover does not by itself imply line-like 2E emission, because the reduced B and a large reorganization energy keep the relaxed 4T2 minimum near the expected 2E energy.",
+   "link": "https://doi.org/10.1021/jacs.6c15774",
+   "score": 2,
+   "core": 0,
+   "hits": [
+    "phosphor",
+    "led"
+   ],
+   "type": "article",
+   "section": "headline",
+   "via": "Chun-Che Lin",
+   "first_seen": "2026-12-25"
+  },
+  "W7254000167": {
+   "id": "W7254000167",
+   "title": "MnBr2-Induced Phase Evolution and Luminescence Regulation in CsSn-Based Metal Halides",
+   "date": "2026-12-22",
+   "journal": "Materials",
+   "authors": [
+    {
+     "name": "Haixia Wu",
+     "tracked": false
+    },
+    {
+     "name": "Zhenxu Lin",
+     "tracked": false
+    },
+    {
+     "name": "Jie Song",
+     "tracked": false
+    },
+    {
+     "name": "Rui Huang",
+     "tracked": false
+    }
+   ],
+   "abstract": "Controlling crystal-phase evolution and excitonic recombination provides a promising route to improving the optical properties of lead-free metal halide perovskites. Here, we demonstrate pronounced photoluminescence (PL) enhancement and spectral tunability in CsSn-based metal halides through MnBr2-induced phase evolution. As the MnBr2 content increases, a secondary Cs2MnBr4 phase progressively emerges, accompanied by a shift in the dominant emission from ~580 to ~640 nm and subsequently to ~530 nm. Meanwhile, the PL quantum yield exhibits a substantial increase from 0.88% to 10.82%. Excitation-wavelength-dependent and time-resolved PL measurements reveal distinct emission dynamics for the green and red luminescence, with average lifetimes of 0.998 μs and 4.49 ms, respectively. The red emission is attributed to the spin-forbidden 4T1 → 6A1 transition of Mn2+ ions. Combined analysis of the decay kinetics and excitation-power- and temperature-dependent PL suggests that localized excitonic states associated with MnBr2-induced phase evolution may provide an additional radiative recombination pathway, contributing to the pronounced enhancement of green emission. Notably, the dominant emission reversibly changes between green and red during heating–cooling cycles, while the samples exhibit improved PL thermal cycling stability.",
+   "link": "https://doi.org/10.3390/ma0004750795",
+   "score": 7,
+   "core": 1,
+   "hits": [
+    "mn2+",
+    "metal halide",
+    "halide",
+    "perovskite",
+    "lead-free"
+   ],
+   "type": "article",
+   "section": "radar",
+   "via": "검색어: manganese halide luminescence",
+   "first_seen": "2026-12-25"
+  },
+  "W7254181097": {
+   "id": "W7254181097",
+   "title": "Enantiomeric Lead-Free Copper(II) Chloride Hybrids: Chirality TRansfer and Chiroptical Response",
+   "date": "2026-12-23",
+   "journal": "ChemRxiv",
+   "authors": [
+    {
+     "name": "Julien Doulcet",
+     "tracked": false
+    },
+    {
+     "name": "Jake Rodwell",
+     "tracked": false
+    },
+    {
+     "name": "Magdy Elolimy",
+     "tracked": false
+    },
+    {
+     "name": "Nathan R. Halcovitch",
+     "tracked": false
+    },
+    {
+     "name": "Nick Fletcher",
+     "tracked": false
+    },
+    {
+     "name": "Ioannis Spanopoulos",
+     "tracked": false
+    },
+    {
+     "name": "Nourdine Zibouche",
+     "tracked": false
+    }
+   ],
+   "abstract": "Chiral hybrid metal halides turn the handedness of an organic cation into chiroptical responses of the inorganic framework, yet the path by which chirality reaches an open-shell, earth-abundant chromophore is seldom followed step by step. We report a pair of enantiomeric copper(II) chlorides, (S-AMP)Cu2Cl6·H2O and (R-AMP)Cu2Cl6·H2O (AMP2+ = 2-(ammoniomethyl)pyrrolidin-1-ium), prepared in one pot with in situ Boc deprotection, in which this path can be traced. Single-crystal X-ray diffraction establishes the absolute structures of both crystals, which are exact mirror images. The single stereocentre of the cation imprints a small twist of definite sign on nearly planar [Cu2Cl6]2− dimers and determines whether the hydrogen-bonded helices that link them are right- or left handed, and the bonding analysis shows that chirality is passed to the inorganic chains mainly through hydrogen bonds to the terminal chlorides. This structural chirality appears in the optical response: films of the two enantiomers show circular dichroism of opposite sign on the Cl→Cu charge-transfer bands, with dissymmetry factors of a few 10−3 and an absorption edge near 2.6 eV. First principles calculations describe both compounds as antiferromagnetic semiconductors made of weakly coupled spin dimers, with a Cl 3p valence band and empty Cu 3d(x2−y2) σ* states, which places the circular dichroism on Cu-centred transitions. The work connects a single stereocentre, through a quantified structural twist, to the chiroptical response of a Cu(II) halide.",
+   "link": "https://doi.org/10.26434/chemrxiv.15014784/v1",
+   "score": 6,
+   "core": 1,
+   "hits": [
+    "hybrid metal halide",
+    "metal halide",
+    "halide",
+    "lead-free"
+   ],
+   "type": "preprint",
+   "section": "radar",
+   "via": "검색어: manganese halide luminescence",
+   "first_seen": "2026-12-25"
+  },
+  "W7254194171": {
+   "id": "W7254194171",
+   "title": "Substituent Modulation Enables Elastic Bendability in Hybrid Metal Halide Crystals",
+   "date": "2026-12-22",
+   "journal": "Advanced Energy Materials",
+   "authors": [
+    {
+     "name": "Xiao-Hui Dong",
+     "tracked": false
+    },
+    {
+     "name": "Chen Zhao",
+     "tracked": false
+    },
+    {
+     "name": "Xinhong Wei",
+     "tracked": false
+    },
+    {
+     "name": "Katarzyna Skrzyńska",
+     "tracked": false
+    },
+    {
+     "name": "Angelika Dorothea Rosa",
+     "tracked": false
+    },
+    {
+     "name": "Xiang Li",
+     "tracked": false
+    },
+    {
+     "name": "Xiang Wu",
+     "tracked": false
+    },
+    {
+     "name": "Wei Li",
+     "tracked": false
+    },
+    {
+     "name": "Xian‐He Bu",
+     "tracked": false
+    }
+   ],
+   "abstract": "Hybrid metal halides are attractive for their tunable optical and electronic properties, making them promising candidates for optoelectronic and sensing applications. However, achieving flexibility at the single‐crystal level remains a significant challenge. Here, using a substituent modulation strategy by selectively replacing hydrogen with fluorine in the organic ammonium cations, we synthesized an elastically bendable crystal, (6‐FIQL) 2 Pb 3 Br 8 (6‐FIQL = 6‐Fluoroisoquinoline); by contrast, the hydrogen counterpart, (IQL) 2 Pb 3 Br 8 (IQL = isoquinoline), remains brittle. Micro‐focused synchrotron X‐ray diffraction, confocal Raman spectroscopy, and theoretical calculations reveal that the C–H···F interactions between the organic ammonium cations, together with the N–H···Br interactions between the organic ammonium cations and the inorganic octahedra, cooperatively establish a continuous hydrogen‐bonding network, effectively transmitting stress and enabling elastic bending in (6‐FIQL) 2 Pb 3 Br 8. Furthermore, (6‐FIQL) 2 Pb 3 Br 8 combines elastic flexibility and intrinsic piezoelectricity to enable efficient ultrasonic sensing performance. These findings establish fluorine substitution as an effective molecular design strategy for tailoring intermolecular interactions to achieve elastic flexibility in hybrid crystals and beyond.",
+   "link": "https://doi.org/10.1002/aenm.72015",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "hybrid metal halide",
+    "metal halide",
+    "halide"
+   ],
+   "type": "article",
+   "section": "radar",
+   "via": "검색어: metal halide color conversion layer",
+   "first_seen": "2026-12-25"
   }
  },
- "last_run": "2026-12-24"
+ "last_run": "2026-12-25"
 }
