@@ -1150,7 +1150,54 @@
    "section": "radar",
    "via": "검색어: metal halide color conversion layer",
    "first_seen": "2026-12-25"
+  },
+  "W7254000699": {
+   "id": "W7254000699",
+   "title": "Amino Acid-Rare Earth Supramolecular Adhesives with Low-Temperature Adhesion, Vacuum Tolerance, and Radiation Shielding",
+   "date": "2026-12-01",
+   "journal": "Supramolecular Materials",
+   "authors": [
+    {
+     "name": "Wanting Meng",
+     "tracked": false
+    },
+    {
+     "name": "Yefan Xu",
+     "tracked": false
+    },
+    {
+     "name": "Qiao Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Xin Tan",
+     "tracked": false
+    },
+    {
+     "name": "Gai Zhao",
+     "tracked": false
+    },
+    {
+     "name": "Shiguo Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Shengyi Dong",
+     "tracked": false
+    }
+   ],
+   "abstract": "Low-temperature adhesion is one of the most important applications of adhesive materials. The challenges of low-temperature adhesion mainly lie in two aspects: lyophilization-induced cohesion/adhesion failure and other harsh conditions accompanying low temperatures, the latter of which has been frequently overlooked in the development of low-temperature supramolecular adhesives. Vacuum and radiation are two common environmental factors in the practical low-temperature adhesion scenarios. To achieve tough low-temperature adhesion under complex conditions, new adhesive formation strategies and building blocks are required. Herein, two natural amino acids, ʟ-glutamine and ʟ-glutamic acid, together with europium nitrate (which possesses fluorescent and X-ray/γ-ray shielding properties) are employed to construct organic-inorganic hybrid adhesives with low-temperature and vacuum resistance. The obtained bulk amino acid-rare earth adhesives avoid the low-temperature crystallization and vacuum volatility, thereby generating strong and long-term stable adhesion under low temperature and high vacuum, with a maximum adhesion strength exceeding 5.0 MPa. The X-ray/γ-ray attenuation capacity of europium nitrate endows the adhesive materials with effective shielding against X-rays and γ-rays. This study fully demonstrates the designability and functional diversity of supramolecular adhesives.",
+   "link": "https://doi.org/10.1016/j.supmat.2026.100161",
+   "score": 3,
+   "core": 1,
+   "hits": [
+    "europium"
+   ],
+   "type": "article",
+   "section": "radar",
+   "via": "검색어: metal halide glass scintillator",
+   "first_seen": "2026-12-26"
   }
  },
- "last_run": "2026-12-25"
+ "last_run": "2026-12-26"
 }
