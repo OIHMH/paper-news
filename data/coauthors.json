@@ -1,16 +1,16 @@
 {
- "built": "2026-12-21",
+ "built": "2026-12-28",
  "by_seed": {
   "Zhiguo Xia": [
-   {
-    "id": "A5040995932",
-    "name": "Jiance Jin",
-    "shared": 36
-   },
    {
     "id": "A5164735158",
     "name": "Shuai Zhang",
     "shared": 33
+   },
+   {
+    "id": "A5040995932",
+    "name": "Jiance Jin",
+    "shared": 28
    },
    {
     "id": "A5028664761",
@@ -49,7 +49,7 @@
    {
     "id": "A5040682388",
     "name": "Ramadhass Keerthika Devi",
-    "shared": 13
+    "shared": 14
    },
    {
     "id": "A5042367863",
@@ -59,7 +59,7 @@
    {
     "id": "A5023189144",
     "name": "Muthusankar Ganesan",
-    "shared": 9
+    "shared": 10
    },
    {
     "id": "A5035315375",
@@ -115,7 +115,7 @@
    {
     "id": "A5069887287",
     "name": "Jun‐Hua Wei",
-    "shared": 34
+    "shared": 33
    },
    {
     "id": "A5148906626",
@@ -130,7 +130,7 @@
    {
     "id": "A5057341175",
     "name": "Zi‐Lin He",
-    "shared": 31
+    "shared": 30
    }
   ],
   "Yongsheng Sun": [
@@ -252,16 +252,16 @@
    {
     "id": "A5053357301",
     "name": "Haiyang He",
-    "shared": 13
-   },
-   {
-    "id": "A5089370296",
-    "name": "Wanlu Zhang",
-    "shared": 11
+    "shared": 12
    },
    {
     "id": "A5021210977",
     "name": "Jinchan Zhao",
+    "shared": 10
+   },
+   {
+    "id": "A5109008501",
+    "name": "Wanlu Zhang",
     "shared": 10
    }
   ],
@@ -272,14 +272,14 @@
     "shared": 23
    },
    {
-    "id": "A5102504658",
-    "name": "Rujun Yang",
+    "id": "A5046485217",
+    "name": "Tongtong Xuan",
     "shared": 16
    },
    {
-    "id": "A5046485217",
-    "name": "Tongtong Xuan",
-    "shared": 15
+    "id": "A5102504658",
+    "name": "Rujun Yang",
+    "shared": 16
    },
    {
     "id": "A5010262902",
@@ -291,7 +291,12 @@
    {
     "id": "A5057845894",
     "name": "Takatoshi Seto",
-    "shared": 24
+    "shared": 27
+   },
+   {
+    "id": "A5031658455",
+    "name": "Deyin Wang",
+    "shared": 10
    },
    {
     "id": "A5005336736",
@@ -299,14 +304,9 @@
     "shared": 10
    },
    {
-    "id": "A5031658455",
-    "name": "Deyin Wang",
-    "shared": 9
-   },
-   {
     "id": "A5109706688",
     "name": "Zhezhe Su",
-    "shared": 9
+    "shared": 10
    }
   ],
   "Victor Klimov": [
@@ -357,22 +357,22 @@
    {
     "id": "A5035212537",
     "name": "Haiyan Qin",
-    "shared": 9
+    "shared": 10
    },
    {
     "id": "A5029395792",
     "name": "Jiongzhao Li",
+    "shared": 9
+   },
+   {
+    "id": "A5101610155",
+    "name": "Haixin Lei",
     "shared": 6
    },
    {
     "id": "A5056237918",
     "name": "Xing Lin",
-    "shared": 4
-   },
-   {
-    "id": "A5101610155",
-    "name": "Haixin Lei",
-    "shared": 3
+    "shared": 5
    }
   ],
   "Kaifeng Wu": [

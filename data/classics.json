@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21",
+ "built": "2026-12-28",
  "pool": [
   {
    "id": "W2121174888",
@@ -20,7 +20,7 @@
     "eu2+"
    ],
    "type": "article",
-   "cited_by": 1157,
+   "cited_by": 1161,
    "seed": "Pieter Dorenbos"
   },
   {
@@ -85,7 +85,7 @@
     "halide"
    ],
    "type": "review",
-   "cited_by": 919,
+   "cited_by": 922,
    "seed": "Zhiguo Xia"
   },
   {
@@ -134,7 +134,7 @@
     "led"
    ],
    "type": "article",
-   "cited_by": 754,
+   "cited_by": 755,
    "seed": "Rong-Jun Xie"
   },
   {
@@ -175,7 +175,7 @@
     "light-emitting diode"
    ],
    "type": "article",
-   "cited_by": 705,
+   "cited_by": 706,
    "seed": "Zhiguo Xia"
   },
   {
@@ -278,7 +278,7 @@
     "eu3+"
    ],
    "type": "article",
-   "cited_by": 609,
+   "cited_by": 611,
    "seed": "Pieter Dorenbos"
   },
   {
@@ -296,7 +296,7 @@
      "tracked": false
     },
     {
-     "name": "N. Kimura",
+     "name": "Naoki Kimura",
      "tracked": false
     },
     {
@@ -394,7 +394,7 @@
     "scintillat"
    ],
    "type": "article",
-   "cited_by": 575,
+   "cited_by": 576,
    "seed": "Pieter Dorenbos"
   },
   {
@@ -527,32 +527,6 @@
    "seed": "Xiaogang Peng"
   },
   {
-   "id": "W2324575720",
-   "title": "Long-lived Mn2+ emission in nanocrystalline ZnS:Mn2+",
-   "date": "1998-12-15",
-   "journal": "Physical review. B, Condensed matter",
-   "authors": [
-    {
-     "name": "Ageeth Anke Bol",
-     "tracked": false
-    },
-    {
-     "name": "Andries Meijerink",
-     "tracked": true
-    }
-   ],
-   "abstract": "Recently, it has been reported that doped semiconductor nanoparticles can yield both high luminescence efficiencies and a spectacular lifetime shortening, which suggests that doped semiconductor nanoparticles form a new class of luminescent materials for various applications. From lifetime measurements and time-resolved spectroscopy we conclude that the ${\\mathrm{Mn}}^{2+}$ emission does not show a spectacular shortening of the decay time upon decreasing particle size as reported earlier. The luminescence of nanocrystalline ${\\mathrm{Z}\\mathrm{n}\\mathrm{S}:\\mathrm{M}\\mathrm{n}}^{2+}$ indeed has a short decay time (\\ensuremath{\\sim}100 ns), but also shows a long ms range decay time. The short decay time is ascribed to a defect-related emission of ZnS, and is not from the decay of the ${}^{4}{\\mathrm{T}}_{1}{\\ensuremath{-}}^{6}{\\mathrm{A}}_{1}$ transition of the ${\\mathrm{Mn}}^{2+}$ impurity as suggested by other authors. The ${}^{4}{\\mathrm{T}}_{1}{\\ensuremath{-}}^{6}{\\mathrm{A}}_{1}$ transition of the ${\\mathrm{Mn}}^{2+}$ has a ``normal'' decay of about 1.9 ms. Based on our observations, we conclude that doped semiconductor nanoparticles do not form a new class of luminescent materials, combining a high efficiency with a short (ns) decay time.",
-   "link": "https://doi.org/10.1103/physrevb.58.r15997",
-   "score": 3,
-   "core": 1,
-   "hits": [
-    "mn2+"
-   ],
-   "type": "article",
-   "cited_by": 440,
-   "seed": "Andries Meijerink"
-  },
-  {
    "id": "W3044012771",
    "title": "Design Principles for Enhancing Photoluminescence Quantum Yield in Hybrid Manganese Bromides",
    "date": "2020-07-21",
@@ -589,8 +563,34 @@
     "single crystal"
    ],
    "type": "article",
-   "cited_by": 438,
+   "cited_by": 440,
    "seed": "Lingling Mao"
+  },
+  {
+   "id": "W2324575720",
+   "title": "Long-lived Mn2+ emission in nanocrystalline ZnS:Mn2+",
+   "date": "1998-12-15",
+   "journal": "Physical review. B, Condensed matter",
+   "authors": [
+    {
+     "name": "Ageeth Anke Bol",
+     "tracked": false
+    },
+    {
+     "name": "Andries Meijerink",
+     "tracked": true
+    }
+   ],
+   "abstract": "Recently, it has been reported that doped semiconductor nanoparticles can yield both high luminescence efficiencies and a spectacular lifetime shortening, which suggests that doped semiconductor nanoparticles form a new class of luminescent materials for various applications. From lifetime measurements and time-resolved spectroscopy we conclude that the ${\\mathrm{Mn}}^{2+}$ emission does not show a spectacular shortening of the decay time upon decreasing particle size as reported earlier. The luminescence of nanocrystalline ${\\mathrm{Z}\\mathrm{n}\\mathrm{S}:\\mathrm{M}\\mathrm{n}}^{2+}$ indeed has a short decay time (\\ensuremath{\\sim}100 ns), but also shows a long ms range decay time. The short decay time is ascribed to a defect-related emission of ZnS, and is not from the decay of the ${}^{4}{\\mathrm{T}}_{1}{\\ensuremath{-}}^{6}{\\mathrm{A}}_{1}$ transition of the ${\\mathrm{Mn}}^{2+}$ impurity as suggested by other authors. The ${}^{4}{\\mathrm{T}}_{1}{\\ensuremath{-}}^{6}{\\mathrm{A}}_{1}$ transition of the ${\\mathrm{Mn}}^{2+}$ has a ``normal'' decay of about 1.9 ms. Based on our observations, we conclude that doped semiconductor nanoparticles do not form a new class of luminescent materials, combining a high efficiency with a short (ns) decay time.",
+   "link": "https://doi.org/10.1103/physrevb.58.r15997",
+   "score": 3,
+   "core": 1,
+   "hits": [
+    "mn2+"
+   ],
+   "type": "article",
+   "cited_by": 440,
+   "seed": "Andries Meijerink"
   },
   {
    "id": "W2315233296",
@@ -1014,7 +1014,7 @@
     "lead-free"
    ],
    "type": "article",
-   "cited_by": 310,
+   "cited_by": 312,
    "seed": "Zhiguo Xia"
   },
   {
@@ -1066,7 +1066,7 @@
     "display"
    ],
    "type": "article",
-   "cited_by": 292,
+   "cited_by": 293,
    "seed": "Zhiguo Xia"
   },
   {
@@ -1207,7 +1207,7 @@
      "tracked": true
     }
    ],
-   "abstract": "The fundamental limits on the scintillation decay, scintillation yield, and X-ray or γ-ray energy resolution obtainable with Ce3+, Pr3+, and Eu2+activated inorganic scintillators are determined. Those limits are compared with what has been achieved today with scintillators like YAlO3:Ce, Lu2SiO5:Ce, LaCl3:Ce, LaBr3:Ce, Lul3:Ce, and emerging scintillators like Lu3Al5O12:Pr3+and SrI2:Eu2+. Higher scintillation yield not necessarily leads to better energy resolution; nonproportional scintillation yield with deposited amount of ionization energy is an important aspect too that will be addressed.",
+   "abstract": "The fundamental limits on the scintillation decay, scintillation yield, and X-ray or γ-ray energy resolution obtainable with Ce3+, Pr3+, and Eu2+ activated inorganic scintillators are determined. Those limits are compared with what has been achieved today with scintillators like YAlO3:Ce, Lu2SiO5:Ce, LaCl3:Ce, LaBr3:Ce, Lul3:Ce, and emerging scintillators like Lu3Al5O12:Pr3+ and SrI2:Eu2+. Higher scintillation yield not necessarily leads to better energy resolution; nonproportional scintillation yield with deposited amount of ionization energy is an important aspect too that will be addressed.",
    "link": "https://doi.org/10.1109/tns.2009.2031140",
    "score": 4,
    "core": 1,
@@ -1216,7 +1216,7 @@
     "scintillat"
    ],
    "type": "article",
-   "cited_by": 276,
+   "cited_by": 277,
    "seed": "Pieter Dorenbos"
   },
   {
@@ -1392,7 +1392,7 @@
     "x-ray imaging"
    ],
    "type": "article",
-   "cited_by": 249,
+   "cited_by": 250,
    "seed": "Kai Han"
   },
   {
@@ -1518,7 +1518,7 @@
     "x-ray imaging"
    ],
    "type": "article",
-   "cited_by": 225,
+   "cited_by": 226,
    "seed": "Daibin Kuang"
   },
   {
@@ -1630,7 +1630,7 @@
     "light-emitting diode"
    ],
    "type": "article",
-   "cited_by": 218,
+   "cited_by": 219,
    "seed": "Rong-Jun Xie"
   },
   {
@@ -1671,6 +1671,44 @@
    "type": "article",
    "cited_by": 215,
    "seed": "Ting Wang"
+  },
+  {
+   "id": "W2622299625",
+   "title": "A Potential Red-Emitting Phosphor BaZrGe 3 O 9:Eu 3+ for WLED and FED Applications: Synthesis, Structure, and Luminescence Properties",
+   "date": "2017-06-06",
+   "journal": "Inorganic Chemistry",
+   "authors": [
+    {
+     "name": "Qiang Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Xicheng Wang",
+     "tracked": false
+    },
+    {
+     "name": "Xin Ding",
+     "tracked": false
+    },
+    {
+     "name": "Yuhua Wang",
+     "tracked": true
+    }
+   ],
+   "abstract": "A variety of Eu3+-activated BaZrGe3O9 phosphors was synthesized via solid-state reaction. The phase formation of BaZrGe3O9:Eu3+ samples was verified by powder X-ray diffraction analysis, while Rietveld refinement method was used to confirm the crystal structure. The electronic structure and characteristic photoluminescence as well as cathodoluminescence properties were researched in detail. The samples show strong absorption at 394 nm, which matches well with the commercial near-ultraviolet chips. Under 394 nm excitation, the phosphors exhibit the characteristic emissions of Eu3+ ions consistent with the 5D0-7FJ transitions. Then we investigated the thermal stability detailedly. The temperature-dependent photoluminescence emission spectra suggest that the obtained phosphors have favorable thermal stability. A white light-emitting diode (WLED) lamp with low correlated color temperature and good color render index was fabricated with blue-emitting BaMgAl10O17:Eu2+, green-emitting Sr2SiO4:Eu2+ (commercial), and red-emitting BaZrGe3O9:Eu3+ phosphors in near-ultraviolet light-emitting diodes (λmax = 395 nm) as well. Furthermore, the phosphor also exhibits red emission with high resistance and high current saturation under low voltage electron bombardment. It has better degradation resistance than the commercial Y2O3:Eu phosphor. All the results manifest that the Ba0.88Eu0.08ZrGe3O9 phosphor can be an eligible red-emitting phosphor candidate for WLEDs and field-emission displays.",
+   "link": "https://doi.org/10.1021/acs.inorgchem.7b00591",
+   "score": 9,
+   "core": 2,
+   "hits": [
+    "eu2+",
+    "eu3+",
+    "phosphor",
+    "light-emitting diode",
+    "display"
+   ],
+   "type": "article",
+   "cited_by": 213,
+   "seed": "Yuhua Wang"
   },
   {
    "id": "W2339361039",
@@ -1740,7 +1778,7 @@
     "halide"
    ],
    "type": "article",
-   "cited_by": 205,
+   "cited_by": 206,
    "seed": "Daibin Kuang"
   },
   {
@@ -1999,7 +2037,7 @@
     "display"
    ],
    "type": "article",
-   "cited_by": 152,
+   "cited_by": 153,
    "seed": "Lingling Mao"
   },
   {
@@ -2153,7 +2191,7 @@
     "perovskite"
    ],
    "type": "article",
-   "cited_by": 134,
+   "cited_by": 136,
    "seed": "Lingling Mao"
   },
   {
@@ -2259,7 +2297,7 @@
     "perovskite"
    ],
    "type": "article",
-   "cited_by": 127,
+   "cited_by": 128,
    "seed": "Yongsheng Sun"
   },
   {
@@ -3320,6 +3358,47 @@
    "seed": "Ting Wang"
   },
   {
+   "id": "W4413112095",
+   "title": "Rational design and synthesis of narrow-band emitting Eu(II)-based hybrid halides via alkyl thermal cleavage",
+   "date": "2025-08-12",
+   "journal": "Nature Communications",
+   "authors": [
+    {
+     "name": "Liang Li",
+     "tracked": false
+    },
+    {
+     "name": "Jiance Jin",
+     "tracked": false
+    },
+    {
+     "name": "Kai Han",
+     "tracked": true
+    },
+    {
+     "name": "Yuzhen Wang",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Organic-inorganic hybrid metal halides have emerged as pivotal luminescent materials for versatile photonic applications. Nevertheless, prevailing chemical design and synthetic strategies of hybrid luminescent halides are constrained by limited compositional engineering and suboptimal phase crystallization. Herein, we propose a universal alkyl thermal cleavage route to design and grow Eu(II)-based hybrid halide crystals. By modulating the alkyl chain length of 25 organic cations, all the as-synthesized halides achieve narrow-band emission with full-width-at-half-maximum (34-52 nm) and tunable colors in the region of blue-cyan-green owing to the highly efficient 5d-4f transition of Eu(II). We further clarify that the tunable emissions are dependent on the combined effect of configuration, average radius, and distortion index of the Eu-X (X = Cl, Br, I) polyhedra. This work provides fundamental insights into the design principle of narrow-band emitting Eu(II)-based hybrid halides and expands the family of hybrid halides as next-generation luminescence materials for emerging photonic applications.",
+   "link": "https://doi.org/10.1038/s41467-025-62748-0",
+   "score": 8,
+   "core": 2,
+   "hits": [
+    "eu(ii)",
+    "hybrid metal halide",
+    "metal halide",
+    "halide"
+   ],
+   "type": "article",
+   "cited_by": 42,
+   "seed": "Kai Han"
+  },
+  {
    "id": "W4411121230",
    "title": "Lattice Distortion Promoting Wavelength‐Tunable Emissions in Cu(I)‐Based Halides for Thermography and Anti‐Counterfeiting",
    "date": "2025-06-17",
@@ -3361,6 +3440,59 @@
    ],
    "type": "article",
    "cited_by": 42,
+   "seed": "Kai Han"
+  },
+  {
+   "id": "W4411886876",
+   "title": "Suppressing electron–phonon coupling for narrow-band emitting Eu(II)-based perovskitoids",
+   "date": "2025-07-01",
+   "journal": "Nature Communications",
+   "authors": [
+    {
+     "name": "Kai Han",
+     "tracked": true
+    },
+    {
+     "name": "Xuesong Wang",
+     "tracked": false
+    },
+    {
+     "name": "Jiance Jin",
+     "tracked": false
+    },
+    {
+     "name": "Shuai Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Liang Li",
+     "tracked": false
+    },
+    {
+     "name": "Yuzhen Wang",
+     "tracked": false
+    },
+    {
+     "name": "Lixin Ning",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Narrow-band emitters are essential for solid-state lighting, displays, and single-photon sources. Here we design a family of lead-free Eu(II)-based hybrid perovskitoids with tightly face-shared connected [EuBr6]4- octahedrons, and the experimental and theoretical analyses verify that the electron-phonon coupling therein is suppressed via symmetrical structural parameters as confirmed by the low Huang-Rhys factor, and thus diminishes the homogeneous broadening of the emission bandwidths. Thus, TEtEuBr3 (TEt is Tetraethylammoniumwith) with symmetrical octahedrons shows ultra-narrow-band cyan emission (full width at half maximum ~36 nm) characterized by localized 5d-4f transition of Eu(II). The as-fabricated phosphor-converted light-emitting-diodes demonstrate low blue light hazard index and high color-rendering index of 96% in full-spectrum lighting technologies, moreover, they realize ultrahigh color gamut of ~115% Rec. 2020 as four-color display devices. We expect this strategy can be expanded to other narrow-band emitters for state-of-the-art optoelectronic applications.",
+   "link": "https://doi.org/10.1038/s41467-025-60852-9",
+   "score": 6,
+   "core": 1,
+   "hits": [
+    "eu(ii)",
+    "lead-free",
+    "phosphor",
+    "display"
+   ],
+   "type": "article",
+   "cited_by": 30,
    "seed": "Kai Han"
   },
   {
@@ -3586,7 +3718,55 @@
     "x-ray detection"
    ],
    "type": "article",
-   "cited_by": 5,
+   "cited_by": 6,
+   "seed": "Kai Han"
+  },
+  {
+   "id": "W4414866334",
+   "title": "Suppressed Concentration Quenching Via Divalent Eu/Sr Alloying in Hybrid Iodides Scintillators Toward Bright Luminescence for X‐ray Imaging",
+   "date": "2025-10-05",
+   "journal": "Angewandte Chemie",
+   "authors": [
+    {
+     "name": "Lihan Chen",
+     "tracked": false
+    },
+    {
+     "name": "Shuai Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Yuzhen Wang",
+     "tracked": false
+    },
+    {
+     "name": "Liang Li",
+     "tracked": false
+    },
+    {
+     "name": "Dongdan Chen",
+     "tracked": false
+    },
+    {
+     "name": "Kai Han",
+     "tracked": true
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    }
+   ],
+   "abstract": "Overcoming concentration quenching in rare‐earth‐activated luminescent materials always remains a challenge for enhancing photoluminescence quantum yield (PLQY). Herein, we report two divalent Sr‐based hybrid iodides, (Ph 3 MeP)SrI 3 and (Ph 3 EtP)SrI 3 (Ph 3 MeP = methyltriphenylphosphonium, Ph 3 EtP = ethyltriphenylphosphonium), and equivalent Eu/Sr alloying have been identified experimentally in the full range of 0 ≤ x ≤ 1 for (Ph 3 MeP)Sr (1‐ x) Eu x I 3 and (Ph 3 EtP)Sr (1‐ x) Eu x I 3. These Eu/Sr‐based hybrid iodides exhibit 1D [Sr (1‐ x) Eu x I 6] 4− octahedra chains, suppressing nonradiative energy loss effectively by maintaining optimal spacing and dispersion between adjacent Eu(II) emission centers. Upon even heavily Eu(II) alloying, (Ph 3 MeP)Sr 0.5 Eu 0.5 I 3 exhibits efficient green emission (λ em = 525 nm) with a high PLQY of ∼92.2%. Accordingly, it achieves a high scintillation light yield of 54 000 ± 300 ph MeV −1 and a low detection limit of 49.9 nGy s −1. Furthermore, ceramic wafers counterparts of Eu/Sr alloy prepared via cold sintering process demonstrate high‐resolution X‐ray imaging with a spatial resolution up to 15.7 lp mm −1. These findings not only present a new family of hybrid bimetallic iodides via Eu/Sr alloying, but also provides structurally guided strategy to suppress concentration quenching toward bright luminescence for scintillation applications.",
+   "link": "https://doi.org/10.1002/ange.202514331",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "eu(ii)",
+    "scintillat",
+    "x-ray imaging"
+   ],
+   "type": "article",
+   "cited_by": 3,
    "seed": "Kai Han"
   }
  ],
@@ -3618,6 +3798,10 @@
   {
    "id": "W2950364504",
    "date": "2026-12-27"
+  },
+  {
+   "id": "W1968486587",
+   "date": "2026-12-28"
   }
  ]
 }
