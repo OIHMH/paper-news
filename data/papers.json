@@ -1197,7 +1197,219 @@
    "section": "radar",
    "via": "검색어: metal halide glass scintillator",
    "first_seen": "2026-12-26"
+  },
+  "W7255210899": {
+   "id": "W7255210899",
+   "title": "Organic Copper Halide as Highly Selective and Sensitive Luminescent Indicator for Detecting Trace Amount of Water Detection in Organic Solvents",
+   "date": "2026-12-30",
+   "journal": "Small",
+   "authors": [
+    {
+     "name": "Hui‐Zhi Yang",
+     "tracked": false
+    },
+    {
+     "name": "Shu‐Wen Hu",
+     "tracked": false
+    },
+    {
+     "name": "Cheng‐Yang Yue",
+     "tracked": false
+    },
+    {
+     "name": "Jie Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Hao Wu",
+     "tracked": false
+    },
+    {
+     "name": "Xiao Chen",
+     "tracked": false
+    },
+    {
+     "name": "Yi‐Xue Liu",
+     "tracked": false
+    },
+    {
+     "name": "Zhiguo Xia",
+     "tracked": true
+    },
+    {
+     "name": "Xiao‐Wu Lei",
+     "tracked": false
+    }
+   ],
+   "abstract": "Trace water in ethanol gasoline can cause serious fuel phase separation and engine corrosion, and it is crucial to develop high-performance water detection technology for ensuring fuel quality. Herein, we successfully design an organic copper(I) halide-based fluorescence indicator of [DMPZ]2Cu2Br6·2H2O (DMPZ = 1,4-dimethylpiperazine), namely as B-Cu2Br6, with highly efficient blue luminescence. Upon stimuli of both liquid and vaporous water, B-Cu2Br6 undergoes rapid single crystal-to-single crystal transformation to form orange light emissive halide of [DMPZ]3Cu6Br12·H2O (O-Cu6Br12) as hydrochromism luminescence switching, but it fails for all organic solvents including ethanol, oil and gasoline, etc. By virtue of the contrasting luminescence response, B-Cu2Br6 serves as an excellent fluorescence indicator for detecting trace amount of water in gasoline with ultralow detection limit of 0.006%, rapid response time of 5 s and exclusive selectivity. To the best of our knowledge, this work represents the best-performance of trace moisture detection for LDMHs in ethanol-gasoline organic matrix, opening a new avenue for the applications of eco-friendly luminescent materials in advanced energy chemical sensing. This work firstly realizes metal halide-based fluorescence indicator with highly sensitive, selective, convenient and ultrafast on-line moisture detection performance, offering new insights for expanding luminescent halide materials into chemical sensing and advanced optoelectronic applications.",
+   "link": "https://doi.org/10.1002/smll.77446",
+   "score": 3,
+   "core": 0,
+   "hits": [
+    "metal halide",
+    "halide",
+    "single crystal"
+   ],
+   "type": "article",
+   "section": "headline",
+   "via": "Zhiguo Xia",
+   "first_seen": "2027-01-01"
+  },
+  "W7235326322": {
+   "id": "W7235326322",
+   "title": "Full-circle polychromatic photoluminescence in Mn-doped zero-dimensional metal halide under high-pressure",
+   "date": "2026-12-30",
+   "journal": "Nature Communications",
+   "authors": [
+    {
+     "name": "Jiaxiang Wang",
+     "tracked": false
+    },
+    {
+     "name": "Lingrui Wang",
+     "tracked": false
+    },
+    {
+     "name": "Yulia Lekina",
+     "tracked": false
+    },
+    {
+     "name": "Shuhe Hu",
+     "tracked": false
+    },
+    {
+     "name": "Xueqian Wu",
+     "tracked": false
+    },
+    {
+     "name": "Yijia Huang",
+     "tracked": false
+    },
+    {
+     "name": "Kai Wang",
+     "tracked": false
+    },
+    {
+     "name": "Haizhong Guo",
+     "tracked": false
+    },
+    {
+     "name": "Zexiang Shen",
+     "tracked": false
+    }
+   ],
+   "abstract": "Polychromatic luminescent materials have attracted sustained interest owing to the potential applications in high-sensitivity visual optical sensing. Nevertheless, developing a rational design strategy that can simultaneously achieve a broad color gamut and tunable multicolor emission remains a highly challenging task. Here we show that a Mn 2+ -doped zero-dimensional metal halide, Mn 2+ :(TPA) 2 PbBr 4 (TPA + = tetrapropylammonium cation), demonstrates these desirable characteristics. By application of high pressure, the initial blue emission of Mn 2+ :(TPA) 2 PbBr 4 undergoes a sequential transition from cyan to yellow, then to pink-purple, and ultimately returns to blue. This polychromatic color modulation originates from the interplay between the intrinsic blue emission of the [PbBr 4 ] 2- tetrahedra and the pressure-induced green-to-red shift of the [MnBr 4 ] 2- tetrahedra, accompanied by energy transfer processes between the two luminescent centers. Concurrently, enhanced hydrogen-bonding interactions between the inorganic and organic components suppress nonradiative recombination, increasing the polychromatic emission intensity, which is further amplified at low temperatures. These findings offer new insights into the mechanisms governing polychromatic emission and provide promising strategies for developing advanced optoelectronic materials.",
+   "link": "https://doi.org/10.1038/s41467-026-79598-z",
+   "score": 5,
+   "core": 1,
+   "hits": [
+    "zero-dimensional metal halide",
+    "metal halide",
+    "halide"
+   ],
+   "type": "article",
+   "section": "radar",
+   "via": "검색어: MnBr4",
+   "first_seen": "2027-01-01"
+  },
+  "W7255053396": {
+   "id": "W7255053396",
+   "title": "Beyond Phase Boundaries: Decoupled Molecular Dynamics and Excited-State Relaxation in a Hybrid Manganese Halide",
+   "date": "2027-01-01",
+   "journal": "Journal of Materials Chemistry C",
+   "authors": [
+    {
+     "name": "Paulina Peksa",
+     "tracked": false
+    },
+    {
+     "name": "Maciej Ptak",
+     "tracked": false
+    },
+    {
+     "name": "Ada Drwęcka",
+     "tracked": false
+    },
+    {
+     "name": "Anna Gągor",
+     "tracked": false
+    },
+    {
+     "name": "Mariusz Stefański",
+     "tracked": false
+    },
+    {
+     "name": "Szymon J. Zelewski",
+     "tracked": false
+    },
+    {
+     "name": "Adam Sieradzki",
+     "tracked": false
+    }
+   ],
+   "abstract": "Structure-property relationships in molecular hybrid materials are commonly interpreted within the framework of crystallographic phase transitions, linking changes in functionality to structural phase boundaries. Here, we show that crystallographic ordering,...",
+   "link": "https://doi.org/10.1039/d6tc03397k",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "manganese halide",
+    "halide"
+   ],
+   "type": "article",
+   "section": "radar",
+   "via": "검색어: MnBr4",
+   "first_seen": "2027-01-01"
+  },
+  "W7255091400": {
+   "id": "W7255091400",
+   "title": "Recent Advances in Pressure‐Induced Low‐Dimensional Metal Halide Perovskites and Related Materials: Prospects for Optoelectronic Applications",
+   "date": "2026-12-29",
+   "journal": "Advanced Materials",
+   "authors": [
+    {
+     "name": "Ikhbayar Batsukh",
+     "tracked": false
+    },
+    {
+     "name": "Selengesuren Suragtkhuu",
+     "tracked": false
+    },
+    {
+     "name": "Abdulaziz S. R. Bati",
+     "tracked": false
+    },
+    {
+     "name": "Bayasgalan Ulambayar",
+     "tracked": false
+    },
+    {
+     "name": "Nam‐Trung Nguyen",
+     "tracked": false
+    },
+    {
+     "name": "Sarangerel Davaasambuu",
+     "tracked": false
+    },
+    {
+     "name": "Munkhbayar Batmunkh",
+     "tracked": false
+    }
+   ],
+   "abstract": "In recent years, research interest in low-dimensional metal halide perovskites (LDMHPs) for advanced optoelectronic applications has grown significantly owing to their compositional tunability, strong quantum-confinement effects, structural diversity, and enhanced operational stability. Beyond the direct application of their ambient-pressure phases, increasing attention has been paid to revealing the hidden crystal structures and pressure-induced phase-transition pathways across the structurally diverse family of newly developed LDMHPs. In this review, we systematically examine the high-pressure phase-transition behavior of two-dimensional (2D) structures, including Ruddlesden-Popper (RP), Dion-Jacobson (DJ), and all-inorganic layered perovskites, followed by one-dimensional (1D) MHPs, perovskite-related hybrid metal halides (HMHs) composed of octahedral units, and finally zero-dimensional (0D) structures. The review aims to provide detailed insights into the pressure-driven structural evolution of LDMHPs and to guide the design, selection, and stabilization of advantageous crystal phases under ambient conditions for optoelectronic applications. We further discuss the potential of high-pressure engineering to tune the emission properties of LDMHPs by activating new emissive states or modifying existing emission pathways through pressure-induced emission (PIE) and pressure-induced emission enhancement (PIEE). Together, these discussions provide a comprehensive understanding of the potential of high-pressure engineering for controlling the structural and optical properties of LDMHPs.",
+   "link": "https://doi.org/10.1002/adma.76253",
+   "score": 6,
+   "core": 1,
+   "hits": [
+    "hybrid metal halide",
+    "metal halide",
+    "halide",
+    "perovskite"
+   ],
+   "type": "review",
+   "section": "radar",
+   "via": "검색어: manganese halide luminescence",
+   "first_seen": "2027-01-01"
   }
  },
- "last_run": "2026-12-31"
+ "last_run": "2027-01-01"
 }
