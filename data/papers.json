@@ -1409,7 +1409,124 @@
    "section": "radar",
    "via": "검색어: manganese halide luminescence",
    "first_seen": "2027-01-01"
+  },
+  "W7255416881": {
+   "id": "W7255416881",
+   "title": "Modulating Surface Hydrogen Coverage of Ru-Based Catalysts to Accelerate Tafel-Limited Alkaline Hydrogen Evolution",
+   "date": "2026-12-31",
+   "journal": "ACS Nano",
+   "authors": [
+    {
+     "name": "Xiaohong Zou",
+     "tracked": false
+    },
+    {
+     "name": "Qian Lü",
+     "tracked": false
+    },
+    {
+     "name": "Lizhen Wu",
+     "tracked": false
+    },
+    {
+     "name": "Mingcong Tang",
+     "tracked": false
+    },
+    {
+     "name": "Baoxin Wu",
+     "tracked": false
+    },
+    {
+     "name": "Jie Wu",
+     "tracked": false
+    },
+    {
+     "name": "Qing Wang",
+     "tracked": false
+    },
+    {
+     "name": "Chun Che Lin",
+     "tracked": true
+    },
+    {
+     "name": "Ying Wang",
+     "tracked": false
+    },
+    {
+     "name": "Xiao Zhang",
+     "tracked": false
+    },
+    {
+     "name": "Zongping Shao",
+     "tracked": false
+    },
+    {
+     "name": "Liang An",
+     "tracked": false
+    }
+   ],
+   "abstract": "Hydrogen production by anion exchange membrane water electrolysis (AEMWE) is an attractive technology for renewable energy conversion, but its practical deployment is hindered by sluggish alkaline hydrogen evolution reaction (HER) kinetics. Despite significant progress in catalyst development, maintaining sufficient surface hydrogen coverage, which governs the availability of reactive hydrogen intermediates, remains a fundamental challenge. Herein, we report a Ru/N-RuO2 heterostructure that can regulate surface hydrogen coverage through interfacial hydrogen management. Nitrogen doping and heterointerface engineering synergistically accelerate water dissociation, facilitate OH removal, and optimize hydrogen adsorption, resulting in sustained H generation. More importantly, an enhanced interfacial hydrogen-bonding environment promotes Grotthuss-type hydrogen transfer from N-RuO2 to Ru, driving a mechanistic transition from the Volmer-Heyrovsky to the more favorable Volmer-Tafel pathway. As a result, the catalyst delivers ultralow overpotentials of 11.5 and 68.2 mV at 10 and 200 mA cm-2, respectively. In practical AEMWE operation, it sustains 1 A cm-2 for 150 h without noticeable degradation. This work establishes surface hydrogen coverage as a previously underappreciated yet decisive kinetic descriptor for alkaline HER and offers a general framework for catalyst design through interfacial hydrogen management.",
+   "link": "https://doi.org/10.1021/acsnano.6c20376",
+   "score": 0,
+   "core": 0,
+   "hits": [],
+   "type": "article",
+   "section": "headline",
+   "via": "Chun-Che Lin",
+   "first_seen": "2027-01-02"
+  },
+  "W7255234041": {
+   "id": "W7255234041",
+   "title": "Post-synthetic modulation of competing energy-transfer pathways in Mn 2+ /Yb 3+ codoped CsPbCl 3 nanocrystals for ratiometric luminescence thermometry",
+   "date": "2026-12-29",
+   "journal": "Nano Research",
+   "authors": [
+    {
+     "name": "Lei Song",
+     "tracked": false
+    },
+    {
+     "name": "Mingrui Li",
+     "tracked": false
+    },
+    {
+     "name": "Tongxin Yan",
+     "tracked": false
+    },
+    {
+     "name": "Ke Xing",
+     "tracked": false
+    },
+    {
+     "name": "Sihang Ji",
+     "tracked": false
+    },
+    {
+     "name": "Dawei Wang",
+     "tracked": false
+    },
+    {
+     "name": "Xi Yuan",
+     "tracked": false
+    },
+    {
+     "name": "Jialong Zhao",
+     "tracked": false
+    }
+   ],
+   "abstract": "Multichannel photoluminescence (PL) in codoped perovskite nanocrystals (NCs) provides attractive opportunities for self-referenced optical sensing, yet regulating competing energy-transfer pathways to different dopant centers remains challenging. Herein, we demonstrate that CdCl2 post-treatment enables effective control over the competing exciton-to-Mn2+ and exciton-to-Yb3+ energy-transfer pathways in Mn2+/Yb3+ codoped CsPbCl3 (Mn&Yb:CsPbCl3) NCs exhibiting photoluminescence quantum yields (PLQYs) exceeding 100% through quantum cutting. Spectroscopic analyses reveal that the exciton-to-Mn2+ energy-transfer efficiency increases from 13.95% to 38.45% after CdCl2 treatment, whereas the exciton-to-Yb3+ energy-transfer efficiency decreases from 46.86% to 5.27%, resulting in a pronounced redistribution of the dopant emission from Yb3+-dominated near-infrared emission toward Mn2+-dominated red emission. Temperature-dependent PL measurements further reveal contrasting thermal responses of the two dopant channels over 80–340 K. Mn2+ emission is progressively enhanced, consistent with a thermally activated exciton-to-Mn2+ energy transfer process, whereas Yb3+ emission undergoes continuous thermal quenching. Benefiting from this temperature-dependent Mn2+/Yb3+ emission contrast, self-referenced ratiometric luminescent thermometry is achieved with a maximum relative sensitivity of 2.15% K–1 at 180 K. These results demonstrate a post-synthetic approach for controlling competing energy-transfer pathways in codoped perovskite NCs and provide a route toward tunable multichannel luminescence and self-referenced optical thermometry.",
+   "link": "https://doi.org/10.26599/nr.2027.94909478",
+   "score": 4,
+   "core": 1,
+   "hits": [
+    "mn2+",
+    "perovskite"
+   ],
+   "type": "article",
+   "section": "radar",
+   "via": "검색어: manganese halide luminescence",
+   "first_seen": "2027-01-02"
   }
  },
- "last_run": "2027-01-01"
+ "last_run": "2027-01-02"
 }
